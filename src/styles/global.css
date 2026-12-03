@@ -18,10 +18,12 @@
   --violet: #c218fa;
   --line: #d7e1f4;
   --deep: #190f4d;
+  --cyan: #2cccff;
   --plum: #492978;
   --grad: linear-gradient(90deg, var(--primary) 0%, var(--violet) 100%);
   --grad-hero: linear-gradient(90deg, var(--primary) 0%, var(--magenta) 100%);
   --grad-form: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%);
+  --grad-icon: linear-gradient(180deg, var(--violet) 0%, var(--cyan) 100%);
   --grad-night: linear-gradient(90deg, var(--plum) 0%, var(--deep) 100%);
   --grad-night-v: linear-gradient(180deg, var(--deep) 0%, var(--plum) 100%);
   --font-head: 'Jost Variable', 'Jost', system-ui, sans-serif;
@@ -98,11 +100,13 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .btn.pulse { animation: pulse 2.4s ease-in-out infinite; }
 @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 
-/* Wave separators between sections */
-.wave { position: absolute; left: 0; width: 100%; height: 70px; pointer-events: none; z-index: 1; }
-.wave svg { width: 100%; height: 100%; }
+/* Wave separators between sections: one SVG path used as a mask, coloured via --wave. */
+.wave { position: absolute; left: 0; width: 100%; height: 70px; pointer-events: none; z-index: 1; background: var(--wave, var(--white));
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
 .wave.top { top: -1px; }
-.wave.bottom { bottom: -1px; transform: rotate(180deg); }
+.wave.bottom { bottom: -1px; rotate: 180deg; }
+.wave.flip { scale: -1 1; }
 @media (max-width: 767px) { .wave { height: 36px; } }
 
 /* Check list */
@@ -115,6 +119,13 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M173.9 439.4 7.5 273c-10-10-10-26.2 0-36.2l36.2-36.2c10-10 26.2-10 36.2 0L192 312.7 432.1 72.6c10-10 26.2-10 36.2 0l36.2 36.2c10 10 10 26.2 0 36.2L210.1 439.4c-10 10-26.2 10-36.2 0z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 .checks.bold li { font-weight: 700; }
+
+/* Line icons coloured by CSS: the SVG is only a mask, so one file works in any colour or gradient. */
+.mask-icon { display: block; width: var(--size, 50px); aspect-ratio: 1; background: var(--icon-fill, currentColor);
+  -webkit-mask: var(--icon) left center / contain no-repeat; mask: var(--icon) left center / contain no-repeat; }
+.mask-icon.grad { --icon-fill: var(--grad-icon); }
+.mask-icon.magenta { --icon-fill: var(--magenta); }
+.mask-icon.pink { --icon-fill: var(--pink); }
 
 /* Cards */
 .card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 40px 30px; }
@@ -160,6 +171,10 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .section.dark.night.vertical { --grad: var(--grad-night-v); }
 .section.dark::before, .site-footer::before { content: ''; position: absolute; inset: 0; background: var(--bg, none) center bottom / cover no-repeat; filter: saturate(0); mix-blend-mode: overlay; z-index: 0; pointer-events: none; }
 .section.dark > .wrap { position: relative; z-index: 2; }
-.shape-ring { filter: hue-rotate(140deg) saturate(1.6); }
-.shape-tri { filter: hue-rotate(170deg) saturate(1.4); }
-.shape-dot { filter: hue-rotate(60deg); }
+/* Floating shapes drawn in CSS (the old site used blurred PNGs as masks): ring, triangle, dot. */
+.shape { position: absolute; z-index: 1; pointer-events: none; width: var(--size, 80px); aspect-ratio: 1; animation: float 7s ease-in-out infinite; }
+.shape.ring { background: linear-gradient(90deg, var(--violet), var(--pink));
+  -webkit-mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%);
+          mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%); }
+.shape.tri { background: linear-gradient(90deg, var(--magenta), var(--cyan)); clip-path: polygon(0 0, 100% 0, 50% 100%); filter: blur(.5px); animation-delay: -2s; }
+.shape.dot { --size: 30px; border-radius: 50%; background: linear-gradient(180deg, var(--cyan), var(--violet)); box-shadow: 0 0 8px color-mix(in srgb, var(--violet) 60%, transparent); animation-delay: -4s; }

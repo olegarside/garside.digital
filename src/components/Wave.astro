@@ -1,8 +1,7 @@
 ---
-// Smooth wave separator, replaces Elementor shape dividers.
+// Smooth wave separator (replaces Elementor shape dividers). The shape is one CSS mask in global.css,
+// so every wave on a page shares it; only the colour is set here.
 interface Props { position?: 'top' | 'bottom'; color?: string; flip?: boolean }
-const { position = 'bottom', color = 'var(--white)', flip = false } = Astro.props;
+const { position = 'bottom', color, flip = false } = Astro.props;
 ---
-<div class:list={['wave', position]} style={flip ? 'scale: -1 1' : undefined} aria-hidden="true">
-  <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path style={`fill:${color}`} d="M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z" /></svg>
-</div>
+<div class:list={['wave', position, { flip }]} style={color ? `--wave:${color}` : undefined} aria-hidden="true"></div>

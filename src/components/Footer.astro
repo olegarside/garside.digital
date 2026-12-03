@@ -1,14 +1,13 @@
 ---
 import Logo from './Logo.astro';
+import Wave from './Wave.astro';
 import { icons } from './Icons';
 import { footerServices, site } from '../data/site';
 import { bgUrl } from '../lib/images';
 const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
 <footer class="site-footer" style={bg ? `--bg:url(${bg})` : undefined}>
-  <div class="wave top" aria-hidden="true">
-    <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#fff" d="M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z" /></svg>
-  </div>
+  <Wave position="top" />
   <div class="wrap">
     <div class="cols">
       <div>

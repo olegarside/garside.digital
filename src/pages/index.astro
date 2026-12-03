@@ -4,7 +4,6 @@ import SectionHead from '../components/SectionHead.astro';
 import Img from '../components/Img.astro';
 import Lottie from '../components/Lottie.astro';
 import Wave from '../components/Wave.astro';
-import Deco from '../components/Deco.astro';
 import Industries from '../components/Industries.astro';
 import Contact from '../components/Contact.astro';
 import Testimonials from '../components/Testimonials.astro';
@@ -68,8 +67,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <section class="section about">
     <div class="wrap split">
       <div class="portrait">
-        <div class="ring"><Lottie src="/lottie/2upuJlpkS2.json" /></div>
-        <p class="badge">über 15 Jahre Erfahrung</p>
+        <p class="badge">über 15 Jahre<br />Erfahrung</p>
         <Img src="/img/2024/01/ole-gitzbrecht-1080p.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" />
       </div>
       <div>
@@ -95,7 +93,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <div class="grid4">
         {services.map((s) => (
           <a class="svc" href={s.href}>
-            <img src={s.icon} alt="" width="44" height="44" loading="lazy" />
+            <span class="mask-icon grad" style={`--icon:url(${s.icon})`} aria-hidden="true"></span>
             <h3>{s.title}</h3>
             <p>{s.text}</p>
           </a>
@@ -148,7 +146,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
         <p class="subtitle sub-lg">Erreiche mit gezielter Suchmaschinenoptimierung die richtige Zielgruppe, verbessere deine Rankings und steigere die Performance deiner Website nachhaltig</p>
         <div class="points">
           {seoPoints.map((p) => (
-            <div><img src={p.icon} alt="" width="44" height="44" loading="lazy" /><p>{p.text}</p></div>
+            <div><span class="mask-icon magenta" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p>{p.text}</p></div>
           ))}
         </div>
       </div>
@@ -158,8 +156,9 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <!-- CTA band -->
   <section class="section dark night cta" style={`--bg:url(${darkBg})`}>
     <Wave position="top" />
-    <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-3-min.png" width={60} class="shape-ring c1" />
-    <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-7-min.png" width={60} class="shape-tri c2" />
+    <span class="shape ring c1" aria-hidden="true"></span>
+    <span class="shape tri c2" aria-hidden="true"></span>
+    <span class="shape dot c3" aria-hidden="true"></span>
     <div class="wrap center">
       <h3 class="title">Wie gut ist deine Website?</h3>
       <a class="btn elementor-button" href="#kontakt">Kostenloser SEO Check</a>
@@ -175,7 +174,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
         <p>Du willst endlich verstehen, was wirklich hinter deinen Zahlen steckt – oder dein SEO-Wissen strategisch vertiefen? In meinen Schulungen vermittle ich dir oder deinem Team das nötige Know-how, um datenbasierte Entscheidungen selbstbewusst zu treffen. Ob Einführung in Google Analytics 4, technische Einblicke ins Tracking, maßgeschneiderte SEO-Strategien oder Dashboards in Looker Studio – die Inhalte richte ich individuell nach deinem Kenntnisstand und deinen Zielen aus. Klar, verständlich und direkt anwendbar im Alltag.</p>
         <div class="points">
           {trainingPoints.map((p) => (
-            <div><img src={p.icon} alt="" width="44" height="44" loading="lazy" /><p><strong>{p.b}</strong> {p.t}</p></div>
+            <div><span class="mask-icon pink" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p><strong>{p.b}</strong> {p.t}</p></div>
           ))}
         </div>
       </div>
@@ -248,8 +247,13 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 
   .portrait { position: relative; max-width: 470px; }
   .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; }
-  .ring { position: absolute; left: -10px; top: 0; width: 215px; z-index: 2; }
-  .badge { position: absolute; left: 10px; top: 40px; z-index: 3; width: 135px; height: 135px; border-radius: 50%; background: var(--pink); color: var(--white); display: grid; place-items: center; text-align: center; font: 700 15px/1.3 var(--font-head); padding: 20px; margin: 0; }
+  /* Experience badge: a plain circle with a CSS ripple (replaces Elementor heading + circle mask + Lottie). */
+  .badge { position: absolute; left: 10px; top: 40px; z-index: 3; display: grid; place-items: center; width: 140px; aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--pink); color: var(--white); text-align: center; white-space: nowrap; font: 700 16px/1.6 var(--font-head); animation: ripple 2.4s ease-out infinite; }
+  @keyframes ripple {
+    0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pink) 55%, transparent); }
+    45%, 100% { box-shadow: 0 0 0 34px color-mix(in srgb, var(--pink) 0%, transparent); }
+  }
+  @media (max-width: 1366px) { .badge { width: 128px; font-size: 14px; } }
   .about .badges { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 30px 0 40px; }
   .about .badges > :global(*) { min-width: 0; }
   .about .badges :global(img) { height: auto; max-height: 75px; width: auto; max-width: 100%; }
@@ -258,7 +262,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
   .svc { background: var(--light); border-radius: var(--radius); padding: 40px 40px 34px; color: var(--text); transition: transform .25s, box-shadow .25s; }
   .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); }
-  .svc img { width: 44px; height: 44px; margin-bottom: 24px; }
+  .svc .mask-icon { --size: 50px; margin-bottom: 24px; }
   .svc h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
   .svc p { font-size: 16px; line-height: 2; }
 
@@ -271,13 +275,15 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .title a { color: inherit; }
   .sub-lg { font: 500 18px/1.8 var(--font-body); color: var(--primary); }
   .points { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px; }
-  .points img { width: 44px; height: 44px; margin-bottom: 16px; }
+  .points .mask-icon { --size: 60px; margin-bottom: 16px; }
+  @media (max-width: 1024px) { .svc .mask-icon { --size: 60px; } .points .mask-icon { --size: 50px; } }
   .points p { font-size: 16px; line-height: 2; }
 
   .cta { padding: 130px 0; }
   .cta .title { color: var(--white); margin-bottom: 30px; }
-  .cta :global(.c1) { left: 10%; top: 40%; }
-  .cta :global(.c2) { right: 9%; top: 30%; }
+  .c1 { left: 10%; top: 40%; }
+  .c2 { right: 9%; top: 30%; }
+  .c3 { left: 18%; top: 66%; }
 
   .prices { padding: 130px 0 220px; background: var(--rocket) right bottom / 380px auto no-repeat, var(--light); }
   .tables { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1000px; margin: 0 auto; align-items: center; }
@@ -304,6 +310,6 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   }
   @media (max-width: 767px) {
     .grid4, .points { grid-template-columns: 1fr; }
-    .ring { width: 150px; } .badge { width: 105px; height: 105px; font-size: 13px; padding: 12px; }
+    .badge { width: 110px; font-size: 12px; line-height: 1.4; }
   }
 </style>

@@ -44,6 +44,9 @@ public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in 
   gradients and fonts are tokens in `src/styles/global.css`, shared layout primitives (`.section`, `.split`,
   `.section-head`, `.btn`, `.card`, dark-section variants `.night` / `.vertical`) live there too, and components only
   add scoped styles of their own. Breakpoints follow Elementor's: 1366, 1200, 1024, 900 and 767 px.
+- **Graphics in CSS instead of Elementor widgets**: line icons are SVG masks filled with a colour or gradient
+  (`.mask-icon`), the floating ring/triangle/dot shapes are pure CSS (`.shape`), wave separators are one shared CSS
+  mask, and the experience badge ripple is a `box-shadow` animation. No extra images or Lottie files for decoration.
 - **No layout shift**: the typing headline reserves the width of its longest word; every image has dimensions.
 
 ## Tracking and consent

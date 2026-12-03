@@ -3,15 +3,15 @@ import shared from '../data/shared.json';
 import { icons } from './Icons';
 import { bgUrl } from '../lib/images';
 import Wave from './Wave.astro';
-import Deco from './Deco.astro';
 interface Props { eyebrow: string; heading: string; waveTop?: string; waveBottom?: string }
 const { eyebrow, heading, waveTop = 'var(--white)', waveBottom = 'var(--white)' } = Astro.props;
 const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
 <section class="section dark night industries" style={`--bg:url(${bg})`}>
   <Wave position="top" color={waveTop} />
-  <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-3-min.png" width={70} class="shape-ring s1" />
-  <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-7-min.png" width={70} class="shape-tri s2" />
+  <span class="shape ring s1" aria-hidden="true"></span>
+  <span class="shape tri s2" aria-hidden="true"></span>
+  <span class="shape dot s3" aria-hidden="true"></span>
   <div class="wrap">
     <div class="section-head center">
       <h2 class="eyebrow">{eyebrow}</h2>
@@ -49,8 +49,9 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   .dots :global(button) { width: 24px; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
   .dots :global(button)::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: rgba(0,0,0,.35); }
   .dots :global(button[aria-current])::before { background: var(--white); }
-  .industries :global(.s1) { left: 4%; top: 90px; width: 70px; }
-  .industries :global(.s2) { right: 3%; top: 120px; width: 70px; }
+  .s1 { left: 4%; top: 90px; }
+  .s2 { right: 3%; top: 120px; }
+  .s3 { left: 10%; top: 62%; }
   @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - 20px) / 2); } .industries :global(.deco) { display: none; } }
   @media (max-width: 767px) { .track { grid-auto-columns: 100%; } .carousel { padding: 0 40px; } }
 </style>
