@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import PageTitle from '../components/PageTitle.astro';
+import legal from '../data/legal.json';
+---
+<Base title="Datenschutzvereinbarung - Garside.digital" description="Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.">
+  <PageTitle title="Datenschutzvereinbarung" />
+  <section class="section"><div class="wrap prose narrow" set:html={legal.datenschutz} /></section>
+</Base>
+<style>.narrow { max-width: 900px; margin: 0 auto; }</style>

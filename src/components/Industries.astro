@@ -1,0 +1,56 @@
+---
+import shared from '../data/shared.json';
+import { icons } from './Icons';
+import { bgUrl } from '../lib/images';
+import Wave from './Wave.astro';
+import Deco from './Deco.astro';
+interface Props { eyebrow: string; heading: string; waveTop?: string; waveBottom?: string }
+const { eyebrow, heading, waveTop = '#fff', waveBottom = '#fff' } = Astro.props;
+const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
+---
+<section class="section dark industries" style={`--bg:url(${bg})`}>
+  <Wave position="top" color={waveTop} />
+  <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-3-min.png" width={70} class="shape-ring s1" />
+  <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-7-min.png" width={70} class="shape-tri s2" />
+  <div class="wrap">
+    <div class="section-head center">
+      <h2 class="eyebrow">{eyebrow}</h2>
+      <p class="title">{heading}</p>
+    </div>
+    <div class="carousel" data-carousel data-autoplay="5000" role="region" aria-roledescription="carousel" aria-label="Branchen">
+      <button class="prev" type="button" aria-label="Zurück"><Fragment set:html={icons.chevronLeft} /></button>
+      <ul class="track">
+        {shared.industries.map((i) => (
+          <li>
+            <span class="ico" set:html={i.svg} aria-hidden="true" />
+            <h3>{i.title}</h3>
+          </li>
+        ))}
+      </ul>
+      <button class="next" type="button" aria-label="Weiter"><Fragment set:html={icons.chevronRight} /></button>
+      <div class="dots"></div>
+    </div>
+  </div>
+  <Wave position="bottom" color={waveBottom} />
+</section>
+<style>
+  .industries { padding: 140px 0 130px; --grad: linear-gradient(90deg, #492978 0%, #190f4d 100%); }
+  .carousel { position: relative; padding: 0 60px; }
+  .track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 40px) / 3); column-gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .track::-webkit-scrollbar { display: none; }
+  .track li { scroll-snap-align: start; text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .ico { display: block; width: 90px; height: 90px; margin-bottom: 14px; }
+  .ico :global(svg) { width: 100%; height: 100%; }
+  h3 { font-size: 26px; color: var(--white); }
+  .prev, .next { position: absolute; top: 45px; background: none; border: 0; color: var(--white); cursor: pointer; padding: 10px; }
+  .prev { left: 0; } .next { right: 0; }
+  .prev :global(svg), .next :global(svg) { width: 14px; height: 22px; }
+  .dots { display: flex; justify-content: center; gap: 0; margin-top: 34px; }
+  .dots :global(button) { width: 24px; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .dots :global(button)::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: rgba(0,0,0,.35); }
+  .dots :global(button[aria-current])::before { background: var(--white); }
+  .industries :global(.s1) { left: 4%; top: 90px; width: 70px; }
+  .industries :global(.s2) { right: 3%; top: 120px; width: 70px; }
+  @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - 20px) / 2); } .industries :global(.deco) { display: none; } }
+  @media (max-width: 600px) { .track { grid-auto-columns: 100%; } .carousel { padding: 0 40px; } }
+</style>

@@ -1,0 +1,212 @@
+{
+ "slug": "/seminare/seo-schulungen/",
+ "pageId": "1317",
+ "meta": {
+  "title": "SEO Schulungen & Seminare 🎓 Praxisnah & individuell für Teams & Agenturen",
+  "description": "Lerne Suchmaschinenoptimierung mit echten Beispielen. Individuelle SEO Schulungen & Seminare mit über 15 Jahren Erfahrung – praxisnah, verständlich & auf dein Projekt zugeschnitten. Jetzt Termin sichern!",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "SEO Schulung für Einsteiger und Fortgeschrittene",
+  "before": "Erfahre mehr über",
+  "words": [
+   "Keyword-Recherche",
+   "OnPage",
+   "Technisches SEO",
+   "OffPage",
+   "Local SEO",
+   "Content",
+   "Core Web Vitals",
+   "Search Console"
+  ],
+  "after": "",
+  "text": "<p>Moin! In meinen SEO Seminaren lernst du, wie Suchmaschinen ticken – und was du tun kannst, um besser gefunden zu werden.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Jetzt Termin anfragen",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/data-analytics-seminar.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "SEO Seminare mit Fokus auf das, was zählt",
+  "heading": "Verstehen, anwenden, besser ranken",
+  "items": [
+   {
+    "title": "Keyword-Analyse & Suchintention",
+    "text": "Im Workshop lernst du, wie Suchbegriffe analysiert und sinnvoll eingesetzt werden – für mehr nachhaltiger Sichtbarkeit.",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Content & OnPage-Optimierung",
+    "text": "Du erfährst, wie du Texte und Seiten aufbaust, damit sie für Google relevant und für Menschen verständlich sind.",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Technisches SEO & Website-Performance",
+    "text": "Wie Google deine Seite crawlt, was Ladezeit, Meta-Daten und strukturierte Daten bedeuten – und wie du sie optimierst.",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "SEO Schulungen mit Branchen­erfahrung",
+  "heading": "Hier habe ich mein Wissen schon weitergegeben"
+ },
+ "why": {
+  "eyebrow": "SEO Schulungen vom erfahrenen Freelancer",
+  "heading": "Erfahrung. Praxis. Persönlicher Austausch.",
+  "text": "<p>SEO lernt man nicht aus Büchern – sondern durch Projekte, Fehler und Erfahrung. Ich arbeite seit über 15 Jahren im SEO-Bereich, leite Workshops für Teams und bringe Wissen mit, das direkt aus der Praxis stammt. Keine leeren Theorien, sondern Training, das wirklich weiterhilft.</p>",
+  "items": [
+   {
+    "title": "Über 15 Jahre SEO-Erfahrung",
+    "text": "Von kleinen Projekten bis zu internationalen Websites – ich kenne die typischen SEO-Hürden und zeige dir, wie du sie selbst lösen kannst."
+   },
+   {
+    "title": "Branchen- und Tool-Know-how",
+    "text": "Ob E-Commerce, Pharma oder B2B – ich bringe Beispiele aus echten Projekten mit. Gearbeitet wird mit Tools wie Sistrix, Screaming Frog, Search Console und Co."
+   },
+   {
+    "title": "Praxis statt Theorie",
+    "text": "Die Schulungen basieren auf echten Beispielen. Wir arbeiten mit realen Websites, analysieren Daten und setzen Optimierungen direkt um."
+   },
+   {
+    "title": "Individuell & transparent",
+    "text": "Jede Schulung wird auf dein Team und deine Ziele abgestimmt. Abgerechnet wird fair nach tatsächlichem Aufwand – kein Standardpaket, kein Kleingedrucktes."
+   }
+  ],
+  "cta": "Jetzt SEO Schulung anfragen",
+  "image": "/img/2025/09/online-marketing-seminar.svg"
+ },
+ "services": {
+  "eyebrow": "SEO Seminare: Inhalte im Überblick",
+  "heading": "Das erwartet dich in meinem SEO Training",
+  "text": "<p>Von Grundlagen bis zur Umsetzung – praxisnah, aktuell und verständlich.</p>",
+  "items": [
+   {
+    "title": "Wie Suchmaschinen wirklich funktionieren",
+    "html": "<p>Im ersten Teil des SEO Seminars lernst du, wie Suchmaschinen funktionieren – von Crawling und Indexierung bis hin zu Ranking-Faktoren. Wir besprechen, wie Google Inhalte versteht und bewertet, welche technischen Hürden Rankings bremsen können und wie du sie erkennst. Dabei nutzen wir Tools wie die <a href=\"https://search.google.com/search-console/about\" rel=\"noopener\" target=\"_blank\">Google Search Console</a> und Ressourcen aus dem <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" rel=\"noopener\" target=\"_blank\">Google Search Central</a>. Das Ziel: ein solides Fundament, um SEO strukturiert anzugehen.</p>"
+   },
+   {
+    "title": "Keyword-Recherche & Themenfindung",
+    "html": "<p>Die Keyword-Analyse ist das Herzstück jeder SEO Schulung. Du lernst, wie du relevante Suchbegriffe findest, Suchintentionen erkennst und daraus Themen ableitest, die wirklich gesucht werden. Wir nutzen Tools wie <a href=\"https://www.sistrix.de/\" rel=\"noopener\" target=\"_blank\">Sistrix</a>, <a href=\"https://answerthepublic.com\" rel=\"nofollow noopener\" target=\"_blank\">AnswerThePublic</a> und den <a href=\"https://ads.google.com/intl/de_de/home/tools/keyword-planner/\" rel=\"noopener\" target=\"_blank\">Google Keyword Planner</a>. So kannst du im Anschluss selbst Keyword-Strategien entwickeln, die nachhaltige Sichtbarkeit bringen.</p>"
+   },
+   {
+    "title": "Content & OnPage-Optimierung im SEO Training",
+    "html": "<p>Guter Content ist die Basis für nachhaltige Rankings. In diesem Teil der SEO Schulung geht’s um Seitenstruktur, Meta-Daten, interne Verlinkung und die richtige Nutzung von Keywords im Text. Du lernst, Inhalte zu erstellen, die Google versteht – und Nutzer:innen gern lesen. Grundlage sind Best Practices von <a href=\"https://de.ryte.com/wiki/OnPage_Optimierung\" rel=\"noopener\" target=\"_blank\">Ryte</a> und praktische Übungen an echten Beispielen.</p>"
+   },
+   {
+    "title": "Technisches SEO – das Rückgrat deiner Website",
+    "html": "<p>Hier wird’s technisch: Wir schauen, wie du Crawling, Indexierung, Ladezeiten und Core Web Vitals verbesserst. Themen wie strukturierte Daten, robots.txt, XML-Sitemaps oder Canonical Tags gehören ebenfalls dazu. Mit Tools wie Screaming Frog und Lighthouse lernst du, technische Schwachstellen zu erkennen und zu beheben. Weitere Infos findest du im <a href=\"https://developers.google.com/search/docs/crawling-indexing\" rel=\"noopener\" target=\"_blank\">Google Developers Guide</a>.</p>"
+   },
+   {
+    "title": "OffPage & Local SEO",
+    "html": "<p>Im letzten Teil des SEO Trainings geht’s um Autorität, Vertrauen und Sichtbarkeit außerhalb deiner eigenen Website. Du lernst, wie du Backlinks analysierst, nachhaltige Linkaufbau-Strategien entwickelst und lokale SEO-Faktoren nutzt. Dazu gehört auch die Arbeit mit dem <a href=\"https://www.google.com/intl/de_de/business/\" rel=\"noopener\" target=\"_blank\">Google Unternehmensprofil</a>. Ziel: ein gesundes, starkes Profil, das Google als relevant einstuft – und echte Nutzer überzeugt.</p>"
+   }
+  ],
+  "cta": "Lass uns dein SEO Seminar planen!",
+  "image": "/img/2025/09/technical-seo-audit.svg"
+ },
+ "process": {
+  "eyebrow": "Ablauf deiner SEO Schulung",
+  "heading": "Einfach, strukturiert und auf dein Team zugeschnitten",
+  "text": "<p>Eine gute Schulung lebt von Klarheit und Praxisnähe. Im kostenlosen Erstgespräch besprechen wir, welche SEO-Themen für dich oder dein Team wirklich relevant sind. Danach folgt die eigentliche Schulung – live vor Ort oder online, mit echten Beispielen und praxisnahen Übungen. Zum Abschluss erhältst du alle Unterlagen, Checklisten und Empfehlungen, damit du das Gelernte direkt umsetzen kannst.</p>",
+  "image": "/img/2025/09/online-marketing-schulung.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Zielsetzung",
+    "text": "Wir besprechen Ziele, Vorkenntnisse und Themen – so wird die Schulung genau auf dich zugeschnitten."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Schulung & Praxisübungen",
+    "text": "SEO lernen durch eigenes Ausprobieren – mit echten Beispielen, SEO Tools und klaren Abläufen."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Nachbesprechung & Unterlagen",
+    "text": "Du bekommst alle Inhalte, Vorlagen und Empfehlungen zum Nachlesen und Weiterarbeiten."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für SEO Schulungen & Seminare",
+  "heading": "Faire Konditionen – klar, transparent und ohne versteckte Kosten",
+  "text": "<p>Alle Preise beinhalten Vorbereitung, Schulungsunterlagen und Nachbetreuung – du zahlst nur für echte Leistung.</p>",
+  "plans": [
+   {
+    "name": "SEO Workshop",
+    "features": [
+     "Halbtägige SEO Schulung (ca. 4 Stunden)",
+     "Inklusive individueller Themenauswahl & Vorbereitung",
+     "Praxisübungen mit echten Projekten",
+     "Unterlagen & Checklisten im Anschluss",
+     "Online oder vor Ort möglich"
+    ],
+    "prefix": "ab",
+    "price": "950",
+    "period": "€"
+   },
+   {
+    "name": "SEO Seminar",
+    "features": [
+     "Ganztägiges SEO Training (7–8 Stunden)",
+     "Individuelle Agenda auf dein Team zugeschnitten",
+     "Interaktive Aufgaben & Live-Analysen",
+     "Nachbereitung mit Empfehlungen und Materialien",
+     "Mehr­tägige Seminare nach Absprache möglich"
+    ],
+    "prefix": "ab",
+    "price": "1.800",
+    "period": "€"
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit, SEO selbst in die Hand zu nehmen?",
+  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "html": "<p>Du möchtest SEO verstehen und selbst sicher anwenden? Dann ist eine individuelle Schulung der richtige Einstieg. Ich zeige dir, wie du Keywords analysierst, Inhalte optimierst und Daten auswertest – praxisnah und ohne Fachchinesisch. Wenn du lieber gezielte Unterstützung in der <a href=\"/seo-beratung/\">SEO Beratung</a> oder im <a href=\"/web-analytics-beratung/\">Analytics-Bereich</a> suchst, helfe ich dir natürlich auch dort weiter. Schreib mir kurz, was du vorhast, und ich melde mich mit einem Vorschlag.</p>",
+  "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in SEO und Web Analytics. Ich biete Schulungen, Beratung und Unterstützung genau dort, wo du sie brauchst – direkt, transparent und immer mit Fokus auf Ergebnisse. Ob als Workshop für dein Team oder als individuelle SEO Beratung: Du bekommst Wissen, das funktioniert.</p>",
+  "services": [
+   "SEO Schulung",
+   "Google Analytics Seminar",
+   "Online Marketing Beratung"
+  ],
+  "formName": "Schulung",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

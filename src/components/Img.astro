@@ -1,0 +1,36 @@
+---
+import { Picture } from 'astro:assets';
+import { lookup } from '../lib/images';
+
+interface Props {
+  src: string;
+  alt: string;
+  /** Largest rendered CSS width in px; srcset covers 1x and 2x of it. */
+  width: number;
+  class?: string;
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  sizes?: string;
+}
+const { src, alt, width, class: cls, loading = 'lazy', fetchpriority, sizes } = Astro.props;
+const meta = lookup(src);
+const w = meta ? Math.min(width, meta.width) : width;
+const widths = meta ? [...new Set([w, Math.min(w * 2, meta.width)])] : [];
+---
+{meta ? (
+  <Picture
+    src={meta}
+    alt={alt}
+    widths={widths}
+    width={w}
+    height={Math.round((w * meta.height) / meta.width)}
+    sizes={sizes ?? `(max-width: ${w + 40}px) calc(100vw - 40px), ${w}px`}
+    formats={['avif', 'webp']}
+    class={cls}
+    loading={loading}
+    decoding="async"
+    fetchpriority={fetchpriority}
+  />
+) : (
+  <img src={src} alt={alt} width={width} class={cls} loading={loading} decoding="async" />
+)}

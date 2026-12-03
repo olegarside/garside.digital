@@ -1,0 +1,19 @@
+# Old WordPress URLs that still get requests or links. Page URLs themselves did not change.
+/feed/ / 301
+/feed / 301
+/comments/feed/ / 301
+/home/ / 301
+/wp-admin/* / 301
+/wp-login.php / 301
+/xmlrpc.php / 301
+/datenschutzvereinbarung/ /datenschutz/ 301
+/wp-content/uploads/ole-gitzbrecht-json.jpg /img/brand/ole-garside.jpg 301
+/wp-content/uploads/ole-gitzbrecht-logo-json.png /img/brand/logo.png 301
+/wp-content/uploads/ole-gitzbrecht-logo-json-150x150.png /favicon-32.png 301
+/wp-content/uploads/ole-gitzbrecht-logo-json-300x300.png /icon-192.png 301
+/wp-content/uploads/2025/07/ole-gitzbrecht-bg.jpg /img/og-image.jpg 301
+/wp-content/uploads/background.json /lottie/background.json 301
+/wp-content/uploads/seo-beratung.json /lottie/seo-beratung.json 301
+/wp-content/uploads/web-analytics-beratung.json /lottie/web-analytics-beratung.json 301
+/wp-content/uploads/data-analytics-seminar.json /lottie/data-analytics-seminar.json 301
+/wp-content/uploads/2024/01/ole-gitzbrecht-logo_blue.svg /favicon.svg 301

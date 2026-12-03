@@ -1,0 +1,16 @@
+---
+import Wave from './Wave.astro';
+import { bgUrl } from '../lib/images';
+interface Props { title: string }
+const { title } = Astro.props;
+const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.jpg');
+---
+<section class="section dark page-title" style={`--bg:url(${bg})`}>
+  <div class="wrap"><h1>{title}</h1></div>
+  <Wave position="bottom" />
+</section>
+<style>
+  .page-title { padding: 210px 0 110px; }
+  h1 { font-size: clamp(34px, 5vw, 52px); color: var(--white); }
+  @media (max-width: 700px) { .page-title { padding: 180px 0 80px; } }
+</style>

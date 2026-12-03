@@ -1,0 +1,208 @@
+{
+ "slug": "/seo-beratung/content-marketing-strategie/",
+ "pageId": "1203",
+ "meta": {
+  "title": "Content Marketing Strategie 🧠 vom erfahrenen SEO Freelancer",
+  "description": "Individuelle Content Marketing Beratung vom SEO Freelancer. Datenbasierte Strategien, Content Audits & SEO-Texte – persönlich, ehrlich, effektiv.",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Content Marketing mit Strategie & Struktur",
+  "before": "Gestalte Content, der",
+  "words": [
+   "bewegt",
+   "rankt",
+   "relevant bleibt",
+   "funktioniert"
+  ],
+  "after": "",
+  "text": "<p>Von der Keyword-Analyse bis zur Content-Strategie: Ich helfe dir, Inhalte zu entwickeln, die gefunden und verstanden werden.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Lass uns über deine Inhalte sprechen!",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/seo-beratung.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Content Marketing Strategie mit Plan und Struktur",
+  "heading": "Von der Idee zur messbaren Content-Strategie",
+  "items": [
+   {
+    "title": "Keyword-Analyse & Suchintention",
+    "text": "Entdecke, wonach deine Zielgruppe wirklich sucht – mit einer datenbasierten Keyword-Analyse, die Themen, Suchintention und Potenziale sichtbar macht.",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Themenanalyse & Content-Cluster",
+    "text": "Ich identifiziere relevante Themenfelder und baue daraus ein klares Content-Cluster, das deine Website strategisch stärkt und langfristig Sichtbarkeit aufbaut.",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Redaktionsplan & Content Roadmap",
+    "text": "Ein Redaktionsplan, der dir zeigt, wann, was und warum du veröffentlichst – damit dein Content konsistent bleibt, ohne an Natürlichkeit zu verlieren.",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Content Marketing Erfahrung aus verschiedenen Branchen",
+  "heading": "Hier habe ich schon mitgewirkt"
+ },
+ "why": {
+  "eyebrow": "Warum ein Content Marketing Freelancer die richtige Wahl ist",
+  "heading": "Strategisch. Erfahren. Persönlich – Content mit Substanz statt Füllstoff.",
+  "text": "<p>Gute SEO Texte sind kein Zufall. Sie entstehen durch Erfahrung, Strategie und ein tiefes Verständnis für Zielgruppen und Daten.<br/>Als <a href=\"/seo-beratung/\">SEO Freelancer</a> vereine ich redaktionelles Gespür mit analytischem Know-how – für Inhalte, die messbar wirken und langfristig performen.</p>",
+  "items": [
+   {
+    "title": "Strategische Erfahrung aus 15 Jahren Marketing",
+    "text": "Vom ersten Keyword bis zur globalen Content Roadmap – ich habe SEO Content Strategien in Agenturen, Unternehmen und internationalen Teams aufgebaut und skaliert."
+   },
+   {
+    "title": "Praxis aus verschiedenen Branchen & CMS-Systemen",
+    "text": "Egal ob E-Commerce, B2B oder Pharma: Ich kenne die Anforderungen unterschiedlichster Märkte und setze Content-Strategien in allen gängigen CMS – von WordPress bis Headless."
+   },
+   {
+    "title": "Datengetriebene Inhalte statt Bauchgefühl",
+    "text": "Mit Analytics, Keyworddaten und Suchintention im Blick entwickle ich Themen, die relevant sind – für Menschen und Suchmaschinen."
+   },
+   {
+    "title": "Persönliche Beratung ohne Umwege",
+    "text": "Direkter Kontakt, klare Kommunikation und minutengenaue Abrechnung: Fokussiert auf Ergebnisse, nicht auf Meetings."
+   }
+  ],
+  "cta": "Ich schau mir deinen Content gerne an!",
+  "image": "/img/2025/09/VNU_M722_15.svg"
+ },
+ "services": {
+  "eyebrow": "Content Marketing Strategien, die wirklich wirken",
+  "heading": "Von der Analyse bis zum letzten Absatz: Content mit Plan, Struktur und Wirkung",
+  "text": "<p>Ich entwickle datenbasierte Content Strategien, die kreative Ideen mit klaren SEO-Zielen verbinden – nachhaltig und messbar.</p>",
+  "items": [
+   {
+    "title": "Content Marketing Analyse: wo du wirklich stehst",
+    "html": "<p>Bevor Content entsteht, analysiere ich bestehende Inhalte, Rankings und Nutzerverhalten. Welche Themen funktionieren? Wo gibt es Lücken oder Kannibalisierungen? Auf Basis von Tools wie Google Search Console und Analytics erkenne ich, welche Inhalte Sichtbarkeit bringen – und welche nur Platz belegen. Die Grundlage bildet Googles Ansatz <a href=\"https://developers.google.com/search/blog/2022/08/helpful-content-update\" rel=\"noopener\" target=\"_blank\">„Create helpful, reliable, people-first content“</a>. Ziel: Klarheit über den Status quo und eine datenbasierte Entscheidungsgrundlage für deine Content Strategie.</p>"
+   },
+   {
+    "title": "Themen- & Keywordstrategie: Content, der Suchintention trifft",
+    "html": "<p>Ein erfolgreiches Content Marketing beginnt mit der richtigen Themenplanung. Ich analysiere Suchintentionen, Wettbewerbsdichte und semantische Cluster, um eine Themenarchitektur zu entwickeln, die Suchmaschinen versteht und Nutzer:innen abholt. Grundlage sind Keywords mit Relevanz, Potenzial und klarer Suchabsicht – gemäß Googles Empfehlungen zur <a href=\"https://static.googleusercontent.com/media/guidelines.raterhub.com/en//searchqualityevaluatorguidelines.pdf\" rel=\"noopener\" target=\"_blank\">E-E-A-T-Qualität.</a> So entsteht ein Themenplan, der langfristig Rankings, Autorität und Conversion stärkt.</p>"
+   },
+   {
+    "title": "Content Strategie & Redaktionsplanung",
+    "html": "<p>Ich übersetze Erkenntnisse aus der Analyse in einen konkreten Redaktionsplan: mit priorisierten Themen, Veröffentlichungsrhythmus und klaren Zielen. Dabei berücksichtige ich Ressourcen, Saisonverläufe und interne Prozesse. Auf Wunsch baue ich Redaktionsworkflows, die Keyword-Recherche, Texterstellung und Veröffentlichung effizient verbinden. Das Ergebnis: Eine nachhaltige SEO Content Marketing Strategie, die planbar umgesetzt und transparent messbar ist.</p>"
+   },
+   {
+    "title": "SEO Texte: Qualität, Struktur und Nutzerfokus",
+    "html": "<p>Texte sind das Herz jeder Content Strategie – aber nur, wenn sie suchintentionbasiert, klar strukturiert und lesbar sind. Ich entwickle SEO Texte mit Fokus auf Nutzer:innen, unterstützt durch semantische Analyse, Lesbarkeitsoptimierung und klare Content-Strukturen. Dabei berücksichtige ich die <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Richtlinien zu „Helpful Content“ und nutzerzentrierter Sprache</a>. Ziel: Inhalte, die informieren, überzeugen und ranken.</p>"
+   },
+   {
+    "title": "Erfolgsmessung & Content Performance Analyse",
+    "html": "<p>Nach der Veröffentlichung endet die Arbeit nicht. Ich messe, wie Inhalte performen – über Klicks, Verweildauer, Rankings und Conversions. Auf Basis von Google Analytics 4 und Looker Studio entstehen übersichtliche Reports, die zeigen, welche Themen funktionieren und welche optimiert werden sollten. So wird Content Marketing zu einem lernenden System – messbar, nachvollziehbar und kontinuierlich besser.</p>"
+   }
+  ],
+  "cta": "Content Strategie starten",
+  "image": "/img/2025/09/SEO-Website-Launching.svg"
+ },
+ "process": {
+  "eyebrow": "Ablauf deiner Content Marketing Zusammenarbeit",
+  "heading": "Klare Prozesse, offene Kommunikation und Inhalte, die Ergebnisse liefern.",
+  "text": "<p>Jede erfolgreiche Content-Strategie beginnt mit einem präzisen Verständnis deiner Ziele und deines bestehenden Contents. Gemeinsam definieren wir, wo du stehst, welche Themen funktionieren – und wo Potenzial schlummert. Anschließend folgt ein tiefgehendes Content- und Keyword-Audit mit Fokus auf Struktur, Relevanz und Nutzerintention. Daraus entsteht ein klar priorisierter Maßnahmenplan, den dein Team eigenständig oder mit meiner Unterstützung umsetzt. Ich liefere fundierte Briefings der SEO Texte für Redaktionen und Entwickler:innen – keine leeren Phrasen, sondern konkrete Handlungsempfehlungen.</p>",
+  "image": "/img/2025/09/technical-seo-audit.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Strategie-Kickoff & Zieldefinition",
+    "text": "Im ersten Austausch klären wir Zielgruppen, Themenfelder und Content-Ziele – die Basis für alle weiteren Schritte."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Content-Audit & Themenanalyse",
+    "text": "Ich prüfe bestehende SEO Texte auf Qualität, Suchintention und Relevanz. So wird sichtbar, was optimiert, konsolidiert oder neu erstellt werden sollte."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Maßnahmenplan & redaktionelle Umsetzung",
+    "text": "Du erhältst eine klare Roadmap mit priorisierten Themen und Briefings. Ich begleite dein Team beratend bei Planung und Texterstellung."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für Content Marketing Beratung & Content Audits",
+  "heading": "Klar, fair und nachvollziehbar – du zahlst nur für echten Mehrwert.",
+  "text": "<p>Individuell kalkuliert, transparent abgerechnet – ohne Pauschalen, Agenturaufschläge oder versteckte Zusatzkosten.</p>",
+  "plans": [
+   {
+    "name": "Content Beratung",
+    "features": [
+     "Individuelle Beratung zu Content-Strategie & Themenplanung",
+     "Unterstützung bei SEO-Texten & Briefings für Autor:innen",
+     "Analyse von Keyword-Potenzialen & Suchintention",
+     "Sparringspartner für Redaktionen & Content-Teams",
+     "Flexibel buchbar – auch für einzelne Projekte oder Workshops"
+    ],
+    "prefix": "€",
+    "price": "95",
+    "period": "pro Stunde"
+   },
+   {
+    "name": "Content Audit",
+    "features": [
+     "Detaillierte Analyse deiner bestehenden Inhalte & Keyword-Abdeckung",
+     "Bewertung nach Relevanz, Struktur & Suchintention",
+     "Priorisierter Maßnahmenplan mit klaren Empfehlungen",
+     "Empfehlungen für Neustrukturierung & Content-Optimierung",
+     "Abschluss-Call zur Besprechung der Ergebnisse & nächsten Schritte"
+    ],
+    "prefix": "ab €",
+    "price": "1.500",
+    "period": ""
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit für bessere Inhalte?",
+  "heading": "Unkompliziert, persönlich, ehrlich: Ich freue mich auf deine Anfrage!",
+  "html": "<p>Du suchst Unterstützung bei deiner Content Strategie – sei es mit einer fundierten Analyse, einem klaren Themenplan oder einfach einem ehrlichen Blick von außen? Vielleicht möchtest du auch wissen, wie deine Inhalte in Verbindung mit SEO und Google Analytics performen. Erzähl mir kurz von deinem Projekt, und ich melde mich mit einer ersten Einschätzung und möglichen nächsten Schritten.</p>",
+  "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Content Marketing, SEO und <a href=\"/web-analytics-beratung/\">Web Analytics</a>. Ich arbeite direkt, transparent und ohne leere Versprechen – mit Strategien, die zu dir und deinem Team passen. Ob du einen Content-Audit, SEO-Texte oder Unterstützung bei der Auswertung deiner Daten brauchst: Ich helfe dir, die richtigen Entscheidungen zu treffen – klar, fundiert und praxisnah.</p>",
+  "services": [
+   "Keyword Analyse & Content",
+   "Technical SEO Optimierung",
+   "Linkbuilding & Off-Page"
+  ],
+  "formName": "SEO Beratung",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

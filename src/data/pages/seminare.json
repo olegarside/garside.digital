@@ -1,0 +1,214 @@
+{
+ "slug": "/seminare/",
+ "pageId": "691",
+ "meta": {
+  "title": "Online Marketing Schulungen & Seminare 🎓 Praxisnah & individuell für KMUs & Agenturen",
+  "description": "Lerne SEO & Google Analytics in praxisnahen Seminaren ✓ individuell auf dein Team zugeschnitten. Online Marketing Schulungen mit 15 Jahren Erfahrung. Jetzt Seminar anfragen!",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Online Marketing Schulungen & Seminare",
+  "before": "Werde fit in",
+  "words": [
+   "Online Marketing",
+   "Google Analytics",
+   "SEO",
+   "Keyword Analysen",
+   "Content Marketing",
+   "Technical SEO",
+   "Sichtbarkeit",
+   "Landingpages",
+   "Google Tag Manager",
+   "Dashboards",
+   "Screaming Frog"
+  ],
+  "after": "",
+  "text": "<p>Moin! Ich helfe dir und deinem Team, Online Marketing selbst in die Hand zu nehmen – mit Seminaren, die individuell auf eure Ziele zugeschnitten sind.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Jetzt Termin anfragen",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/data-analytics-seminar.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Online Marketing Seminare im Überblick",
+  "heading": "Finde das Seminar, das zu dir und deinem Team passt",
+  "items": [
+   {
+    "title": "SEO Schulungen",
+    "text": "Von den Grundlagen bis zu fortgeschrittenen Strategien – inkl. Keywords, OnPage, OffPage & Technical SEO",
+    "href": "/seminare/seo-schulungen/",
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Google Analytics 4 Seminare",
+    "text": "Praxisnahes Wissen zu GA4, Tag Manager & Dashboards. Lerne, Daten zu messen, zu verstehen und richtig einzusetzen",
+    "href": "/seminare/google-analytics-schulungen/",
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Individuelle Workshops",
+    "text": "Kombiniere SEO & Analytics oder bring dein eigenes Projekt mit – maßgeschneiderte Schulungen für dein Team",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Online Marketing Schulungen für verschiedene Branchen",
+  "heading": "Vom E-Commerce bis zur Pharma – praxisnahes Wissen für dein Team"
+ },
+ "why": {
+  "eyebrow": "Warum du auf meine Online Marketing Schulungen setzen solltest",
+  "heading": "Lerne von einem Experten, der seit über 15 Jahren mitten im Online Marketing steht",
+  "text": "<p>SEO, Analytics &amp; Online Marketing sind komplex – aber mit der richtigen Schulung werden sie verständlich und direkt umsetzbar. Ich bringe Erfahrung aus Agenturen, Inhouse-Teams und über 15 Jahren Praxis mit, um dir und deinem Team genau das Wissen zu vermitteln, das ihr für eure Projekte braucht.</p>",
+  "items": [
+   {
+    "title": "Erfahrung, die zählt",
+    "text": "Über 15 Jahre SEO- & Analytics-Erfahrung, u. a. als Head of SEO und Global Content Team Lead."
+   },
+   {
+    "title": "Online Marketing Seminare mit Praxisbezug",
+    "text": "Keine trockene Theorie – wir arbeiten an echten Beispielen aus deinem Projekt oder deiner Branche."
+   },
+   {
+    "title": "Branchenübergreifendes Know-how",
+    "text": "Von E-Commerce über Pharma & B2B bis Tourismus: Ich kenne die Anforderungen vieler Märkte und CMS-Systeme."
+   },
+   {
+    "title": "Flexibilität eines Freelancers",
+    "text": "Direkter Austausch, schnelle Abstimmungen und Seminare, die individuell auf dich zugeschnitten sind."
+   }
+  ],
+  "cta": "Sag mir, was du lernen willst und wir starten dein Seminar!",
+  "image": "/img/2025/09/online-marketing-seminar.svg"
+ },
+ "services": {
+  "eyebrow": "Schulungsinhalte für Online Marketing Seminare",
+  "heading": "Das lernst du in meinen Seminaren: praxisnah & direkt umsetzbar",
+  "text": "<p>Meine Online Marketing Schulungen verbinden SEO &amp; Analytics Grundlagen mit Praxisübungen, die du und dein Team sofort anwenden kann.</p>",
+  "items": [
+   {
+    "title": "Grundlagen von SEO & Online Marketing",
+    "html": "<p>Im ersten Modul erhältst du ein solides Fundament: Wir schauen uns an, wie Suchmaschinen funktionieren, welche Rolle Keywords und Rankings spielen und wie SEO ins größere Bild des Online Marketings passt. Ziel ist es, die Mechanismen von Google &amp; Co. zu verstehen und so die Basis für alle weiteren Maßnahmen zu legen. Als Einstieg dient u. a. <a href=\"https://developers.google.com/search/docs/beginner/how-search-works?hl=de\" rel=\"noopener\" target=\"_blank\">Google Search Central</a>, das die Grundlagen der Google Suche erklärt.</p>"
+   },
+   {
+    "title": "OnPage- & Technical SEO",
+    "html": "<p>Hier lernst du, wie du Websites technisch und inhaltlich optimierst – von Seitenstruktur und interner Verlinkung bis hin zu Ladezeiten und Core Web Vitals. Wir behandeln praxisnahe Themen wie Robots.txt, Indexierungsmanagement und hreflang-Tags. Das Ziel ist, technische Hindernisse zu beseitigen und die Grundlage für nachhaltige Rankings zu schaffen. Orientierung bieten Ressourcen wie <a href=\"https://www.semrush.com/blog/technical-seo/\" rel=\"noopener\" target=\"_blank\">der SEMRush Blog</a> oder <a href=\"https://web.dev/vitals/\" rel=\"noopener\" target=\"_blank\">web.dev zu Core Web Vitals</a>.</p>"
+   },
+   {
+    "title": "OffPage SEO & Content Marketing",
+    "html": "<p>Dieses Modul der Online Marketing Schulung zeigt dir, wie hochwertige Inhalte und ein gutes Linkprofil zusammenwirken, um deine Sichtbarkeit zu steigern. Wir sprechen über Strategien für nachhaltigen Linkaufbau, Local SEO und die Rolle von Content-Briefings. Ziel ist es, zu verstehen, welche externen Faktoren Rankings beeinflussen und wie du durch gute Inhalte Nutzer:innen überzeugst. Eine gute Einführung liefert das <a href=\"https://de.ryte.com/wiki/OffPage_Optimierung\" rel=\"noopener\" target=\"_blank\">Ryte Wiki zu OffPage Optimierung</a>.</p>"
+   },
+   {
+    "title": "Google Analytics 4 & Tracking Grundlagen",
+    "html": "<p>Damit deine Marketing-Maßnahmen messbar werden, lernst du die Funktionsweise von GA4 kennen: Events, Conversions, UTM-Parameter und den Google Tag Manager. Gemeinsam setzen wir erste Events auf und diskutieren DSGVO-konforme Setups. Ziel ist es, GA4 eigenständig einzurichten und die gewonnenen Daten sinnvoll auszuwerten. Nützliche Referenzen findest du in der <a href=\"https://developers.google.com/analytics/devguides/collection/ga4/reference/events?hl=de&amp;client_type=gtag\" rel=\"noopener\" target=\"_blank\">GA4-Event-Dokumentation</a> und im <a href=\"https://developers.google.com/tag-platform/tag-manager/web/datalayer\" rel=\"noopener\" target=\"_blank\">Tag Manager Datalayer Guide</a>.</p>"
+   },
+   {
+    "title": "Dashboards & Datenanalyse",
+    "html": "<p>Zum Abschluss des Seminars geht es darum, Daten verständlich zu machen: Wir erstellen Dashboards in Looker Studio, nutzen explorative Analysen in GA4 und werfen einen Blick auf Machine-Learning-basierte Insights. Ziel ist es, Daten nicht nur zu sammeln, sondern sie in konkrete Handlungsempfehlungen zu übersetzen. Hilfreich sind hier die <a href=\"https://cloud.google.com/looker/docs/studio?hl=de\" rel=\"noopener\" target=\"_blank\">Looker Studio Dokumentation</a> sowie die <a href=\"https://support.google.com/analytics#topic=14090456\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 Hilfe</a>.</p>"
+   }
+  ],
+  "cta": "Jetzt Seminar anfragen!",
+  "image": "/img/2025/09/technical-seo-audit.svg"
+ },
+ "process": {
+  "eyebrow": "Ablauf deiner Online Marketing Schulung",
+  "heading": "So funktioniert unsere Zusammenarbeit: klar, transparent und unkompliziert",
+  "text": "<p>Damit du genau weißt, was dich erwartet, habe ich den Ablauf meiner Seminare klar strukturiert. Wir starten mit einem kurzen Erstgespräch, in dem wir deine Ziele und Wünsche festlegen. Anschließend folgt der eigentliche Schulungstermin – online oder vor Ort – bei dem wir praxisnah an deinen Themen arbeiten. Zum Abschluss erhältst du die Präsentation, eine Nachbesprechung sowie die Möglichkeit, offene Fragen zu klären.</p>",
+  "image": "/img/2025/09/online-marketing-schulung.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Zielsetzung",
+    "text": "Wir besprechen deine Themen, legen Ziele fest und stimmen Inhalte individuell auf dich und dein Projekt ab."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Schulungstermin",
+    "text": "Praxisnahes Seminar – online oder vor Ort. Übungen, Beispiele und direkte Anwendung auf dein Projekt."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Nachbesprechung & Unterlagen",
+    "text": "Du erhältst die Präsentation als PDF, eine Nachbesprechung und Antworten auf offene Fragen."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für Online Marketing Seminare & Schulungen",
+  "heading": "Transparente Kosten: auf dein Team und deine Ziele zugeschnitten",
+  "text": "<p>Du erhältst ein faires Angebot, das Vor- und Nachbereitung bereits einschließt – ohne versteckte Zusatzkosten.</p>",
+  "plans": [
+   {
+    "name": "Einzel-Workshops",
+    "features": [
+     "Halbtägiger Workshop (ca. 4 Stunden)",
+     "Inkl. 3–5 Stunden Vorbereitung",
+     "Praxisübungen mit direktem Bezug zu deinem Projekt",
+     "Präsentation & Unterlagen im Nachgang",
+     "Online oder vor Ort möglich"
+    ],
+    "prefix": "ab",
+    "price": "950",
+    "period": "€"
+   },
+   {
+    "name": "Tagesseminare",
+    "features": [
+     "Ganztägiges Seminar (7–8 Stunden)",
+     "Umfassende Vorbereitung & individuelle Agenda",
+     "Interaktive Übungen und Gruppenarbeit",
+     "Mehrtägige Seminare nach individueller Kalkulation verfügbar"
+    ],
+    "prefix": "ab",
+    "price": "1.800",
+    "period": "€"
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit für dein Online Marketing Seminar?",
+  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "html": "<p>Du suchst eine Schulung, die mehr kann als nur Folien zeigen? In meinen Seminaren zu SEO und Google Analytics lernst du praxisnah, wie du dein Online Marketing wirklich verstehst – und sofort umsetzen kannst. Schreib mir kurz, welche Themen dir wichtig sind, und ich melde mich mit einem passenden Vorschlag.</p>",
+  "about": "<p>Ich bin Ole, seit über 15 Jahren im Online Marketing unterwegs, als Freelancer, Dozent und Berater. Ob als Seminarleiter für dein Team oder als Unterstützung bei SEO- und Analytics-Projekten: Ich arbeite direkt, transparent und ohne Buzzwords. So bekommst du genau die Hilfe, die du brauchst.</p>",
+  "services": [
+   "SEO Schulung",
+   "Google Analytics Seminar",
+   "Online Marketing Beratung"
+  ],
+  "formName": "Schulung",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

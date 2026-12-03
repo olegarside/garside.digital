@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "garside-digital",
+  "compatibility_date": "2026-12-01",
+  // Static assets + a tiny Worker for the contact form (POST /api/kontakt). Everything else is plain files.
+  "main": "worker/index.ts",
+  "workers_dev": false,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "html_handling": "force-trailing-slash",
+    // Only /api/* reaches the Worker code first; everything else is served straight from the asset store.
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "CONTACT_TO": "ole@garside.digital",
+    "CONTACT_FROM": "Kontaktformular garside.digital <kontakt@garside.digital>"
+  }
+}

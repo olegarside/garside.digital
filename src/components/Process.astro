@@ -1,0 +1,47 @@
+---
+import SectionHead from './SectionHead.astro';
+import Img from './Img.astro';
+import Wave from './Wave.astro';
+import { bgUrl } from '../lib/images';
+interface Props { process: any }
+const { process } = Astro.props;
+const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.jpg');
+---
+<section class="section dark proc" style={`--bg:url(${bg})`}>
+  <Wave position="top" color="#f3f6fc" />
+  <div class="wrap split">
+    <div>
+      <h2 class="eyebrow white">{process.eyebrow}</h2>
+      <p class="title">{process.heading}</p>
+      <div class="text" set:html={process.text} />
+    </div>
+    <div class="img"><img src={process.image} alt="" width="520" height="420" loading="lazy" /></div>
+  </div>
+</section>
+<div class="steps-wrap">
+  <div class="wrap steps">
+    {process.steps.map((s: any) => (
+      <div class="step">
+        <Img src={s.img} alt={s.alt} width={110} />
+        <div class="card">
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
+<style>
+  .proc { padding: 150px 0 200px; }
+  .eyebrow.white { color: var(--white); }
+  .text { font-size: 15px; }
+  .img img { width: 100%; max-width: 520px; margin: 0 auto; }
+  .steps-wrap { position: relative; margin-top: -130px; z-index: 3; padding-bottom: 40px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .step { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .step :global(img) { width: 110px; height: auto; margin-bottom: -40px; position: relative; z-index: 2; }
+  .step .card { padding: 54px 30px 30px; width: 100%; flex: 1; }
+  .step h3 { font-size: 20px; margin-bottom: 12px; }
+  .step p { font-size: 15px; line-height: 1.9; }
+  @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .proc { padding-bottom: 170px; } }
+</style>

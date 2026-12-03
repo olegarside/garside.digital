@@ -1,0 +1,276 @@
+---
+import Base from '../layouts/Base.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Img from '../components/Img.astro';
+import Lottie from '../components/Lottie.astro';
+import Wave from '../components/Wave.astro';
+import Deco from '../components/Deco.astro';
+import Industries from '../components/Industries.astro';
+import Contact from '../components/Contact.astro';
+import Testimonials from '../components/Testimonials.astro';
+import { icons } from '../components/Icons';
+import { bgUrl } from '../lib/images';
+
+const meta = {
+  title: 'SEO & Web Analytics Freelancer | Ole Garside',
+  description:
+    'Moin✌️ Mein Name ist Ole Garside und ich spezialisiere mich auf nachhaltiges SEO ✓ Web Analytics ✓ und zugeschnittenen Schulungen ✓',
+};
+const words = ['tracken', 'verstehen', 'reporten', 'skalieren', 'optimieren'];
+
+const services = [
+  { title: 'Web Analytics Setup', text: 'Datenschutzgerechtes Tracking für klare Website-Erfolgsmessung.', href: '/web-analytics-beratung/', icon: '/img/2025/07/website-program-svgrepo-com.svg' },
+  { title: 'Website Reporting', text: 'Verständliche Dashboards für datenbasierte Entscheidungen.', href: '/web-analytics-beratung/', icon: '/img/2025/07/financial-report-svgrepo-com.svg' },
+  { title: 'Suchmaschinen Optimierung', text: 'Sichtbarkeit und Website-Performance nachhaltig verbessern.', href: '/seo-beratung/', icon: '/img/2025/07/search-key-magnifying-glass-svgrepo-com.svg' },
+  { title: 'Personalisierte Schulung', text: 'Maßgeschneiderte SEO- und Analytics-Kurse, einfach erklärt.', href: '/seminare/', icon: '/img/2025/07/man-suit-work-svgrepo-com.svg' },
+];
+const seoPoints = [
+  { text: 'Verstehe, wonach deine Zielgruppe sucht, und setze die richtigen Keywords für mehr Sichtbarkeit ein.', icon: '/img/2025/07/joint-command-team-svgrepo-com.svg' },
+  { text: 'Erstelle hochwertige Inhalte, die Fragen beantworten und Kundenbedürfnisse perfekt abdecken', icon: '/img/2025/07/list-check-svgrepo-com.svg' },
+  { text: 'Entdecke und behebe technische Fehler, damit Suchmaschinen deine Website fehlerfrei crawlen können', icon: '/img/2025/07/code-randd-search-svgrepo-com.svg' },
+  { text: 'Erhöhe die Reichweite deiner Website mit hochwertigen Verweisen von relevanten Plattformen', icon: '/img/2025/07/link-green-svgrepo-com.svg' },
+];
+const trainingPoints = [
+  { b: 'GA4 & Tracking verstehen:', t: 'Erklärung der Oberfläche, Events & Conversion Tracking', icon: '/img/2025/07/target-focus-svgrepo-com.svg' },
+  { b: 'SEO Wissen aufbauen:', t: 'Keyword-Recherche, Content-Briefings, technische Analysen & Strategie', icon: '/img/2025/07/green-healthy-search-svgrepo-com.svg' },
+  { b: 'Dashboards & Reports:', t: 'Looker Studio Dashboards entwickeln und interpretieren', icon: '/img/2025/07/financial-report-svgrepo-com-1.svg' },
+  { b: 'Individuell & praxisnah:', t: 'Anpassung an dein Team, deine Branche und deinen Wissensstand', icon: '/img/2025/07/website-seo-marketing-hitting-the-bullseye-svgrepo-com.svg' },
+];
+const prices = [
+  { name: 'Einmalige Setups', sub: 'Perfekt für SEO Audits oder Analytics Setups', price: '1.500', period: 'ab einmalig', features: ['Klare Projektstruktur', 'Einmaliger Festpreis', 'Individuelle Pakete'], button: 'Jetzt Buchen' },
+  { name: 'Freelance Beratung', sub: 'Ideal für: individuelle Projekte, Setup-Checks', price: '95', period: 'Stundensatz', features: ['Dynamische Aufwände', 'Abrechnung auf Minutenbasis', 'Transparentes Stundenreporting'], button: 'Jetzt buchen', ribbon: 'Populär' },
+  { name: 'Schulungen', sub: 'für Einzel-Coachings oder Inhouse-Teams', price: '950', period: 'ab einmalig', features: ['Individuelle Inhalte', 'Praxisnah & verständlich', 'Unterlagen inklusive'], button: 'Jetzt buchen' },
+];
+const contact = {
+  eyebrow: 'Bereit, loszulegen?',
+  heading: 'Unkompliziert, persönlich, ehrlich - ich freue mich auf deine Anfrage',
+  html: '<p>Du hast ein Projekt, bei dem dir jemand mit Web Analytics Know-how oder SEO-Erfahrung den Rücken freihalten soll? Oder brauchst du einfach mal einen zweiten Blick auf dein Tracking-Setup? Dann schreibe mir kurz etwas über dein Projekt und ich melde mich mit meinen ersten Einschätzungen bei dir!</p>',
+  about: '<p>Ich bin Ole, Freelancer mit Fokus auf Google Analytics 4 und nachhaltigem SEO. Ich arbeite direkt, transparent und ohne irgendwelchen schlauen Worten. Das heißt: Du bekommst genau die Unterstützung, die du brauchst, ob als verlängerter Arm deines Teams oder für ein klar abgegrenztes Projekt.</p>',
+  services: ['Web Analytics Beratung', 'SEO Beratung', 'Schulungen'],
+  formName: 'Kontakt',
+  button: 'Anfrage senden',
+};
+const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
+const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 700);
+---
+<Base title={meta.title} description={meta.description}>
+  <!-- Hero: full-width Lottie scene (sky, planets, clouds, rocket) behind the typing headline -->
+  <section class="home-hero">
+    <Lottie src="/lottie/background.json" ratio="auto" fit="xMidYMid slice" class="scene" delay />
+    <div class="wrap">
+      <h1>Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true">optimieren</span></span></h1>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about">
+    <div class="wrap split">
+      <div class="portrait">
+        <div class="ring"><Lottie src="/lottie/2upuJlpkS2.json" /></div>
+        <p class="badge">über 15 Jahre Erfahrung</p>
+        <Img src="/img/2024/01/ole-gitzbrecht-1080p.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" />
+      </div>
+      <div>
+        <SectionHead eyebrow="Web Analyst Experte & SEO Freelancer" heading="Moin, ich bin Ole Garside" />
+        <p>Seitdem mein Vater Ende der 90er das 56k Modem in das Internet einwählte und der Computer laut PIIIIIEEEEEP CRWWWW machte, war ich verzaubert. Das Internet gibt uns nicht nur großartige Möglichkeiten für die Verbreitung von Tik-Tok Videos und Memes, sondern auch um innovative Produkte gezielt zu vertreiben und deren Erfolg gezielt zu messen.</p>
+        <p>In den letzten Jahren habe ich mich auf die Implementierung von umfassenden Website <a href="/web-analytics-beratung/">Trackings auf Basis von Google Analytics 4</a> spezialisiert.<br />Um das Paket abzurunden, bin ich zusätzlich <a href="/seo-beratung/">in allen Bereichen der Suchmaschinen-Optimierung</a> aktiv, um nicht nur die Potentiale zu identifizieren, sondern unterstütze auch bei der Umsetzung.</p>
+        <div class="badges">
+          <Img src="/img/2024/01/Google-Analytics-Individual-Qualification.png" alt="Google Analytics Individual Qualification" width={271} />
+          <a href="https://de.ryte.com/lp/expert/" target="_blank" rel="noopener"><Img src="/img/2024/01/ryte-expert-badge-1.png" alt="Ryte Expert Badge" width={221} /></a>
+          <a href="https://www.q-deutschland.de/" target="_blank" rel="noopener"><Img src="/img/2024/01/ServiceQualitaet-Deutschland.jpg" alt="ServiceQualität Deutschland" width={55} /></a>
+        </div>
+        <p class="center"><a class="btn elementor-button" href="#kontakt">Angebot anfragen</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services grid -->
+  <section class="section services">
+    <div class="wrap">
+      <SectionHead eyebrow="Meine Freelance Dienstleistungen" heading="Optimiere deinen Traffic" center>
+        <p class="lead">Ich helfe dir, deinen Website-Traffic richtig zu erfassen, zu verstehen und ihn mit Hilfe von Suchmaschinenoptimierung zu steigern.</p>
+      </SectionHead>
+      <div class="grid4">
+        {services.map((s) => (
+          <a class="svc" href={s.href}>
+            <img src={s.icon} alt="" width="44" height="44" loading="lazy" />
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Industries eyebrow="Freelancer Erfahrung aus verschiedenen Branchen" heading="Hier habe ich schon mitgewirkt" />
+
+  <!-- Google Analytics -->
+  <section class="section">
+    <div class="wrap split">
+      <div><Img src="/img/2024/01/digital-marketing-concept-digital-marketing-2-min.png" alt="" width={560} /></div>
+      <div>
+        <SectionHead eyebrow="Google Analytics Beratung: Erfolgreiches Tracking starten" heading="Erkenne, was wirklich auf deiner Website passiert" pink href="/web-analytics-beratung/" />
+        <p>Möchtest du wissen, ob deine Website wirklich erfolgreich ist? Mit meinem Web Analytics Setup helfe ich dir, alle wichtigen Interaktionen auf deiner Seite datenschutzgerecht zu erfassen – von Klicks bis hin zu Käufen. Ich setze Tools wie Google Analytics 4 und den Google Tag Manager ein, um ein sauberes Tracking ohne großen Entwickleraufwand zu implementieren. So kannst du datenbasierte Entscheidungen treffen und den Erfolg deiner Marketingmaßnahmen präzise messen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reporting -->
+  <section class="section dark reporting" style={`--bg:url(${darkBg})`}>
+    <Wave position="top" />
+    <div class="wrap split">
+      <div>
+        <h2 class="eyebrow white"><a href="/web-analytics-beratung/">Website Reporting: Zahlen, die dir wirklich helfen</a></h2>
+        <p class="title">Mach deine Daten zum Erfolgsfaktor!</p>
+        <p>Zahlen sollen dir helfen, nicht verwirren. Ich erstelle individuelle Website-Reports, die genau auf deine Ziele abgestimmt sind. Ob Klicks, Conversions oder Umsatz – du bekommst Antworten, die wirklich zählen. Mit klaren Dashboards behältst du jederzeit den Überblick und sparst Zeit.</p>
+        <ul class="checks bold">
+          <li>Klarheit: Verständliche Dashboards statt Datenchaos</li>
+          <li>Fokus: Antworten auf genau die Fragen, die dich weiterbringen</li>
+          <li>Individualität: Reports, perfekt auf deine Ziele zugeschnitten</li>
+          <li>Effizienz: Spare Zeit mit automatisierten Analysen</li>
+          <li>Transparenz: Versehe den Erfolg deiner Maßnahmen auf einen Blick</li>
+        </ul>
+        <a class="btn white elementor-button" href="#kontakt">Jetzt individuelles Reporting anfragen</a>
+      </div>
+      <div><Img src="/img/2024/01/seo-admin-dashboard-ui-kit-min.png" alt="" width={500} /></div>
+    </div>
+    <Wave position="bottom" flip />
+  </section>
+
+  <!-- SEO -->
+  <section class="section">
+    <div class="wrap split">
+      <div><Img src="/img/2024/01/digital-marketing-concept-digital-marketing-8-min.png" alt="" width={560} /></div>
+      <div>
+        <h2 class="title"><a href="/seo-beratung/">SEO: Mehr Sichtbarkeit, mehr Erfolg</a></h2>
+        <p class="subtitle sub-lg">Erreiche mit gezielter Suchmaschinenoptimierung die richtige Zielgruppe, verbessere deine Rankings und steigere die Performance deiner Website nachhaltig</p>
+        <div class="points">
+          {seoPoints.map((p) => (
+            <div><img src={p.icon} alt="" width="44" height="44" loading="lazy" /><p>{p.text}</p></div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section dark cta" style={`--bg:url(${darkBg})`}>
+    <Wave position="top" />
+    <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-3-min.png" width={60} class="shape-ring c1" />
+    <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-7-min.png" width={60} class="shape-tri c2" />
+    <div class="wrap center">
+      <h3 class="title">Wie gut ist deine Website?</h3>
+      <a class="btn elementor-button" href="#kontakt">Kostenloser SEO Check</a>
+    </div>
+    <Wave position="bottom" />
+  </section>
+
+  <!-- Trainings -->
+  <section class="section">
+    <div class="wrap split">
+      <div>
+        <SectionHead eyebrow="Schulungen: Wissen aufbauen, das wirkt" heading="Google Analytics 4 & SEO praxisnah erklärt - für Teams und Einzelpersonen" pink href="/seminare/" />
+        <p>Du willst endlich verstehen, was wirklich hinter deinen Zahlen steckt – oder dein SEO-Wissen strategisch vertiefen? In meinen Schulungen vermittle ich dir oder deinem Team das nötige Know-how, um datenbasierte Entscheidungen selbstbewusst zu treffen. Ob Einführung in Google Analytics 4, technische Einblicke ins Tracking, maßgeschneiderte SEO-Strategien oder Dashboards in Looker Studio – die Inhalte richte ich individuell nach deinem Kenntnisstand und deinen Zielen aus. Klar, verständlich und direkt anwendbar im Alltag.</p>
+        <div class="points">
+          {trainingPoints.map((p) => (
+            <div><img src={p.icon} alt="" width="44" height="44" loading="lazy" /><p><strong>{p.b}</strong> {p.t}</p></div>
+          ))}
+        </div>
+      </div>
+      <div><Img src="/img/2024/01/digital-marketing-concept-digital-marketing-5-min.png" alt="" width={560} /></div>
+    </div>
+  </section>
+
+  <!-- Prices -->
+  <section class="section light prices" style={`--rocket:url(${rocketBg})`}>
+    <Wave position="top" />
+    <div class="wrap">
+      <SectionHead eyebrow="Freiberufliche SEO & Analytics Beratung" heading="So viel kostet der Spaß" center>
+        <p class="lead">Ich bin großer Fan von Transparenz. Deshalb findest du hier meine Preise. Du zahlst nur für das, was du brauchst. Keine versteckten Kosten oder Konditionen. Ich verkaufe ja keine Jamba Sparabos.</p>
+      </SectionHead>
+      <div class="tables">
+        {prices.map((p) => (
+          <article class:list={['table', { featured: p.ribbon }]}>
+            {p.ribbon && <span class="ribbon">{p.ribbon}</span>}
+            <header><h3>{p.name}</h3><p>{p.sub}</p></header>
+            <div class="price"><sup>€</sup>{p.price}<small>{p.period}</small></div>
+            <ul>{p.features.map((f) => <li><Fragment set:html={icons.circleCheck} />{f}</li>)}</ul>
+            <a class="btn elementor-button" href="#kontakt">{p.button}</a>
+          </article>
+        ))}
+      </div>
+    </div>
+    <Wave position="bottom" />
+  </section>
+
+  <Contact contact={contact} page="/" />
+  <Testimonials eyebrow="Rezensionen meiner Kunden" heading="Zufriedene Kunden seit 2020" />
+</Base>
+
+<style>
+  .home-hero { position: relative; height: min(56.25vw, 100vh); min-height: 560px; display: flex; align-items: flex-start; padding-top: clamp(170px, 16vw, 240px); overflow: hidden; background: linear-gradient(180deg, #2a1170 0%, #4b2896 55%, #fff 85%); }
+  .home-hero :global(.scene) { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .home-hero .wrap { position: relative; z-index: 2; text-align: center; }
+  .home-hero h1 { color: var(--white); font-size: clamp(32px, 5vw, 61px); line-height: 1.2; }
+  .home-hero h1 .typed { color: var(--pink); }
+
+  .portrait { position: relative; max-width: 470px; }
+  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; }
+  .ring { position: absolute; left: -10px; top: 0; width: 215px; z-index: 2; }
+  .badge { position: absolute; left: 10px; top: 40px; z-index: 3; width: 135px; height: 135px; border-radius: 50%; background: var(--pink); color: var(--white); display: grid; place-items: center; text-align: center; font: 700 15px/1.3 var(--font-head); padding: 20px; margin: 0; }
+  .about .badges { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 30px 0 40px; }
+  .about .badges > :global(*) { min-width: 0; }
+  .about .badges :global(img) { height: auto; max-height: 75px; width: auto; max-width: 100%; }
+
+  .services { padding-top: 40px; }
+  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+  .svc { background: var(--light); border-radius: var(--radius); padding: 40px 40px 34px; color: var(--text); transition: transform .25s, box-shadow .25s; }
+  .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); }
+  .svc img { width: 44px; height: 44px; margin-bottom: 24px; }
+  .svc h3 { font-size: 22px; margin-bottom: 14px; }
+  .svc p { font-size: 15px; line-height: 1.9; }
+
+  .reporting { padding: 140px 0; }
+  .reporting .eyebrow a { color: var(--white); }
+  .eyebrow.white { color: var(--white); }
+  .reporting .checks { margin-top: 30px; }
+
+  .title a { color: inherit; }
+  .sub-lg { font: 500 16px/1.8 var(--font-body); color: var(--primary); }
+  .points { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px; }
+  .points img { width: 44px; height: 44px; margin-bottom: 16px; }
+  .points p { font-size: 15px; line-height: 1.9; }
+
+  .cta { padding: 130px 0; }
+  .cta .title { color: var(--white); margin-bottom: 30px; }
+  .cta :global(.c1) { left: 10%; top: 40%; }
+  .cta :global(.c2) { right: 9%; top: 30%; }
+
+  .prices { padding: 130px 0 220px; background: var(--rocket) right bottom / 380px auto no-repeat, var(--light); }
+  .tables { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1000px; margin: 0 auto; align-items: center; }
+  .table { position: relative; overflow: hidden; background: #f8f9fa; border-radius: var(--radius); text-align: center; padding-bottom: 34px; box-shadow: var(--shadow); }
+  .table.featured { padding-bottom: 50px; }
+  .table header { background: var(--primary); color: var(--white); padding: 26px 20px 22px; }
+  .table h3 { color: var(--white); font-size: 24px; margin-bottom: 4px; }
+  .table header p { font-size: 13px; line-height: 1.5; }
+  .price { font: 800 64px/1 var(--font-head); color: var(--pink); padding: 40px 0 10px; }
+  .price sup { font-size: 24px; vertical-align: super; }
+  .price small { display: block; font: 400 15px/1.6 var(--font-body); color: var(--text); margin-top: 6px; }
+  .table ul { list-style: none; margin: 20px 40px 30px; padding: 0; text-align: left; font-size: 14px; }
+  .table li { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid #e0e0e0; }
+  .table li:last-child { border-bottom: 0; }
+  .table li :global(svg) { width: 16px; height: 16px; flex: none; }
+  .ribbon { position: absolute; top: 18px; right: -38px; transform: rotate(45deg); background: var(--pink); color: var(--white); font: 700 12px/1 var(--font-head); padding: 7px 40px; text-transform: uppercase; }
+
+  @media (max-width: 1100px) { .grid4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 900px) {
+    .tables { grid-template-columns: 1fr; max-width: 420px; }
+    .prices { background-size: 220px auto, auto; }
+    .portrait { margin: 0 auto; }
+  }
+  @media (max-width: 600px) {
+    .grid4, .points { grid-template-columns: 1fr; }
+    .home-hero { min-height: 480px; }
+    .ring { width: 150px; } .badge { width: 105px; height: 105px; font-size: 13px; padding: 12px; }
+  }
+</style>

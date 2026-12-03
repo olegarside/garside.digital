@@ -1,0 +1,11 @@
+---
+// Floating decorative shape (purely visual). Raster shapes are re-encoded to small WebP files.
+import { getImage } from 'astro:assets';
+import { lookup } from '../lib/images';
+interface Props { src: string; width: number; class?: string; style?: string }
+const { src, width, class: cls, style } = Astro.props;
+const meta = lookup(src);
+const img = meta ? await getImage({ src: meta, width: width * 2, format: 'webp', quality: 75 }) : null;
+const h = meta ? Math.round((width * meta.height) / meta.width) : width;
+---
+<img class:list={['deco', cls]} src={img ? img.src : src} alt="" width={width} height={h} loading="lazy" decoding="async" aria-hidden="true" style={style} />

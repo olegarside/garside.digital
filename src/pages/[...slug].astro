@@ -1,0 +1,13 @@
+---
+import ServicePage from '../layouts/ServicePage.astro';
+
+export function getStaticPaths() {
+  const pages = import.meta.glob<any>('../data/pages/*.json', { eager: true });
+  return Object.values(pages).map((m) => {
+    const page = m.default ?? m;
+    return { params: { slug: page.slug.replace(/^\/|\/$/g, '') }, props: { page } };
+  });
+}
+const { page } = Astro.props;
+---
+<ServicePage page={page} />

@@ -1,0 +1,210 @@
+{
+ "slug": "/web-analytics-beratung/piwik-pro-beratung/",
+ "pageId": "1333",
+ "meta": {
+  "title": "Piwik PRO Beratung 🔒 Datenschutzkonformes Web Analytics Setup",
+  "description": "Hol dir sauberes Tracking mit Piwik PRO – DSGVO-konform, präzise & flexibel. Ich unterstütze dich bei Einrichtung, Reporting & Migration von Google Analytics zu Piwik PRO",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Piwik PRO Beratung vom Freelancer",
+  "before": "Wechsle zu",
+  "words": [
+   "Piwik PRO",
+   "mehr Datenschutz",
+   "echter Datenhoheit",
+   "flexiblen Reports",
+   "GA4 Alternativen",
+   "besseren Insights"
+  ],
+  "after": "",
+  "text": "<p>Ich helfe dir beim Umstieg auf Piwik PRO – von der Konzeption bis zum Reporting. Ideal für Teams, die ihre Datenhoheit zurückgewinnen und gleichzeitig volle Analytics-Funktionalität behalten möchten.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Jetzt loslegen!",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/web-analytics-beratung.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Piwik PRO Beratung & Implementierung",
+  "heading": "Datenschutz bewahren. Daten verstehen. Erfolg messen.",
+  "items": [
+   {
+    "title": "Datenschutz & EU-Hosting",
+    "text": "Piwik PRO bietet Analytics mit höchstem Datenschutzstandard – DSGVO-konform, auf EU-Servern gehostet und mit voller Kontrolle über deine Daten.",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Flexibles Tracking & Tag Management",
+    "text": "Erstelle individuelle Tracking-Setups mit dem integrierten Tag Manager. Ideal für komplexe Websites, Conversion-Ziele oder Multi-Domain-Projekte.",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Reporting & Dashboards",
+    "text": "Von einfachen Traffic-Analysen bis zu detaillierten Funnel-Reports – alle Kennzahlen in einem übersichtlichen Dashboard, verständlich und teamfähig aufbereitet.",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Piwik PRO & Web-Analytics Erfahrung in vielen Branchen",
+  "heading": "Hier habe ich schon mitgewirkt"
+ },
+ "why": {
+  "eyebrow": "Warum ein Piwik PRO Freelancer die bessere Wahl ist",
+  "heading": "Erfahrung. Unabhängigkeit. Datenschutz im Fokus.",
+  "text": "<p>Ob Migration von GA4, neues Tracking-Setup oder datenschutzkonforme Analyse – als unabhängiger Freelancer helfe ich dir, Piwik PRO optimal einzurichten und zu verstehen.<br/>Du profitierst von über 15 Jahren Analytics- und SEO-Erfahrung, direkter Kommunikation und flexibler Abrechnung – ganz ohne Agenturumwege.</p>",
+  "items": [
+   {
+    "title": "Tracking, das deine SEO-Ergebnisse sichtbar macht",
+    "text": "Ich richte Piwik PRO so ein, dass du genau siehst, welche Seiten performen, wo Nutzer:innen abspringen und welche Keywords Conversions bringen – ohne Datenlücken oder Blindspots."
+   },
+   {
+    "title": "Datenschutzkonforme Analysen mit Mehrwert",
+    "text": "Sauberes Tracking ist mehr als nur Technik. Ich verbinde DSGVO-konforme Setups mit klaren Handlungsempfehlungen, die direkt in deine SEO-Strategie einfließen."
+   },
+   {
+    "title": "Daten verstehen, Potenziale erkennen",
+    "text": "Ich bereite Reports so auf, dass du Chancen schnell erkennst: Welche Seiten performen, welche Inhalte ranken – und wo Optimierung wirklich etwas bringt."
+   },
+   {
+    "title": "Freelancer-Flexibilität & ehrliche Beratung",
+    "text": "Kein Agentur-Overhead, keine langen Wege. Du bekommst direkte Unterstützung vom Experten – transparent, effizient und mit Fokus auf dein Projektziel."
+   }
+  ],
+  "cta": "Lass uns dein Tracking auf das nächste Level bringen!",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-4-min.png"
+ },
+ "services": {
+  "eyebrow": "Piwik PRO Features & Beratung im Überblick",
+  "heading": "So unterstütze ich dich beim Einsatz von Piwik PRO",
+  "text": "<p>Von Setup bis Reporting: So holst du mit Piwik PRO das Maximum aus deinen Daten heraus. DSGVO-konform, technisch sauber und perfekt auf deine SEO- und Marketingziele abgestimmt.</p>",
+  "items": [
+   {
+    "title": "Piwik PRO Setup & Implementierung",
+    "html": "<p>Ein sauberes Setup ist die Grundlage jeder erfolgreichen Datenanalyse. Ich helfe dir beim vollständigen Einrichten von <a href=\"https://piwikpro.de/\" rel=\"noopener\" target=\"_blank\">Piwik PRO Analytics Suite</a> – von der Property-Struktur über Tag Manager und Consent Manager bis zur Integration mit bestehenden Tools.<br/>Durch eine durchdachte Konfiguration erhältst du präzise Daten, die deine Marketing- und SEO-Strategie wirklich unterstützen.</p>"
+   },
+   {
+    "title": "Datenschutz & Consent Manager",
+    "html": "<p>Einer der größten Vorteile von Piwik PRO ist der eingebaute <a href=\"https://piwikpro.de/dsgvo-consent-manager/\" rel=\"noopener\" target=\"_blank\">Consent Manager</a>. Er ermöglicht DSGVO-, CCPA- und HIPAA-konforme Datenerhebung – gehostet in der EU und ohne Third-Party-Abhängigkeit.<br/>Ich unterstütze dich dabei, Consent-Flows einzurichten, Banner korrekt zu integrieren und Tracking-Skripte nur nach Einwilligung zu laden.</p>"
+   },
+   {
+    "title": "Migration von Google Analytics zu Piwik PRO",
+    "html": "<p>Viele Unternehmen suchen nach einer GA4-Alternative, die Datenschutz und Datenhoheit kombiniert. Ich begleite dich beim <a href=\"https://piwikpro.de/ga4-wissensbank/\" rel=\"noopener\" target=\"_blank\">Umstieg auf Piwik PRO</a> – inklusive Datenkonzept, Event-Mapping und Vergleichsreporting, damit keine wichtigen Metriken verloren gehen.<br/>Das Ergebnis: sauberes, vertrauenswürdiges Tracking, das sich nahtlos in deine bestehenden SEO- und Marketing-Dashboards einfügt.</p>"
+   },
+   {
+    "title": "Custom Dashboards & Reporting",
+    "html": "<p>Piwik PRO bietet mächtige Reporting-Funktionen – vom Data Explorer bis zur API-Anbindung. Ich erstelle individuelle Dashboards, die KPIs aus SEO, Paid Media und Conversions übersichtlich kombinieren.<br/>So siehst du auf einen Blick, welche Maßnahmen wirken, wo Potenzial steckt und wie du datenbasiert optimierst.</p>"
+   },
+   {
+    "title": "Schulung & Wissensaufbau",
+    "html": "<p>Ich zeige dir und deinem Team, wie ihr Piwik PRO selbstständig nutzt – praxisnah, verständlich und auf euer Setup zugeschnitten. Ob Dashboard-Erstellung, Event-Tracking oder Datenschutz-Basics: Nach der Schulung könnt ihr eure Daten souverän interpretieren und nutzen.</p>"
+   }
+  ],
+  "cta": "Lass uns dein Piwik PRO Setup angehen!",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-8-min.png"
+ },
+ "process": {
+  "eyebrow": "So läuft die Zusammenarbeit bei deiner Piwik PRO Beratung",
+  "heading": "Klarer Prozess. Verständliche Ergebnisse. Datenschutz im Fokus.",
+  "text": "<p>Ein gutes Analytics-Setup entsteht nicht zufällig, sondern durch klare Abstimmung und sauberes Vorgehen. Im ersten Schritt analysieren wir deine Ziele, dein aktuelles Tracking und mögliche Datenlücken. Anschließend richte ich Piwik PRO so ein, dass du verlässliche, DSGVO-konforme Daten erhältst – inklusive Schulung für dein Team. Nach Abschluss erhältst du eine Dokumentation, Dashboards und Empfehlungen für die Weiterentwicklung deiner Analysen.</p>",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-9-min.png",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Analyse",
+    "text": "Im ersten Schritt besprechen wir deine Ziele und prüfen dein aktuelles Tracking. So erkenne ich Potenziale, Lücken und die beste Vorgehensweise für dein Piwik PRO Setup."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Tracking-Setup & Umsetzung",
+    "text": "Ich richte Piwik PRO individuell für dich ein – inklusive Tag Manager, Consent Manager und passender Events. Technisch sauber, datenschutzkonform und exakt auf deine Website abgestimmt."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Übergabe & Erklärung",
+    "text": "Zum Abschluss erhältst du eine vollständige Dokumentation und eine persönliche Einführung in dein neues Tracking-System – damit du Piwik PRO sicher und eigenständig nutzen kannst."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für Piwik PRO Beratung & Setup",
+  "heading": "Klare Preise – transparent, fair und ohne Agenturumwege.",
+  "text": "<p>Du zahlst nur für echte Leistung – individuell, flexibel und genau nach deinem Bedarf.</p>",
+  "plans": [
+   {
+    "name": "Piwik PRO Beratung",
+    "features": [
+     "Unterstützung bei allen Fragen zu Piwik PRO Analytics, Tag Manager & Consent Manager",
+     "Analyse bestehender Tracking-Setups",
+     "Hilfe bei Fehlkonfigurationen oder Datenlücken",
+     "Beratung zu Migration, Hosting und API-Anbindungen",
+     "Flexibel buchbar – auch für kurze Projekte"
+    ],
+    "prefix": "€",
+    "price": "95",
+    "period": "pro Stunde"
+   },
+   {
+    "name": "Piwik PRO Setup",
+    "features": [
+     "Einrichtung von Piwik PRO Analytics Suite inkl. Tag Manager & Consent Manager",
+     "Tracking-Konzept, Events & Conversion-Messung",
+     "DSGVO-konformes Hosting (EU-Server) & Consent-Flows",
+     "Individuelles Dashboard & Reportings (z. B. Looker Studio)",
+     "Dokumentation + Abschluss-Call zur Einführung"
+    ],
+    "prefix": "ab €",
+    "price": "1.500",
+    "period": ""
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit für sauberes Tracking?",
+  "heading": "Ehrlich, direkt, persönlich – ich freue mich auf deine Anfrage.",
+  "html": "<p>Du möchtest dein Piwik PRO Setup professionell aufbauen oder bestehendes Tracking verbessern? Ich helfe dir bei der technischen Einrichtung, Datenschutz-Konfiguration und Auswertung deiner Daten – klar, transparent und ohne Agenturumwege. Und wenn du zusätzlich <a href=\"/seo-beratung/\">Unterstützung in SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics 4</a> brauchst, profitierst du von über 15 Jahren Erfahrung in beiden Welten.<br/>Erzähl mir kurz von deinem Projekt – ich melde mich mit einer ehrlichen Einschätzung und konkreten nächsten Schritten.</p>",
+  "about": "<p>Ich bin Ole – Freelancer mit Fokus auf Piwik PRO, Google Analytics 4 und nachhaltigem SEO. Ich arbeite transparent, praxisnah und ohne Marketing-Floskeln. Ob als externer Sparringspartner oder als Teil deines Teams: Du bekommst genau die Unterstützung, die dein Web-Tracking und deine Sichtbarkeit wirklich voranbringen.</p>",
+  "services": [
+   "Web Analytics Beratung",
+   "Tracking Setup & Optimierung",
+   "Dashboard & Reporting"
+  ],
+  "formName": "Analytics",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

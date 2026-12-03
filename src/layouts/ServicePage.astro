@@ -1,0 +1,28 @@
+---
+import Base from './Base.astro';
+import ServiceHero from '../components/ServiceHero.astro';
+import Cards from '../components/Cards.astro';
+import Industries from '../components/Industries.astro';
+import Why from '../components/Why.astro';
+import ServiceList from '../components/ServiceList.astro';
+import Process from '../components/Process.astro';
+import Pricing from '../components/Pricing.astro';
+import Contact from '../components/Contact.astro';
+import Testimonials from '../components/Testimonials.astro';
+
+// One template for all nine service pages (SEO, Web Analytics, Seminare and their sub pages);
+// the content of each page lives in src/data/pages/<slug>.json.
+interface Props { page: any }
+const { page } = Astro.props;
+---
+<Base title={page.meta.title} description={page.meta.description} ogType="article">
+  <ServiceHero hero={page.hero} />
+  <Cards cards={page.cards} />
+  <Industries eyebrow={page.industries.eyebrow} heading={page.industries.heading} />
+  <Why why={page.why} />
+  <ServiceList services={page.services} />
+  <Process process={page.process} />
+  <Pricing pricing={page.pricing} />
+  <Contact contact={page.contact} page={page.slug} />
+  <Testimonials eyebrow={page.testimonials.eyebrow} heading={page.testimonials.heading} />
+</Base>

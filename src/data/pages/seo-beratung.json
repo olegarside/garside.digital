@@ -1,0 +1,210 @@
+{
+ "slug": "/seo-beratung/",
+ "pageId": "656",
+ "meta": {
+  "title": "SEO Freelancer 🏆 15 Jahre Erfahrung in SEO Beratung",
+  "description": "Persönliche SEO Beratung vom erfahrenen Freelancer. Über 15 Jahre Erfahrung – für KMUs & Agenturen. Jetzt unverbindlich anfragen!",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "SEO Beratung vom Freelancer",
+  "before": "Optimiere deine",
+  "words": [
+   "Rankings",
+   "Inhalte",
+   "Website",
+   "Keywords",
+   "Backlinks",
+   "Sichtbarkeit"
+  ],
+  "after": "",
+  "text": "<p>Moin! Ich helfe dir, deine Website sichtbar zu machen – ohne Blabla, dafür mit Erfahrung und einem Plan, der wirklich passt!</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Jetzt im SEO durchstarten!",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/seo-beratung.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "SEO Freelancer für KMUs & Agenturen",
+  "heading": "Mehr Sichtbarkeit. Mehr Klicks. Mehr Kunden.",
+  "items": [
+   {
+    "title": "SEO Audit & technsiche Analyse",
+    "text": "Finde technische Fehler und ungenutzte Potenziale – inkl. klarer Maßnahmenliste",
+    "href": "/seo-beratung/seo-analysen/",
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Content & Keyword Strategien",
+    "text": "Verstehe deine Zielgruppe und erhalte eine Strategie, die wirklich gefunden wird",
+    "href": "/seo-beratung/content-marketing-strategie/",
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Linkbuilding & Offpage SEO",
+    "text": "Sichere dir hochwertige Backlinks für mehr Autorität und nachhaltig bessere Rankings",
+    "href": "/seo-beratung/linkbuilding/",
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "SEO Freelancer Erfahrung aus verschiedenen Branchen",
+  "heading": "Hier habe ich schon mitgewirkt"
+ },
+ "why": {
+  "eyebrow": "Warum ein SEO Freelancer die beste Wahl für dich ist",
+  "heading": "Kompetenz. Flexibilität. Ehrliche Beratung – ohne Umwege.",
+  "text": "<p>Mehr Sichtbarkeit bedeutet mehr Umsatz – aber nur mit der richtigen Strategie. Als SEO Freelancer biete ich dir Expertise aus 15 Jahren Erfahrung, ohne starre Strukturen oder unnötige Overhead-Kosten. Persönlich, flexibel und mit klarem Fokus auf Ergebnisse.</p>",
+  "items": [
+   {
+    "title": "Über 15 Jahre SEO-Erfahrung",
+    "text": "Von Technik bis Content – ich bringe fundiertes Wissen aus unzähligen Projekten und Branchen mit!"
+   },
+   {
+    "title": "Freelancer seit 2020 – flexibel und transparent",
+    "text": "Du bestimmst den Umfang. Ich rechne minutengenau ab, transparent und ohne versteckte Kosten."
+   },
+   {
+    "title": "Breites Branchen- und Tool Know-how",
+    "text": "Jede Branche tickt anders. Ich passe die SEO-Strategie an deine Welt an: ob E-Commerce, B2B, Pharma oder Tourismus."
+   },
+   {
+    "title": "Persönliche Beratung statt Agenturstrukturen",
+    "text": "Direkter Draht zu mir – keine Projektmanager, keine Bürokratie, keine Kopfschmerzen!"
+   }
+  ],
+  "cta": "Schick mir deine Anfrage, und wir legen los!",
+  "image": "/img/2025/09/VNU_M722_15.svg"
+ },
+ "services": {
+  "eyebrow": "SEO Leistungen im Überblick",
+  "heading": "So unterstütze ich dich als SEO Freelancer",
+  "text": "<p>Von Keyword-Strategie bis Linkbuilding: Ich helfe dir in allen Bereichen, die dein Ranking wirklich nach vorne bringen.</p>",
+  "items": [
+   {
+    "title": "Keyword Recherche & Marktanalyse",
+    "html": "<p>Die Keyword-Recherche bildet die Grundlage jeder erfolgreichen SEO-Strategie. Ich analysiere, wonach deine Zielgruppe wirklich sucht, und verbinde Suchvolumen, Wettbewerbsstärke und Nutzerintention. So lassen sich Chancen erkennen, die oft verborgen bleiben. Neben klassischen Tools fließen Markt- und Wettbewerbsdaten ein, um Keywords mit echtem Potenzial zu identifizieren. Ergebnis ist ein Fahrplan für Inhalte, der kurz- und langfristig funktioniert und genau die Kund:innen anspricht, die du erreichen willst – ohne Streuverluste. Grundlage ist immer die <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de\" rel=\"noopener\" target=\"_blank\">offizielle Google-Dokumentation zu hilfreichem Content</a>.</p>"
+   },
+   {
+    "title": "Content Strategie, Briefings & Optimierung",
+    "html": "<p>Content muss heute mehr leisten als reine Keyword-Platzierung. Ich entwickle Strategien, die auf Nutzer:innen zugeschnitten sind und gleichzeitig Suchmaschinen überzeugen. Dazu gehören präzise Briefings für Autor:innen, die alle relevanten Keywords, Formate und Strukturen enthalten. Bei bestehenden Inhalten prüfe ich <a href=\"/seo-beratung/content-marketing-strategie/\">in einem SEO Content-Audit</a>, welche Texte Potenzial haben, verbessert oder konsolidiert zu werden. So entstehen Inhalte, die fachlich stark sind, echte Mehrwerte bieten und langfristig Rankings sichern. Ziel: Texte, die gelesen, geteilt und von Google bevorzugt werden – im Sinne von <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de#eat\" rel=\"noopener\" target=\"_blank\">E-E-A-T und Qualitätssignalen</a>.</p>"
+   },
+   {
+    "title": "Technical SEO & Crawls",
+    "html": "<p><a href=\"/seo-beratung/seo-analysen/\">Technisches SEO</a> sorgt dafür, dass Google deine Website reibungslos crawlen und indexieren kann. Mit professionellen Crawls decke ich Probleme wie langsame Ladezeiten, fehlerhafte Indexierung oder Duplicate Content auf. Anschließend optimiere ich Struktur, interne Verlinkung und Performance – immer mit Blick auf Nutzerfreundlichkeit und Core Web Vitals. Auch Themen wie Mobile First, strukturierte Daten oder JavaScript SEO gehören dazu. Das Ergebnis: Eine stabile technische Basis, die Rankings absichert und Nutzer:innen überzeugt. Besonders wichtig sind hier die von Google definierten <a href=\"https://web.dev/vitals/\" rel=\"noopener\" target=\"_blank\">Core Web Vitals</a>.</p>"
+   },
+   {
+    "title": "Landingpage Optimierung (SEO & UX)",
+    "html": "<p>Eine gute Platzierung ist wertlos, wenn Nutzer:innen sofort abspringen. Deshalb optimiere ich Landingpages so, dass sie sowohl bei Google als auch bei deinen Kund:innen punkten. Dabei verbinde ich SEO mit UX: klare Strukturen, relevante Inhalte, schnelle Ladezeiten und überzeugende Call-to-Actions. So bleiben Besucher:innen länger, interagieren stärker und konvertieren häufiger. Besonders im E-Commerce und B2B sind optimierte Landingpages entscheidend für Umsatz und Leadgenerierung. Kurz gesagt: Mehr Sichtbarkeit, bessere Nutzererfahrung und höhere Conversion Rates – alles auf einer Seite vereint. Grundlage sind <a href=\"https://developers.google.com/search/docs/appearance/page-experience?hl=de\" rel=\"noopener\" target=\"_blank\">Googles Hinweise zur Seitenerfahrung</a>.</p>"
+   },
+   {
+    "title": "Offpage SEO & Linkbuilding",
+    "html": "<p>Backlinks sind immer noch einer der stärksten Ranking-Faktoren. Ein sauberes und starkes Linkprofil signalisiert Google Autorität und Vertrauen. Ich analysiere deine bestehende Linkstruktur, entferne toxische Links und entwickle eine nachhaltige Strategie für hochwertigen Linkaufbau. Dabei setze ich auf relevante Quellen, digitale PR und organische Methoden, die langfristig wirken. Ziel ist nicht Masse, sondern Qualität: wenige, aber starke Links, die dein Projekt wirklich weiterbringen. Google selbst warnt im <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=de#link-spam\" rel=\"noopener\" target=\"_blank\">Linkspam-Update</a> vor unnatürlichen Methoden – deshalb setze ich nur auf <a href=\"/seo-beratung/linkbuilding/\">sauberes und nachhaltiges Linkbuilding</a>.</p>"
+   }
+  ],
+  "cta": "Jetzt SEO Beratung starten!",
+  "image": "/img/2025/09/SEO-Website-Launching.svg"
+ },
+ "process": {
+  "eyebrow": "So läuft die Zusammenarbeit mit deinem SEO Freelancer",
+  "heading": "Strukturiert, transparent und ohne Umwege: So starten wir dein SEO-Projekt.",
+  "text": "<p>Eine erfolgreiche SEO-Strategie lebt von einem klaren Ablauf und ehrlicher Kommunikation. Im ersten Schritt schauen wir uns gemeinsam deine Website und Ziele an. Danach folgt eine detaillierte Analyse, in der technische, inhaltliche und strukturelle Schwachstellen sichtbar werden. Auf Basis dieser Ergebnisse erstelle ich einen konkreten Maßnahmenplan, den dein Team oder deine Agentur umsetzen kann. Ich selbst nehme keine technischen Änderungen vor, sondern unterstütze deine Entwickler:innen und Content-Manager:innen mit klaren Briefings.</p>",
+  "image": "/img/2025/09/technical-seo-audit.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Analyse",
+    "text": "Wir klären deine Ziele und prüfen die Website auf erste SEO-Potenziale für eine fundierte Zusammenarbeit."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "SEO Audit im Detail",
+    "text": "Im Audit analysiere ich technische und inhaltliche Schwachstellen – klar dokumentiert und nach Wirkung priorisiert."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Maßnahmenplan & Betreuung",
+    "text": "Dein Team erhält klare To-dos. Ich begleite beratend und briefe Entwickler:innen sowie Content-Manager:innen."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für SEO Beratung & SEO Audit",
+  "heading": "Transparente Preise – klar, fair und ohne versteckte Kosten.",
+  "text": "<p>Du zahlst nur für das, was dein Projekt wirklich braucht – flexibel, nachvollziehbar und ohne unnötige Pakete.</p>",
+  "plans": [
+   {
+    "name": "SEO Beratung",
+    "features": [
+     "Individuelle Unterstützung bei SEO-Fragen",
+     "Analyse von Rankings, Keywords & Wettbewerbern",
+     "Beratung zu Content & interner Verlinkung",
+     "Technische SEO-Checks auf Anfrage",
+     "Flexibel buchbar – auch kurzfristig"
+    ],
+    "prefix": "€",
+    "price": "95",
+    "period": "pro Stunde"
+   },
+   {
+    "name": "SEO Audit",
+    "features": [
+     "Vollständige Analyse von Technik, Content & Offpage",
+     "Detaillierter Maßnahmenplan mit Priorisierung",
+     "Übersicht zu Chancen & Risiken",
+     "Handlungsempfehlungen für dein Team",
+     "Abschluss-Call zur Besprechung der Ergebnisse"
+    ],
+    "prefix": "ab €",
+    "price": "1.500",
+    "period": ""
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit für bessere Rankings?",
+  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage.",
+  "html": "<p>Du suchst Unterstützung bei SEO – sei es mit einer klaren Strategie, einem Audit oder einfach einem frischen Blick von außen? Vielleicht brauchst du auch Hilfe bei <a href=\"/web-analytics-beratung/\">Web Analytics</a>, um deine Daten richtig zu verstehen. Erzähl mir kurz von deinem Projekt und ich melde mich mit ersten Einschätzungen bei dir.</p>",
+  "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in SEO und Web Analytics. Meine Zusammenarbeit ist direkt, transparent und ohne Marketing-Blabla. Du bekommst genau die Unterstützung, die du brauchst – ob als Ergänzung für dein Team oder für ein klar umrissenes Projekt.</p>",
+  "services": [
+   "Keyword Analyse & Content",
+   "Technical SEO Optimierung",
+   "Linkbuilding & Off-Page"
+  ],
+  "formName": "SEO Beratung",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

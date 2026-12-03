@@ -1,0 +1,210 @@
+{
+ "slug": "/web-analytics-beratung/",
+ "pageId": "445",
+ "meta": {
+  "title": "Google Analytics Beratung 🥇 vom zertifizierten Experten",
+  "description": "Moin! Ich bin Ole und biete dir individuelle Google Analytics Beratung und Setups an. Saubere Daten statt Chaos - mit GA4, GTM & Looker Studio.",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Google Analytics Beratung",
+  "before": "Wie performt",
+  "words": [
+   "dein Content?",
+   "dein Funnel?",
+   "dein Budget?",
+   "dein Traffic?",
+   "deine Kampagne?",
+   "dein User?"
+  ],
+  "after": "",
+  "text": "<p>Versteh deine Nutzer:innen, finde Tracking-Fehler und hol mehr aus deinen Daten raus – mit individueller Web Analytics Beratung, die zu deinem Projekt passt!</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Lass uns loslegen!",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/web-analytics-beratung.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Google Analytics Freelancer",
+  "heading": "Daten verstehen. Tracking optimieren. Entscheidungen treffen.",
+  "items": [
+   {
+    "title": "Tracking Setups & Optimierung",
+    "text": "DSGVO-konformes Tracking mit GA4 & Google Tag Manager",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Google Analytics 4 Beratung",
+    "text": "GA4 einrichten, analysieren & auf deine Ziele abstimmen",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Google Looker Studio Dashboards",
+    "text": "Individuelle Reports, automatisiert & leicht verständlich",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Google Analytics Erfahrung aus verschiedenen Branchen",
+  "heading": "Hier habe ich schon mitgewirkt"
+ },
+ "why": {
+  "eyebrow": "Warum du auf professionelle Web Analytics Beratung setzen solltest",
+  "heading": "Versteh deine Nutzer:innen, bevor du dein Budget verbrennst!",
+  "text": "<p>Ohne sauberes Tracking bleibt Online-Marketing oft blind. Ich helfe dir, das volle Potenzial deiner Daten auszuschöpfen – datenschutzkonform, verständlich und auf deine Ziele ausgerichtet.</p>",
+  "items": [
+   {
+    "title": "Tracking, das wirklich funktioniert",
+    "text": "Fehlerhafte oder fehlende Daten führen zu falschen Entscheidungen. Ich sorge für ein Setup, das zu deinem System passt!"
+   },
+   {
+    "title": "Fokus auf Datenschutz & Consent",
+    "text": "Ein gutes Tracking beginnt mit Vertrauen. Ich achte auf DSGVO, Consent Mode und funktionierende Cookie-Banner"
+   },
+   {
+    "title": "Daten, die du auch verstehst",
+    "text": "Keine endlosen Zahlenkolonnen: Ich liefere dir Reports, die dir wirklich helfen - visuell, kompakt und zielgerichtet."
+   },
+   {
+    "title": "Unterstützung, wenn du sie brauchst",
+    "text": "Egal ob Projekt, Audit oder schnelle Hilfe - als Freelancer bin ich flexibel buchbar und direkt erreichbar."
+   }
+  ],
+  "cta": "Tracking Probleme? Schreib mir!",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-4-min.png"
+ },
+ "services": {
+  "eyebrow": "Web Analytics Leistungen",
+  "heading": "Technisch sauber. Datenschutzkonform. Passend für dein Setup.",
+  "text": "<p>So unterstütze ich dich bei der Einrichtung und Optimierung deines Trackings – von GA4 bis Looker Studio!</p>",
+  "items": [
+   {
+    "title": "Google Tag Manager Setup & Optimierung",
+    "html": "<p>Ich setze den Google Tag Manager für dich so auf, dass dein Tracking modular, skalierbar und datenschutzkonform funktioniert. Dazu gehören individuell konfigurierte Trigger, Variablen und Tags – abgestimmt auf dein CMS oder Shopsystem. Die Einbindung des <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode?hl=de\" rel=\"noopener\" target=\"_blank\">Consent Mode v2</a> sowie ein sauberer Data Layer sind für mich dabei selbstverständlich. Ob Events, Scroll-Tracking oder benutzerdefinierte Parameter – ich baue dir eine nachhaltige und wartbare Tracking-Architektur.</p>"
+   },
+   {
+    "title": "Einrichtung von Google Analytics 4",
+    "html": "<p>Ich unterstütze dich bei der professionellen Einrichtung von Google Analytics 4, von der initialen Konfiguration bis zur Optimierung bestehender Setups. Dazu gehören benutzerdefinierte Events, Conversion-Ziele, Marketing-Kanäle, interne Traffic-Filterung und die passende Verknüpfung mit Google Ads. Ziel ist ein verständliches und auf deine Geschäftsziele abgestimmtes GA4-Setup, das dir belastbare Daten liefert – DSGVO-konform und klar dokumentiert.</p>"
+   },
+   {
+    "title": "E-Commerce Tracking mit GA4",
+    "html": "<p>Du betreibst einen Online-Shop? Dann ist korrektes E-Commerce-Tracking essenziell. Ich implementiere das GA4 Enhanced E-Commerce Tracking – inklusive Produktansichten, Warenkorbaktionen, Checkouts und Käufen. Dabei passe ich das Setup exakt auf dein Shopsystem (Shopify, WooCommerce, Shopware etc.) und deine Geschäftsziele an. So erhältst du belastbare Daten zur Performance deiner Produkte und Funnels – ideal zur Optimierung deiner Conversion Rate.</p>"
+   },
+   {
+    "title": "Cookie Consent & DSGVO-Konformität",
+    "html": "<p>Ich helfe dir, Cookie-Banner rechtskonform zu integrieren und dein gesamtes Tracking datenschutzfreundlich aufzusetzen. Ob Usercentrics, OneTrust, ConsentManager oder Piwik Pro – ich konfiguriere die Tools so, dass Tags erst nach Einwilligung feuern. Zusätzlich aktiviere ich den <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode?hl=de\" rel=\"noopener\" target=\"_blank\">Google Consent Mode (v2)</a>, unterstütze bei der Dokumentation und prüfe bestehende Setups. So schützt du deine User und bist auf der sicheren Seite.</p>"
+   },
+   {
+    "title": "Dashboards mit Looker Studio (ehemals Data Studio)",
+    "html": "<p>Ich entwickle interaktive Dashboards mit <a href=\"https://lookerstudio.google.com/overview\" rel=\"noopener\" target=\"_blank\">Looker Studio</a>, die deine Daten aus Google Analytics, Sistrix, Social Media oder anderen Quellen zentral zusammenführen. Die Reports sind übersichtlich, individuell aufbereitet und automatisch aktualisiert – ideal für Teams, Stakeholder oder Agenturkunden. Ich zeige dir, wie du mit wenigen Klicks siehst, was wirklich wichtig ist: Conversion-Pfade, Kanalleistung oder Zielerreichung.</p>"
+   }
+  ],
+  "cta": "Kostenlose Ersteinschätzung sichern!",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-8-min.png"
+ },
+ "process": {
+  "eyebrow": "Google Analytics Freelancer",
+  "heading": "Ein klarer Prozess - für sauberes Tracking und verständliche Daten.",
+  "text": "<p>Jede Website und jedes Unternehmen ist anders – darum ist meine Beratung immer individuell. Ich begleite dich Schritt für Schritt: von der Analyse deines aktuellen Setups über die technische Umsetzung bis hin zur verständlichen Erklärung deiner Daten. Egal ob punktuelles Projekt oder langfristige Unterstützung: du bekommst einen klaren Prozess und persönliche Betreuung vom zertifizierten Analytics Freelancer.</p>",
+  "image": "/img/2025/07/digital-marketing-concept-digital-marketing-9-min.png",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Analyse",
+    "text": "Im ersten Gespräch klären wir Ziele, prüfen dein aktuelles Setup und identifizieren erste Optimierungspotenziale."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Tracking-Setup & Umsetzung",
+    "text": "Ich implementiere oder optimiere dein Tracking – mit GA4, Tag Manager & Consent Tools. Technisch sauber & DSGVO-konform."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Übergabe & Erklärung",
+    "text": "Du erhältst eine verständliche Einführung in dein Setup, plus Dokumentation und optional weiterführenden Support oder Schulung."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für Google Analytics Beratung & Tracking Setup",
+  "heading": "Transparente Preise – ohne Buzzwords oder Kleingedrucktes.",
+  "text": "<p>Du zahlst nur für das, was du brauchst – fair, flexibel und ohne Abo-Fallen.</p>",
+  "plans": [
+   {
+    "name": "Web Analytics Beratung",
+    "features": [
+     "Individuelle Unterstützung bei Tracking-Fragen",
+     "Audit bestehender Setups (GA4, GTM, Consent)",
+     "Hilfe bei Fehlern und Datenlücken",
+     "Beratung bei Tool-Auswahl & Integrationen",
+     "Flexibel buchbar – auch kurzfristig"
+    ],
+    "prefix": "€",
+    "price": "95",
+    "period": "pro Stunde"
+   },
+   {
+    "name": "Analytics Setup",
+    "features": [
+     "Einrichtung von GA4 & Google Tag Manager",
+     "Events, Conversions & Data Layer Integration",
+     "DSGVO-Konfiguration inkl. Consent Mode",
+     "Looker Studio Dashboard (Basis-Version)",
+     "Dokumentation & Übergabe-Call"
+    ],
+    "prefix": "ab €",
+    "price": "1.500",
+    "period": ""
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit für bessere Daten?",
+  "heading": "Unkompliziert, persönlich, ehrlich: ich freue mich auf deine Anfrage",
+  "html": "<p>Du brauchst Unterstützung beim Setup oder der Optimierung deines Web Trackings? Ob GA4, Tag Manager oder Consent Management: ich helfe dir dabei, dein Analytics sauber und nachhaltig aufzusetzen. Und wenn du zusätzlich jemanden brauchst, der bei SEO den Überblick behält, bekommst du das direkt mit dazu. Schreib mir kurz, worum’s geht – ich melde mich mit einer ehrlichen Einschätzung.</p>",
+  "about": "<p>Ich bin Ole, Freelancer mit Fokus auf Google Analytics 4, Tracking-Optimierung und nachhaltigem SEO. Ich arbeite direkt, transparent und ohne Buzzword-Bingo. Ob als externer Sparringspartner oder als verlängerter Arm deines Teams: Du bekommst genau die Unterstützung, die dein Projekt gerade braucht!</p>",
+  "services": [
+   "Web Analytics Beratung",
+   "Tracking Setup & Optimierung",
+   "Dashboard & Reporting"
+  ],
+  "formName": "Analytics",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

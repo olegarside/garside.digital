@@ -1,0 +1,69 @@
+---
+import Logo from './Logo.astro';
+import { icons } from './Icons';
+import { footerServices, site } from '../data/site';
+import { bgUrl } from '../lib/images';
+const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
+---
+<footer class="site-footer" style={bg ? `--bg:url(${bg})` : undefined}>
+  <div class="wave top" aria-hidden="true">
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#fff" d="M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z" /></svg>
+  </div>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <Logo />
+        <p class="about">Ich bin ein Web Analytics Experte und SEO Freelancer mit Fokus auf Transparenz, Genauigkeit und Verständlichkeit.</p>
+        <div class="social">
+          <a href={`mailto:${site.email}`} aria-label="E-Mail" data-track="contact_click"><Fragment set:html={icons.envelope} /></a>
+          <a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Fragment set:html={icons.linkedin} /></a>
+          <a href={site.xing} target="_blank" rel="noopener" aria-label="Xing"><Fragment set:html={icons.xing} /></a>
+        </div>
+      </div>
+      <div>
+        <h2 class="fh">Dienstleistungen</h2>
+        <ul class="links">
+          {footerServices.map((s) => <li><a href={s.href}><Fragment set:html={icons.circleDot} />{s.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h2 class="fh">Kontakt</h2>
+        <p><a class="mail" href={`mailto:${site.email}`} data-track="contact_click"><Fragment set:html={icons.envelope} />{site.email}</a></p>
+        <a href="/kontakt/" class="btn elementor-button dark">Kostenlose Analyse</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>©{new Date().getFullYear()} – Ole Garside</span>
+      <nav aria-label="Rechtliches">
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutzerklärung</a>
+        <a href="#uc-settings">Cookie-Einstellungen</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+<style>
+  .site-footer { position: relative; color: var(--white); padding: 130px 0 30px; background: var(--grad); overflow: hidden; }
+  .site-footer > .wrap { position: relative; z-index: 2; }
+  .cols { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: 50px; padding-bottom: 50px; border-bottom: 1px solid rgba(255,255,255,.25); }
+  .about { margin: 24px 0; font-size: 15px; max-width: 280px; }
+  .social { display: flex; gap: 10px; }
+  .social a { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--white); color: var(--primary); }
+  .social a:hover { background: var(--pink); color: var(--white); }
+  .social :global(svg) { width: 15px; height: 15px; }
+  .fh { color: var(--white); font-size: 20px; margin: 8px 0 22px; }
+  .links { list-style: none; margin: 0; padding: 0; }
+  .links a { display: inline-flex; align-items: center; gap: 10px; color: var(--white); font: 500 17px/2.4 var(--font-head); }
+  .links a:hover, .mail:hover { color: var(--pink); }
+  .links :global(svg) { width: 12px; height: 12px; }
+  .mail { display: inline-flex; align-items: center; gap: 12px; color: var(--white); }
+  .mail :global(svg) { width: 17px; height: 17px; }
+  .btn.dark { margin-top: 10px; background: var(--deep); box-shadow: none; }
+  .btn.dark:hover { background: var(--pink); }
+  .bottom { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; padding-top: 24px; font-size: 15px; }
+  .bottom nav { display: flex; flex-wrap: wrap; }
+  .bottom nav a { color: var(--white); padding: 0 8px; border-left: 1px solid rgba(255,255,255,.6); }
+  .bottom nav a:first-child { border-left: 0; }
+  .bottom nav a:hover { color: var(--pink); }
+  @media (max-width: 900px) { .cols { grid-template-columns: 1fr; gap: 30px; } .site-footer { padding-top: 90px; } }
+</style>

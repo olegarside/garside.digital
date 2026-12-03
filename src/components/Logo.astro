@@ -1,0 +1,15 @@
+---
+interface Props { dark?: boolean }
+const { dark = false } = Astro.props;
+---
+<a href="/" class:list={['logo', { dark }]} title="Startseite">
+  <img src="/img/2024/01/ole-gitzbrecht-logo_blue.svg" alt="" width="40" height="40" />
+  <span class="o">Ole</span> <span class="g">Garside</span>
+</a>
+<style>
+  .logo { display: inline-flex; align-items: center; gap: 0 8px; font: 800 26px/1 var(--font-head); text-decoration: none; }
+  .logo img { width: 40px; height: 40px; }
+  .o { color: var(--pink); }
+  .g { color: var(--white); }
+  .dark .g { color: var(--text); }
+</style>

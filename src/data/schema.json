@@ -1,0 +1,1377 @@
+{
+ "global": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Organization",
+    "@id": "https://garside.digital/#organization",
+    "name": "Garside.digital",
+    "alternateName": "Ole Garside",
+    "url": "https://garside.digital/",
+    "email": "ole@garside.digital",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://garside.digital/img/brand/logo.png",
+     "width": 1000,
+     "height": 1000
+    },
+    "description": "Garside.digital ist die Beratung von Ole Garside für Web Analytics, Tracking und SEO. Seit über 15 Jahren unterstützt er Unternehmen und Agenturen remote bei sauberem Tracking, datenbasierten Entscheidungen und nachhaltiger Sichtbarkeit in Google.",
+    "founder": {
+     "@id": "https://garside.digital/#person"
+    },
+    "contactPoint": {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "email": "ole@garside.digital",
+     "url": "https://garside.digital/kontakt/",
+     "availableLanguage": [
+      "de",
+      "en"
+     ]
+    }
+   },
+   {
+    "@type": "Person",
+    "@id": "https://garside.digital/#person",
+    "name": "Ole Garside",
+    "alternateName": "Ole Gitzbrecht",
+    "jobTitle": "Berater für Web Analytics und SEO",
+    "description": "Ole Garside berät seit über 15 Jahren Unternehmen und Agenturen zu Web Analytics, Tracking und Suchmaschinenoptimierung.",
+    "url": "https://garside.digital/",
+    "image": "https://garside.digital/img/brand/ole-garside.jpg",
+    "worksFor": {
+     "@id": "https://garside.digital/#organization"
+    },
+    "knowsLanguage": [
+     "de",
+     "en"
+    ],
+    "knowsAbout": [
+     "Suchmaschinenoptimierung",
+     "Technisches SEO",
+     "Content Marketing",
+     "Linkbuilding",
+     "Web Analytics",
+     "Google Analytics 4",
+     "Google Tag Manager",
+     "Server-Side Tagging",
+     "Consent Mode",
+     "Piwik PRO",
+     "Looker Studio"
+    ],
+    "sameAs": [
+     "https://www.linkedin.com/in/ole-garside-87650976",
+     "https://www.xing.com/profile/Ole_Garside"
+    ]
+   }
+  ]
+ },
+ "pages": {
+  "/datenschutz/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/datenschutz/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/datenschutz/",
+         "name": "Datenschutzvereinbarung"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebSite",
+      "@id": "https://garside.digital/#website",
+      "url": "https://garside.digital",
+      "name": "Garside.digital",
+      "alternateName": "Ole Garside",
+      "publisher": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "inLanguage": "de"
+     },
+     {
+      "@type": "AboutPage",
+      "@id": "https://garside.digital/#webpage",
+      "url": "https://garside.digital/",
+      "name": "SEO & Web Analytics Freelancer | Ole Garside",
+      "datePublished": "2024-01-30T12:09:42+01:00",
+      "dateModified": "2026-12-02T21:34:10+01:00",
+      "about": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "inLanguage": "de"
+     }
+    ]
+   }
+  ],
+  "/impressum/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/impressum/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/impressum/",
+         "name": "Impressum"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "/kontakt/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebSite",
+      "@id": "https://garside.digital/#website",
+      "url": "https://garside.digital",
+      "name": "Garside.digital",
+      "alternateName": "Ole Garside",
+      "publisher": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "inLanguage": "de"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/kontakt/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/kontakt/",
+         "name": "Kontakt"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "ContactPage",
+      "@id": "https://garside.digital/kontakt/#webpage",
+      "url": "https://garside.digital/kontakt/",
+      "name": "Kontakt - Garside.digital",
+      "datePublished": "2025-07-18T17:55:13+02:00",
+      "dateModified": "2026-04-12T04:29:10+02:00",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "inLanguage": "de",
+      "breadcrumb": {
+       "@id": "https://garside.digital/kontakt/#breadcrumb"
+      }
+     }
+    ]
+   }
+  ],
+  "/seminare/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seminare/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seminare/",
+         "name": "Seminare"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seminare/#service",
+      "name": "Online Marketing Seminare",
+      "serviceType": "Schulung",
+      "description": "Praxisnahe Schulungen zu SEO, Web Analytics und Content-Strategie, als halbtägiger Workshop oder Tagesseminar, online oder bei dir vor Ort, auf dein Team zugeschnitten.",
+      "url": "https://garside.digital/seminare/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": [
+       {
+        "@type": "ServiceChannel",
+        "name": "Remote (Online)",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       },
+       {
+        "@type": "ServiceChannel",
+        "name": "Vor Ort nach Absprache",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       }
+      ],
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Einzel-Workshop (halbtägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 950,
+         "priceCurrency": "EUR"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Tagesseminar (ganztägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1800,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seminare/seo-schulungen/#service"
+       },
+       {
+        "@id": "https://garside.digital/seminare/google-analytics-schulungen/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seminare/#webpage",
+      "url": "https://garside.digital/seminare/",
+      "name": "Online Marketing Schulungen & Seminare",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seminare/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seminare/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/seminare/google-analytics-schulungen/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seminare/google-analytics-schulungen/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seminare/",
+         "name": "Seminare"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/seminare/google-analytics-schulungen/",
+         "name": "Google Analytics Schulungen"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seminare/google-analytics-schulungen/#service",
+      "name": "Google Analytics Schulung",
+      "serviceType": "Schulung",
+      "description": "Google-Analytics-Schulungen zu GA4, Tag Manager und Looker Studio: Daten richtig lesen, Tracking selbst prüfen und Berichte bauen, die Entscheidungen stützen.",
+      "url": "https://garside.digital/seminare/google-analytics-schulungen/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": [
+       {
+        "@type": "ServiceChannel",
+        "name": "Remote (Online)",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       },
+       {
+        "@type": "ServiceChannel",
+        "name": "Vor Ort nach Absprache",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       }
+      ],
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Workshop (halbtägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 950,
+         "priceCurrency": "EUR"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Tagesseminar (ganztägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1800,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seminare/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seminare/google-analytics-schulungen/#webpage",
+      "url": "https://garside.digital/seminare/google-analytics-schulungen/",
+      "name": "Google Analytics Schulung vom Freelancer",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seminare/google-analytics-schulungen/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seminare/google-analytics-schulungen/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/seminare/seo-schulungen/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seminare/seo-schulungen/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seminare/",
+         "name": "Seminare"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/seminare/seo-schulungen/",
+         "name": "SEO Schulungen"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seminare/seo-schulungen/#service",
+      "name": "SEO Schulung",
+      "serviceType": "Schulung",
+      "description": "SEO-Schulungen für Einsteiger und Fortgeschrittene: Keyword-Recherche, OnPage, technisches SEO und Linkaufbau mit Beispielen aus deinem eigenen Projekt.",
+      "url": "https://garside.digital/seminare/seo-schulungen/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": [
+       {
+        "@type": "ServiceChannel",
+        "name": "Remote (Online)",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       },
+       {
+        "@type": "ServiceChannel",
+        "name": "Vor Ort nach Absprache",
+        "serviceUrl": "https://garside.digital/kontakt/"
+       }
+      ],
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "SEO Workshop (halbtägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 950,
+         "priceCurrency": "EUR"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "SEO Seminar (ganztägig)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1800,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seminare/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seminare/seo-schulungen/#webpage",
+      "url": "https://garside.digital/seminare/seo-schulungen/",
+      "name": "SEO Schulung für Einsteiger und Fortgeschrittene",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seminare/seo-schulungen/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seminare/seo-schulungen/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/seo-beratung/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seo-beratung/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/",
+         "name": "SEO Beratung"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seo-beratung/#service",
+      "name": "SEO Beratung",
+      "serviceType": "Suchmaschinenoptimierung",
+      "description": "Persönliche SEO-Beratung für KMU, Agenturen und Inhouse-Teams: technische Analyse, Keyword- und Content-Strategie sowie klare Prioritäten für mehr Sichtbarkeit in Google. Remote, nach Aufwand abgerechnet.",
+      "url": "https://garside.digital/seo-beratung/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "SEO Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "SEO Audit",
+        "url": "https://garside.digital/seo-beratung/seo-analysen/",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seo-beratung/seo-analysen/#service"
+       },
+       {
+        "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#service"
+       },
+       {
+        "@id": "https://garside.digital/seo-beratung/linkbuilding/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seo-beratung/#webpage",
+      "url": "https://garside.digital/seo-beratung/",
+      "name": "SEO Beratung vom Freelancer",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seo-beratung/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seo-beratung/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/seo-beratung/content-marketing-strategie/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/",
+         "name": "SEO Beratung"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/",
+         "name": "Content Marketing Strategie"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#service",
+      "name": "Content Marketing Strategie",
+      "serviceType": "Content-Marketing-Beratung",
+      "description": "Datenbasierte Content-Strategie: Themen- und Keyword-Recherche, Content Audit, Redaktionsplanung und Optimierung bestehender Texte, damit Inhalte gefunden und gelesen werden.",
+      "url": "https://garside.digital/seo-beratung/content-marketing-strategie/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Content Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Content Audit",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seo-beratung/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#webpage",
+      "url": "https://garside.digital/seo-beratung/content-marketing-strategie/",
+      "name": "Content Marketing mit Strategie & Struktur",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/seo-beratung/linkbuilding/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seo-beratung/linkbuilding/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/",
+         "name": "SEO Beratung"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/linkbuilding/",
+         "name": "Linkbuilding"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seo-beratung/linkbuilding/#service",
+      "name": "Linkbuilding & Offpage-SEO",
+      "serviceType": "Linkaufbau",
+      "description": "Nachhaltiger Linkaufbau ohne Linkfarmen: Backlink-Audit, Wettbewerbsanalyse, Digital PR und redaktionelles Outreach für themenrelevante Verlinkungen, transparent dokumentiert.",
+      "url": "https://garside.digital/seo-beratung/linkbuilding/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Linkbuilding Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Backlink-Aufbau",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seo-beratung/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seo-beratung/linkbuilding/#webpage",
+      "url": "https://garside.digital/seo-beratung/linkbuilding/",
+      "name": "Linkbuilding Agentur & Freelancer",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seo-beratung/linkbuilding/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seo-beratung/linkbuilding/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     },
+     {
+      "@type": "FAQPage",
+      "mainEntity": [
+       {
+        "@type": "Question",
+        "name": "Warum ist Linkbuilding für SEO essenziell?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Backlinks gehören laut Google Search Central zu den zentralen Signalen für Vertrauen und Autorität. Jeder hochwertige Link zeigt Google, dass deine Inhalte relevant und empfehlenswert sind. Richtig eingesetzt, stärkt Linkbuilding also nicht nur dein Ranking, sondern auch deine Markenbekanntheit und Reichweite. Wichtig ist, auf natürliche, thematisch passende Links zu setzen – ohne gekaufte oder automatisierte Netzwerke, die langfristig schaden können. Ein strategischer Linkaufbau ist daher einer der wirkungsvollsten Hebel im SEO."
+        }
+       },
+       {
+        "@type": "Question",
+        "name": "Was macht einen guten von einem schlechten Backlink aus?",
+        "acceptedAnswer": {
+         "@type": "Answer",
+         "text": "Ein guter Link entsteht, weil dein Inhalt echten Mehrwert bietet und von relevanten Websites empfohlen wird. Faktoren wie Themenrelevanz, Autorität der verlinkenden Domain und Platzierung im redaktionellen Umfeld spielen dabei die Hauptrolle. Schlechte Links stammen häufig aus gekauften Netzwerken, irrelevanten Verzeichnissen oder Kommentarspams – und können laut Google’s Spam-Richtlinien sogar zu manuellen Maßnahmen führen. Qualität geht also immer vor Quantität."
+        }
+       }
+      ],
+      "@id": "https://garside.digital/seo-beratung/linkbuilding/#faq",
+      "isPartOf": {
+       "@id": "https://garside.digital/seo-beratung/linkbuilding/#webpage"
+      }
+     }
+    ]
+   }
+  ],
+  "/seo-beratung/seo-analysen/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/seo-beratung/seo-analysen/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/",
+         "name": "SEO Beratung"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/seo-beratung/seo-analysen/",
+         "name": "SEO Analysen"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/seo-beratung/seo-analysen/#service",
+      "name": "SEO Analyse & SEO Audit",
+      "serviceType": "SEO-Audit",
+      "description": "Gründliche SEO-Analyse deiner Website: Technik, Indexierung, Keywords, Inhalte und Wettbewerb, mit priorisiertem Maßnahmenplan und gemeinsamer Besprechung der Ergebnisse.",
+      "url": "https://garside.digital/seo-beratung/seo-analysen/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "SEO Analyse & Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "SEO Audit (Einmal-Analyse)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/seo-beratung/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/seo-beratung/seo-analysen/#webpage",
+      "url": "https://garside.digital/seo-beratung/seo-analysen/",
+      "name": "SEO Analyse & SEO Audits vom Freelancer",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/seo-beratung/seo-analysen/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/seo-beratung/seo-analysen/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/web-analytics-beratung/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/web-analytics-beratung/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/web-analytics-beratung/",
+         "name": "Web Analytics Beratung"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/web-analytics-beratung/#service",
+      "name": "Google Analytics & Web Analytics Beratung",
+      "serviceType": "Web-Analytics-Beratung",
+      "description": "Einrichtung, Prüfung und Auswertung von Google Analytics 4, Google Tag Manager, Server-Side Tagging und Consent Mode, mit Dashboards in Looker Studio. Für verlässliche Daten und DSGVO-konformes Tracking.",
+      "url": "https://garside.digital/web-analytics-beratung/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Web Analytics Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Analytics Setup",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/web-analytics-beratung/#webpage",
+      "url": "https://garside.digital/web-analytics-beratung/",
+      "name": "Google Analytics Beratung",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/web-analytics-beratung/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/web-analytics-beratung/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/web-analytics-beratung/piwik-pro-beratung/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": "1",
+        "item": {
+         "@id": "https://garside.digital",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "2",
+        "item": {
+         "@id": "https://garside.digital/web-analytics-beratung/",
+         "name": "Web Analytics Beratung"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": "3",
+        "item": {
+         "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/",
+         "name": "Piwik Pro Beratung"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#service",
+      "name": "Piwik PRO Beratung & Implementierung",
+      "serviceType": "Web-Analytics-Beratung",
+      "description": "Einrichtung und Optimierung von Piwik PRO Analytics, Tag Manager und Consent Manager, inklusive Reporting und Migration von Google Analytics. Datenschutzfreundliches Tracking mit Daten in der EU.",
+      "url": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Deutschland"
+       },
+       {
+        "@type": "Country",
+        "name": "Österreich"
+       },
+       {
+        "@type": "Country",
+        "name": "Schweiz"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "KMU, Agenturen und Inhouse-Teams"
+      },
+      "availableLanguage": [
+       "de",
+       "en"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (Online)",
+       "serviceUrl": "https://garside.digital/kontakt/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Piwik PRO Beratung",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 95,
+         "priceCurrency": "EUR",
+         "unitCode": "HUR",
+         "unitText": "Stunde"
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Piwik PRO Setup",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 1500,
+         "priceCurrency": "EUR"
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/web-analytics-beratung/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#webpage",
+      "url": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/",
+      "name": "Piwik PRO Beratung vom Freelancer",
+      "inLanguage": "de",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

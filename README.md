@@ -1,0 +1,102 @@
+# garside.digital
+
+Website of **Garside.digital** – Ole Garside, freelance consultant for Web Analytics, Tracking and SEO.
+
+This repository is the static rebuild of the former WordPress/Elementor site: same URLs, same content, same design,
+same tracking, but without a CMS, plugins or database. Built with [Astro](https://astro.build), served by a
+Cloudflare Worker with static assets.
+
+| | WordPress (Dec 2026) | This build |
+|---|---|---|
+| Lighthouse mobile, performance (home / SEO page) | 73–82 / 59–73 | 98 / 95 |
+| CSS files per page | 33–37 | 0 (inlined, ~15 KB) |
+| JavaScript before first paint | jQuery + Elementor (render-blocking) | none |
+| Hosting | Managed WordPress + Cloudflare cache | Cloudflare Workers (static assets) |
+| Plugins to maintain | 10+ | 0 |
+
+_Measured locally with Lighthouse 12 (mobile emulation), tracking enabled._
+
+## How it works
+
+```
+src/
+  data/pages/*.json   content of the 9 service pages (SEO, Web Analytics, Seminare + sub pages)
+  data/schema.json    Schema.org JSON-LD (Organization + Person on every page, Service/WebPage per page)
+  data/legal.json     Impressum and Datenschutzerklärung (HTML)
+  data/shared.json    industries carousel and client testimonials
+  data/site.ts        navigation, contact data, tracking IDs, noindex switch
+  layouts/            Base (head, consent, GTM) and the shared ServicePage template
+  components/         one component per section type (hero, cards, accordion, pricing, contact form, …)
+  pages/              home, kontakt, impressum, datenschutz, 404 and the [...slug] route for service pages
+  scripts/            typing headline, lazy Lottie, carousels, contact form
+worker/index.ts       Cloudflare Worker: only handles POST /api/kontakt, everything else is static
+scripts/headers.mjs   writes dist/_headers (security headers, caching, X-Robots-Tag on staging)
+public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in structured data)
+```
+
+- **Content** was migrated from the live WordPress pages (rendered HTML), so text, headings and meta titles match
+  1:1. The URLs (with trailing slash) are identical, which allows a move without losing rankings.
+- **Images** from `/wp-content/uploads/` live in `src/assets/img/` with the same year/month path and are converted
+  to AVIF/WebP with responsive `srcset` at build time. Decorative SVGs and Lottie JSON are served from `public/`.
+- **Lottie animations** are kept (as on the old site) but loaded lazily with `lottie-web`'s light build: only when an
+  animation scrolls into view, the large home hero scene only after the page has finished loading.
+- **No layout shift**: the typing headline reserves the width of its longest word; every image has dimensions.
+
+## Tracking and consent
+
+Unchanged from the WordPress setup, so the existing GTM container keeps working without edits:
+
+- **Usercentrics** Web CMP v3 (settings ID in `src/data/site.ts`), Consent Mode v2 (basic) is configured inside GTM.
+- **Google Tag Manager** `GTM-KLC8S7HH`, loaded first-party from the server-side tagging endpoint
+  `https://data.garside.digital` (self-hosted sGTM), with Google's CDN as fallback.
+- The class names GTM listens to are kept on purpose: `.elementor-button` (CTA clicks), `form.elementor-form` with
+  `name="Kontakt"` (form_view, form_start) and `.elementor-message-success` after a successful submit (generate_lead).
+- Footer link `#uc-settings` reopens the consent settings.
+
+`PUBLIC_GTM_ID=off` builds the site without GTM and Usercentrics.
+
+## Contact form
+
+`POST /api/kontakt` in `worker/index.ts`: validation → honeypot → **Cloudflare Turnstile** → e-mail to Ole.
+Turnstile is loaded only when the form comes near the viewport. Mail goes out through whichever backend is set up:
+
+1. Cloudflare Email Service / Email Routing: a `send_email` binding named `EMAIL` in `wrangler.jsonc`, or
+2. [Resend](https://resend.com): secret `RESEND_API_KEY`.
+
+Secrets are never stored in this repository: `npx wrangler secret put TURNSTILE_SECRET` (and `RESEND_API_KEY`).
+
+## Staging vs. production
+
+`PUBLIC_NOINDEX` (default `true`) controls indexing:
+
+- `true` (staging): `<meta name="robots" content="noindex, nofollow">`, `X-Robots-Tag: noindex, nofollow` on every
+  response and `robots.txt` with `Disallow: /`.
+- `false` (production): indexable, `robots.txt` allows crawling and links the sitemap.
+
+Canonical URLs always point to `https://garside.digital/`.
+
+## Local development
+
+```bash
+npm install
+npm run dev        # http://localhost:4321 (Astro only)
+npm run preview    # build + wrangler dev: static files, headers, redirects and the form endpoint
+```
+
+## Deployment (Cloudflare Workers Builds)
+
+1. Cloudflare dashboard → Workers & Pages → Create → Import a repository → `olegarside/garside.digital`.
+2. Project name `garside-digital` (must match `name` in `wrangler.jsonc`).
+3. Build command `npm run build`, deploy command `npx wrangler deploy`.
+4. Build variables: `NODE_VERSION=22`, `PUBLIC_NOINDEX=true` for staging.
+5. Worker → Settings → Domains & Routes → add `staging.garside.digital` as Custom Domain.
+6. Secrets: `TURNSTILE_SECRET` (and `RESEND_API_KEY` if Resend is used).
+
+Every push to `main` deploys; other branches get preview URLs.
+
+## Go-live checklist (later)
+
+- Set `PUBLIC_NOINDEX=false`, add `garside.digital` + `www.garside.digital` as custom domains, redirect www → apex.
+- Turn off the Cloudflare Google Tag Gateway for the zone if it would inject a second GTM snippet.
+- Update the privacy policy (hosting is now Cloudflare instead of Raidboxes; Optimole and WordPress are gone).
+- Search Console: submit `https://garside.digital/sitemap-index.xml`, watch coverage for a few weeks.

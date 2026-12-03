@@ -1,0 +1,56 @@
+---
+// Contact form. Class names mirror the old Elementor form on purpose: the GTM container
+// (form_view, form_start, generate_lead) listens to .elementor-form and .elementor-message-success.
+import { turnstileSitekey } from '../data/site';
+interface Props { services: string[]; name?: string; button?: string; page?: string }
+const { services, name = 'Kontakt', button = 'Anfrage senden', page = '' } = Astro.props;
+const uid = Math.random().toString(36).slice(2, 8);
+---
+<div class="elementor-widget elementor-widget-form form-box">
+  <form class="elementor-form" id={`form-${uid}`} name={name} method="post" action="/api/kontakt" data-sitekey={turnstileSitekey} novalidate>
+    <input type="hidden" name="form_name" value={name} />
+    <input type="hidden" name="page" value={page} />
+    <div class="hp" aria-hidden="true"><label>Firma <input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+    <label class="sr-only" for={`n-${uid}`}>Name</label>
+    <input id={`n-${uid}`} type="text" name="name" placeholder="Name" autocomplete="name" required maxlength="200" />
+    <label class="sr-only" for={`e-${uid}`}>E-Mail</label>
+    <input id={`e-${uid}`} type="email" name="email" placeholder="Email" autocomplete="email" required maxlength="200" />
+    <label class="sr-only" for={`w-${uid}`}>Website</label>
+    <input id={`w-${uid}`} type="text" name="website" placeholder="Website" autocomplete="url" required maxlength="300" />
+    <fieldset>
+      <legend class="sr-only">Services</legend>
+      {services.map((s) => <label class="cb"><input type="checkbox" name="services" value={s} /> {s}</label>)}
+    </fieldset>
+    <label class="sr-only" for={`m-${uid}`}>Nachricht</label>
+    <textarea id={`m-${uid}`} name="message" rows="4" placeholder="Wie kann ich dir helfen?" maxlength="5000"></textarea>
+    <div class="ts"></div>
+    <button type="submit" class="btn white">{button}</button>
+    <p class="note">Mit dem Absenden werden deine Angaben zur Bearbeitung der Anfrage verwendet. Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+    <div class="msg" role="status" aria-live="polite"></div>
+  </form>
+</div>
+<script>
+  import { initForms } from '../scripts/form';
+  initForms();
+</script>
+<style>
+  .form-box { background: var(--grad-form); border-radius: var(--radius); padding: 50px 60px; box-shadow: var(--shadow); position: relative; z-index: 2; }
+  form { display: flex; flex-direction: column; gap: 18px; }
+  input[type='text'], input[type='email'], textarea { width: 100%; border: 0; border-radius: 6px; padding: 10px 14px; font: 15px/1.6 var(--font-body); color: var(--text); background: var(--white); }
+  textarea { resize: vertical; min-height: 100px; }
+  input::placeholder, textarea::placeholder { color: #8b8fb0; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 2px; }
+  .cb { color: var(--white); font-size: 15px; display: flex; align-items: center; gap: 8px; cursor: pointer; }
+  .cb input { width: 15px; height: 15px; accent-color: var(--pink); }
+  .btn { align-self: flex-start; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .note { color: rgba(255,255,255,.8); font-size: 12px; line-height: 1.6; margin: 0; }
+  .note a { color: var(--white); text-decoration: underline; }
+  .ts:empty { display: none; }
+  .msg:empty { display: none; }
+  .msg { border-radius: 6px; padding: 12px 16px; font-size: 15px; line-height: 1.6; background: var(--white); }
+  .msg:global(.elementor-message-success) { color: #0a7a3d; }
+  .msg:global(.elementor-message-danger) { color: #b00020; }
+  [aria-invalid='true'] { outline: 2px solid var(--pink); }
+  @media (max-width: 600px) { .form-box { padding: 34px 22px; } }
+</style>

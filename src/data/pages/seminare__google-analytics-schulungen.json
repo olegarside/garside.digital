@@ -1,0 +1,210 @@
+{
+ "slug": "/seminare/google-analytics-schulungen/",
+ "pageId": "1270",
+ "meta": {
+  "title": "Google Analytics Schulung (GA4) 🎓 Praxisnah & individuell",
+  "description": "Lerne, Daten richtig zu lesen & GA4 sicher einzurichten. Individuelle Google Analytics Schulung mit echten Beispielen & persönlicher Betreuung.",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Google Analytics Schulung vom Freelancer",
+  "before": "Verstehe deine",
+  "words": [
+   "Daten",
+   "Nutzer:innen",
+   "Conversions",
+   "Kanäle",
+   "Berichte",
+   "Trackings",
+   "Performance"
+  ],
+  "after": "",
+  "text": "<p>Moin! In meiner Google Analytics Schulung lernst du, Daten richtig zu lesen, zu interpretieren und für bessere Entscheidungen zu nutzen.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Jetzt Termin anfragen",
+   "href": "#kontakt"
+  },
+  "lottie": "/lottie/data-analytics-seminar.json",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Google Analytics Schulung – Tracking, GA4 & Dashboards für Teams",
+  "heading": "Praxisnah. Verständlich. Direkt anwendbar.",
+  "items": [
+   {
+    "title": "Tracking-Setup & Tag Manager",
+    "text": "Sauberes Fundament mit DataLayer, Consent-Logik und Tag Manager – für präzises und skalierbares Tracking",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Google Analytics 4 Events & Conversions",
+    "text": "Lerne, wie du Events planst, Conversions einrichtest und in GA4 die Daten findest, die wirklich zählen",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Reporting & Dashboards",
+    "text": "Erstelle klare Reports und Looker-Studio-Dashboards, die dein Team versteht – ohne Zahlenchaos",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Angebot anfragen",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Google Analytics Schulung mit Branchenkenntnis",
+  "heading": "Projekte quer durch alle Bereiche"
+ },
+ "why": {
+  "eyebrow": "Warum eine individuelle Google Analytics Schulung die beste Wahl ist",
+  "heading": "Erfahrung, Praxis und Verständnis statt Standard-Seminar",
+  "text": "<p>Jede Schulung sollte so individuell sein wie die Daten, mit denen du arbeitest. Mit über 15 Jahren Erfahrung in <a href=\"/seo-beratung/\">SEO</a>, <a href=\"/web-analytics-beratung/\">Web Analytics und Datenstrategie</a> vermittle ich Wissen, das direkt anwendbar ist. Ohne starre Module, ohne Agenturprozesse – dafür mit echtem Praxisbezug und persönlicher Betreuung.</p>",
+  "items": [
+   {
+    "title": "Über 15 Jahre Erfahrung mit Daten und Performance",
+    "text": "Ich zeige, wie du Google Analytics in der Praxis einsetzt und Daten wirklich verstehst. Meine Schulungen basieren auf realen Projekten aus E-Commerce, B2B, Tourismus und Healthcare."
+   },
+   {
+    "title": "Flexibel und transparent aufgebaut",
+    "text": "Ob Einzeltraining oder Team-Workshop: Die Inhalte richten sich nach deinem Wissenstand und Ziel. Du zahlst nur für die Zeit, die wir wirklich nutzen."
+   },
+   {
+    "title": "Branchen- und Tool-Know-how",
+    "text": "Ich kenne die Herausforderungen verschiedener Branchen und arbeite mit allen gängigen Systemen – von Shopify und WordPress bis zu individuellen Tag-Manager-Setups."
+   },
+   {
+    "title": "Persönliche Schulung statt Folien-Vortrag",
+    "text": "Statt anonymer Seminare bekommst du direkten Austausch, praxisnahe Beispiele und Antworten auf deine konkreten Fragen."
+   }
+  ],
+  "cta": "Starte jetzt mit deiner Google Analytics Schulung!",
+  "image": "/img/2025/09/online-marketing-seminar.svg"
+ },
+ "services": {
+  "eyebrow": "Google Analytics Schulungen: Inhalte & Themen im Überblick",
+  "heading": "So lernst du, Daten wirklich zu verstehen",
+  "text": "<p>Von Tracking-Setup bis Reporting: praxisnahes Wissen für dein Team.</p>",
+  "items": [
+   {
+    "title": "Einführung in Google Analytics 4",
+    "html": "<p><a href=\"https://support.google.com/analytics/answer/10089681\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 (GA4)</a> ist das aktuelle Analysetool von Google und funktioniert völlig anders als sein Vorgänger Universal Analytics. In der Schulung lernst du die wichtigsten Konzepte kennen – vom Event-basierten Datenmodell bis zu Metriken wie „Engaged Sessions“ oder „Active Users“. Wir gehen Schritt für Schritt durch den Aufbau der Oberfläche, sehen uns Berichte, Exploratives und die Bibliothek an und besprechen, wie du eigene KPIs definierst. So bekommst du ein solides Fundament, um deine Website- oder Kampagnendaten selbstständig zu analysieren.</p>"
+   },
+   {
+    "title": "Tracking-Setup & Event-Konfiguration",
+    "html": "<p>Ein sauberes Setup entscheidet darüber, ob du später belastbare Daten erhältst. In diesem Teil lernst du, wie du Events planst, Parameter definierst und Conversions korrekt anlegst. Wir richten gemeinsam ein Tracking über den Google Tag Manager ein, testen Events im DebugView und besprechen Best Practices für Naming Conventions und DataLayer-Strukturen. Du verstehst danach, wie ein durchdachtes Tracking-Konzept funktioniert und wie du Fehler oder doppelte Messungen erkennst, bevor sie dir Analysen verfälschen.</p>"
+   },
+   {
+    "title": "Datenschutz & Consent Management",
+    "html": "<p>Webanalyse endet nicht beim technischen Setup – sie muss auch datenschutzkonform umgesetzt sein. Ich erkläre, wie du den <a href=\"https://support.google.com/google-ads/answer/10000067\" rel=\"noopener\" target=\"_blank\">Consent-Modus v2</a> in GA4 implementierst, IP-Anonymisierung aktivierst und Tags nur dann auslöst, wenn Nutzer:innen zugestimmt haben. Außerdem gehen wir auf den Umgang mit Consent-Bannern, Tag Manager Triggern und DataLayer-Ereignissen ein. Ziel ist, dass du rechtssicher misst und deine Nutzer:innen transparent informierst.</p>"
+   },
+   {
+    "title": "Analyse & Berichte in GA4",
+    "html": "<p>Hier lernst du, wie du Daten in Google Analytics 4 wirklich liest und interpretierst. Wir bauen gemeinsam Standardberichte um, erstellen Explorative Analysen (z. B. Funnel, Pfade oder Segmentvergleiche) und erkennen, welche Kennzahlen für deine Ziele relevant sind. Du lernst, wie du Nutzergruppen vergleichst, Trends erkennst und aus den Daten konkrete Handlungsempfehlungen ableitest. Nach diesem Modul weißt du, welche Berichte für Management, Marketing oder Redaktion wirklich wichtig sind – und wie du sie anpasst.</p>"
+   },
+   {
+    "title": "Dashboards & Visualisierung mit Looker Studio",
+    "html": "<p>Im letzten Modul geht es um das Zusammenspiel von GA4 und <a href=\"https://cloud.google.com/looker/docs/studio\" rel=\"noopener\" target=\"_blank\">Looker Studio</a>. Wir verbinden dein Analytics-Konto, erstellen übersichtliche Dashboards und gestalten Reports, die auch ohne Fachwissen verständlich sind. Ich zeige dir, wie du Filter, Zeitvergleiche und benutzerdefinierte KPIs integrierst, damit du oder dein Team regelmäßig fundierte Entscheidungen treffen können. Durch praxisnahe Beispiele siehst du, wie aus Daten klare Insights werden.</p>"
+   }
+  ],
+  "cta": "Jetzt Google Analytics Seminar anfragen!",
+  "image": "/img/2025/09/technical-seo-audit.svg"
+ },
+ "process": {
+  "eyebrow": "So läuft dein Google Analytics Seminar ab",
+  "heading": "Klarer Ablauf, praxisnahes Lernen und greifbare Ergebnisse",
+  "text": "<p>Damit du das Maximum aus deiner Google Analytics Schulung mitnimmst, läuft jedes Seminar nach einem klaren und transparenten Ablauf. Im ersten Gespräch legen wir gemeinsam die Ziele und den Wissensstand fest. Darauf aufbauend folgt die Schulung – individuell, praxisorientiert und mit deinen echten Daten. Anschließend erhältst du eine Zusammenfassung, weiterführende Materialien und Tipps, um das Gelernte direkt im Alltag umzusetzen. So bleibt das Wissen nicht in Folien, sondern wird zum echten Mehrwert.</p>",
+  "image": "/img/2025/09/online-marketing-schulung.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon Kurzanalyse",
+    "title": "Erstgespräch & Zielsetzung",
+    "text": "Gemeinsam klären wir Themen, Vorkenntnisse und Ziele, damit die Schulung genau zu deinem Projekt passt."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon Analyse und Beratung",
+    "title": "Schulung & Praxisbeispiele",
+    "text": "Ich erkläre die Inhalte Schritt für Schritt und zeige sie direkt in deinem GA4-Setup oder anhand realer Beispiele."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon Freelancer Beratung",
+    "title": "Nachbesprechung & Unterlagen",
+    "text": "Nach dem Google Analytics Seminar erhältst du alle Inhalte, Dashboards und Empfehlungen als Unterlage zur weiteren Nutzung."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Preise für Google Analytics Schulungen & Seminare",
+  "heading": "Transparente Kosten, praxisnahe Inhalte und individuelle Vorbereitung",
+  "text": "<p>Du erhältst ein passendes Angebot mit Vorbereitung, Praxisübungen und Nachbetreuung – klar kalkuliert und ohne versteckte Kosten.</p>",
+  "plans": [
+   {
+    "name": "Einzel-Workshops",
+    "features": [
+     "Halbtägige Schulung (ca. 4 Stunden)",
+     "Inkl. 3–5 Stunden Vorbereitung",
+     "Training anhand deiner echten Analytics-Daten",
+     "Unterlagen & Empfehlungen im Anschluss",
+     "Online oder vor Ort möglich"
+    ],
+    "prefix": "ab",
+    "price": "950",
+    "period": "€"
+   },
+   {
+    "name": "Tagesseminare",
+    "features": [
+     "Ganztägiges Seminar (7–8 Stunden)",
+     "Individuelle Agenda & Praxisbeispiele",
+     "Interaktive Übungen mit Looker Studio & Tag Manager",
+     "Mehrtagesschulungen auf Anfrage verfügbar"
+    ],
+    "prefix": "ab",
+    "price": "1.800",
+    "period": "€"
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Bereit, Google Analytics wirklich zu verstehen?",
+  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "html": "<p>Du möchtest lernen, wie du Google Analytics richtig einsetzt oder suchst ein Seminar für dein Team?</p><p>Ob Grundlagen, GA4-Einrichtung oder Reporting mit Looker Studio – ich gestalte die Schulung individuell nach deinen Zielen. Wenn du stattdessen Unterstützung bei <a href=\"/seo-beratung/\">SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics Beratung</a> brauchst, helfe ich dir natürlich auch dort weiter.</p>",
+  "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Web Analytics und SEO. Meine Schulungen und Beratungen sind praxisnah, klar strukturiert und ohne unnötiges Marketing-Gerede. Du bekommst genau die Unterstützung, die du brauchst – egal ob für dein Team, ein spezielles Projekt oder zur langfristigen Optimierung deiner Datenstrategie.</p>",
+  "services": [
+   "SEO Schulung",
+   "Google Analytics Seminar",
+   "Online Marketing Beratung"
+  ],
+  "formName": "Schulung",
+  "button": "Anfrage senden"
+ },
+ "testimonials": {
+  "eyebrow": "Rezensionen meiner Kunden",
+  "heading": "Zufriedene Kunden seit 2020"
+ }
+}

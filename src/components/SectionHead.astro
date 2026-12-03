@@ -1,0 +1,20 @@
+---
+// Old-site heading pattern: the small pink line is the h2 (kept for SEO parity), the big line is visual title.
+interface Props { eyebrow: string; heading: string; center?: boolean; pink?: boolean; href?: string | null; level?: 'h1' | 'h2' }
+const { eyebrow, heading, center = false, pink = false, href, level = 'h2' } = Astro.props;
+const E = level;
+---
+<div class:list={['section-head', { center }]}>
+  {pink ? (
+    <>
+      <E class="title-pink">{href ? <a href={href}>{eyebrow}</a> : eyebrow}</E>
+      <p class="subtitle">{heading}</p>
+    </>
+  ) : (
+    <>
+      <E class="eyebrow">{eyebrow}</E>
+      <p class="title" set:html={heading} />
+    </>
+  )}
+  <slot />
+</div>
