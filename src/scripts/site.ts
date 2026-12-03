@@ -106,3 +106,38 @@ document.addEventListener('click', (e) => {
   const w = window as unknown as { __ucCmp?: { showSecondLayer?: () => void }; UC_UI?: { showSecondLayer?: () => void } };
   w.__ucCmp?.showSecondLayer?.() ?? w.UC_UI?.showSecondLayer?.();
 });
+
+// 5) Entrance animations like the Elementor ones (fadeInUp / fadeInLeft / fadeInRight, staggered cards).
+// Only elements below the fold get them, so nothing visible on load is hidden (no LCP or CLS cost).
+// Without JavaScript or with reduced motion everything simply stays visible.
+if (!reduced && 'IntersectionObserver' in window) {
+  const rules: [string, string, number?][] = [
+    ['.split > :first-child, .contact .grid > :first-child', 'left'],
+    ['.split > :last-child, .contact .grid > :last-child', 'right'],
+    ['.grid4 > *, .cards > *, .plans > *, .tables > *, .steps > *, .points > *', 'up', 150],
+    ['.section-head, .carousel, .cta .wrap > *', 'up'],
+  ];
+  const marked = new Set<Element>();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      const el = e.target as HTMLElement;
+      el.classList.add('in');
+      // Hand control back to the element's own transitions (e.g. card hover) once the entrance is done.
+      setTimeout(() => { el.classList.remove('anim', 'up', 'left', 'right', 'in'); el.style.removeProperty('--d'); }, 1600);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  const fold = innerHeight;
+  rules.forEach(([sel, dir, stagger]) => {
+    document.querySelectorAll<HTMLElement>(`main ${sel.split(', ').join(', main ')}`).forEach((el) => {
+      if (marked.has(el) || [...marked].some((m) => m.contains(el) || el.contains(m))) return;
+      if (el.closest('.home-hero, .hero, .page-title') || el.getBoundingClientRect().top < fold) return;
+      marked.add(el);
+      const i = stagger && el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+      if (i) el.style.setProperty('--d', `${Math.min(i, 4) * (stagger ?? 0)}ms`);
+      el.classList.add('anim', dir);
+      io.observe(el);
+    });
+  });
+}

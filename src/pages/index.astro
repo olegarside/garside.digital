@@ -54,12 +54,14 @@ const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-
 const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 700);
 ---
 <Base title={meta.title} description={meta.description}>
-  <!-- Hero: full-width Lottie scene (sky, planets, clouds, rocket) behind the typing headline -->
+  <!-- Hero: full-width Lottie scene (sky, planets, clouds) behind the typing headline and the rocket,
+       laid out like the Elementor container (padding-top 300px, headline at 25%, rocket 50vh). -->
   <section class="home-hero">
-    <Lottie src="/lottie/background.json" ratio="auto" fit="xMidYMid slice" class="scene" delay />
-    <div class="wrap">
+    <Lottie src="/lottie/background.json" ratio="16 / 9" class="scene" delay />
+    <div class="head">
       <h1>Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true">optimieren</span></span></h1>
     </div>
+    <img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" />
   </section>
 
   <!-- About -->
@@ -208,11 +210,38 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 </Base>
 
 <style>
-  .home-hero { position: relative; height: min(56.25vw, 100vh); min-height: 560px; display: flex; align-items: flex-start; padding-top: clamp(170px, 16vw, 240px); overflow: hidden; background: linear-gradient(180deg, #2a1170 0%, #4b2896 55%, #fff 85%); }
-  .home-hero :global(.scene) { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
-  .home-hero .wrap { position: relative; z-index: 2; text-align: center; }
-  .home-hero h1 { color: var(--white); font-size: clamp(32px, 5vw, 61px); line-height: 1.2; }
+  .home-hero { position: relative; z-index: 0; min-height: 100vh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
+  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, #4a2783 0%, #2f1569 62%, #fff 100%); }
+  .home-hero .head { padding-left: 25%; }
+  .home-hero h1 { color: var(--white); font-size: 3.5rem; line-height: 1.6; margin-bottom: 100px; }
   .home-hero h1 .typed { color: var(--pink); }
+  .rocket { align-self: center; height: 50vh; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
+  @keyframes rocket-in { from { opacity: 0; transform: translateY(60px); } }
+  @keyframes rocket-float { 50% { transform: translateY(-10px); } }
+  @media (min-width: 2400px) { .home-hero .head { padding-left: 30%; } }
+  @media (max-width: 1366px) {
+    .home-hero .head { padding-left: 10%; }
+    .home-hero h1 { margin-bottom: 150px; }
+    .rocket { height: 30vh; }
+  }
+  @media (max-width: 1200px) {
+    .home-hero { min-height: 75vh; }
+    .home-hero h1 { font-size: 3rem; }
+    .rocket { height: 25vh; }
+  }
+  @media (max-width: 1024px) {
+    .home-hero { min-height: 50vh; padding-top: 240px; }
+    .home-hero .head { padding-left: 20%; }
+    .home-hero h1 { font-size: 2rem; margin-bottom: 0; }
+    .rocket { height: 200px; }
+  }
+  @media (max-width: 880px) { .home-hero { padding-top: 190px; } }
+  @media (max-width: 767px) {
+    .home-hero { min-height: 35vh; padding: 0 0 20px; }
+    .rocket { order: -1; height: 150px; margin-top: 100px; }
+    .home-hero .head { padding: 0 var(--gutter); margin: 30px 0 30px; }
+    .home-hero h1 { color: var(--text); font-size: 1.6rem; }
+  }
 
   .portrait { position: relative; max-width: 470px; }
   .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; }
@@ -227,21 +256,22 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .svc { background: var(--light); border-radius: var(--radius); padding: 40px 40px 34px; color: var(--text); transition: transform .25s, box-shadow .25s; }
   .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); }
   .svc img { width: 44px; height: 44px; margin-bottom: 24px; }
-  .svc h3 { font-size: 22px; margin-bottom: 14px; }
-  .svc p { font-size: 15px; line-height: 1.9; }
+  .svc h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
+  .svc p { font-size: 16px; line-height: 2; }
 
-  .reporting { padding: 140px 0; }
+  .reporting { padding: 120px 0 150px; --grad: linear-gradient(180deg, #190f4d 0%, #492978 100%); }
+  .about .split { grid-template-columns: 5fr 7fr; }
   .reporting .eyebrow a { color: var(--white); }
   .eyebrow.white { color: var(--white); }
   .reporting .checks { margin-top: 30px; }
 
   .title a { color: inherit; }
-  .sub-lg { font: 500 16px/1.8 var(--font-body); color: var(--primary); }
+  .sub-lg { font: 500 18px/1.8 var(--font-body); color: var(--primary); }
   .points { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px; }
   .points img { width: 44px; height: 44px; margin-bottom: 16px; }
-  .points p { font-size: 15px; line-height: 1.9; }
+  .points p { font-size: 16px; line-height: 2; }
 
-  .cta { padding: 130px 0; }
+  .cta { padding: 130px 0; --grad: linear-gradient(90deg, #492978 0%, #190f4d 100%); }
   .cta .title { color: var(--white); margin-bottom: 30px; }
   .cta :global(.c1) { left: 10%; top: 40%; }
   .cta :global(.c2) { right: 9%; top: 30%; }
@@ -264,13 +294,13 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 
   @media (max-width: 1100px) { .grid4 { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 900px) {
+    .about .split { grid-template-columns: 1fr; }
     .tables { grid-template-columns: 1fr; max-width: 420px; }
     .prices { background-size: 220px auto, auto; }
     .portrait { margin: 0 auto; }
   }
   @media (max-width: 600px) {
     .grid4, .points { grid-template-columns: 1fr; }
-    .home-hero { min-height: 480px; }
     .ring { width: 150px; } .badge { width: 105px; height: 105px; font-size: 13px; padding: 12px; }
   }
 </style>

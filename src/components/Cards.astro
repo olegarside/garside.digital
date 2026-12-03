@@ -21,12 +21,12 @@ const { cards } = Astro.props;
 <style>
   .cards-sec { padding-top: 60px; }
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; }
-  .card { text-align: center; padding: 50px 34px; display: flex; flex-direction: column; align-items: center; }
+  .card { text-align: center; padding: 70px 34px 60px; display: flex; flex-direction: column; align-items: center; }
   .icon { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 26px; background: radial-gradient(circle at 50% 70%, var(--primary) 0 45%, var(--violet) 100%); box-shadow: 0 0 30px rgba(194, 24, 250, .55); }
   .icon img { width: 56px; height: 56px; filter: brightness(0) invert(1); }
-  h3 { font-size: 22px; margin-bottom: 14px; }
+  h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
   h3 a { color: inherit; }
   h3 a:hover { color: var(--pink); }
-  .card p { font-size: 15px; line-height: 1.8; margin-bottom: 22px; flex: 1; }
+  .card p { font-size: 16px; line-height: 2; margin-bottom: 22px; flex: 1; }
   @media (max-width: 900px) { .cards { grid-template-columns: 1fr; gap: 30px; } }
 </style>

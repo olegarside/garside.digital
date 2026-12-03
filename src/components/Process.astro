@@ -32,9 +32,9 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.
   </div>
 </div>
 <style>
-  .proc { padding: 150px 0 200px; }
+  .proc { padding: 150px 0 200px; --grad: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%); }
   .eyebrow.white { color: var(--white); }
-  .text { font-size: 15px; }
+  .text { font-size: 16px; line-height: 2; }
   .img img { width: 100%; max-width: 520px; margin: 0 auto; }
   .steps-wrap { position: relative; margin-top: -130px; z-index: 3; padding-bottom: 40px; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
@@ -42,6 +42,6 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.
   .step :global(img) { width: 110px; height: auto; margin-bottom: -40px; position: relative; z-index: 2; }
   .step .card { padding: 54px 30px 30px; width: 100%; flex: 1; }
   .step h3 { font-size: 20px; margin-bottom: 12px; }
-  .step p { font-size: 15px; line-height: 1.9; }
+  .step p { font-size: 16px; line-height: 2; }
   @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .proc { padding-bottom: 170px; } }
 </style>

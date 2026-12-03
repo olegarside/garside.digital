@@ -36,28 +36,41 @@ const path = Astro.url.pathname;
   });
 </script>
 <style>
-  .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); }
-  .topbar { display: flex; justify-content: flex-end; align-items: center; gap: 18px; padding: 8px 0; font-size: 14px; border-bottom: 1px solid rgba(255,255,255,.3); }
+  /* Matches the Elementor header: 1280px wide, 20px from the top, topbar with a light rule, 18px nav. */
+  .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); padding-top: 20px; }
+  .site-header > .wrap { max-width: calc(1280px + 2 * var(--gutter)); }
+  .topbar { display: flex; justify-content: flex-end; align-items: center; gap: 22px; min-height: 43px; padding-bottom: 4px; font: 500 15px/1.6 var(--font-body); border-bottom: 1px solid rgba(215, 225, 244, .35); }
   .topbar a { color: var(--white); display: inline-flex; align-items: center; gap: 8px; }
   .topbar a:hover { color: var(--pink); }
-  .topbar :global(svg) { width: 14px; height: 14px; }
-  .bar { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 20px; }
+  .topbar :global(svg) { width: 15px; height: 15px; }
+  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 92px; gap: 20px; }
+  .bar :global(.logo) { font-size: 30px; }
+  .bar :global(.logo img) { width: 50px; height: 50px; }
   nav { display: flex; align-items: center; gap: 30px; }
   nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 30px; }
-  nav ul a { color: var(--white); font: 500 17px/1.2 var(--font-head); }
+  nav ul a { color: var(--white); font: 500 18px/1.2 var(--font-head); }
   nav ul a:hover, nav ul a[aria-current] { color: var(--pink); }
+  nav .btn { font-size: 18px; padding: 18px 24px; }
   .burger { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
   .burger span { display: block; width: 26px; height: 3px; margin: 5px 0; background: var(--white); border-radius: 2px; transition: transform .25s, opacity .25s; }
   .burger[aria-expanded='true'] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   .burger[aria-expanded='true'] span:nth-child(2) { opacity: 0; }
   .burger[aria-expanded='true'] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
   @media (max-width: 1024px) {
-    .burger { display: block; }
-    nav { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0; background: var(--primary); padding: 10px var(--gutter) 24px; box-shadow: 0 20px 40px rgba(0,0,0,.25); }
-    nav.open { display: flex; }
-    nav ul { flex-direction: column; gap: 0; }
+    .bar { position: relative; }
+    .burger { display: block; margin-left: auto; }
+    /* Tablet: burger + CTA stay visible, the links drop down. */
+    nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--primary); padding: 10px var(--gutter) 20px; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+    nav.open ul { display: flex; }
     nav ul a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
-    nav .btn { margin-top: 18px; align-self: flex-start; }
   }
-  @media (max-width: 600px) { .topbar .mail { margin-right: auto; } }
+  @media (max-width: 767px) {
+    .site-header { padding-top: 14px; }
+    .topbar { display: none; }
+    .bar { min-height: 56px; }
+    .bar :global(.logo) { font-size: 26px; }
+    .bar :global(.logo img) { width: 42px; height: 42px; }
+    nav .btn { display: none; }
+    nav.open ul { padding-bottom: 10px; }
+  }
 </style>
