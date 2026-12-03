@@ -1,0 +1,137 @@
+---
+// Own consent manager (replaces Usercentrics). Built along the DSK-Orientierungshilfe Digitale Dienste (v1.2, 11/2024):
+// - "Alle ablehnen" on the first layer, same size and weight as "Alle akzeptieren" (Rz. 48–50, 58)
+// - concrete purpose, provider, cookies and US transfer on the layer with the accept button (Rz. 37–39, 53)
+// - TDDDG and DSGVO consent named separately (Rz. 41–42); nothing preselected, no consent by scrolling (Rz. 43–45)
+// - does not cover the page: content, Impressum and Datenschutz stay usable (Rz. 56)
+// - withdrawal as easy as consent: footer link "Cookie-Einstellungen" on every page (Rz. 61–62)
+// - stores only the decision, no user ID (Rz. 84)
+// The banner is shown by CSS (html[data-consent=pending], set in Base.astro's head) and wired by src/scripts/consent.ts.
+import { categories } from '../data/consent';
+---
+<section class="cmp" id="cmp-banner" role="region" aria-labelledby="cmp-title">
+  <div class="cmp-box">
+    <h2 id="cmp-title" class="cmp-h">Deine Privatsphäre, deine Entscheidung</h2>
+    <p>
+      Ich möchte mit <strong>Google Analytics</strong> verstehen, wie diese Website genutzt wird, um sie zu verbessern. Mit
+      „Alle akzeptieren“ willigst du ein, dass dafür Cookies auf deinem Gerät gespeichert und ausgelesen werden
+      (§ 25 Abs. 1 TDDDG) und deine Nutzungsdaten verarbeitet werden (Art. 6 Abs. 1 lit. a DSGVO), auch durch Google in
+      den USA. Mit „Alle ablehnen“ werden nur technisch notwendige Dienste genutzt, die Website funktioniert genauso.
+    </p>
+    <p class="cmp-small">
+      Du kannst deine Auswahl jederzeit über „Cookie-Einstellungen“ im Footer ändern oder widerrufen; ein Widerruf gilt für die
+      Zukunft. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a> · <a href="/impressum/">Impressum</a>
+    </p>
+    <div class="cmp-actions">
+      <button type="button" class="cmp-btn" data-consent="reject">Alle ablehnen</button>
+      <button type="button" class="cmp-btn" data-consent="accept">Alle akzeptieren</button>
+      <button type="button" class="cmp-link" data-consent-open>Einstellungen</button>
+    </div>
+  </div>
+</section>
+
+<dialog class="cmp-dialog" id="cmp-settings" aria-labelledby="cmp-settings-title">
+  <form method="dialog" class="cmp-form">
+    <div class="cmp-head">
+      <h2 id="cmp-settings-title" class="cmp-h">Cookie-Einstellungen</h2>
+      <button type="submit" class="cmp-close" value="close" aria-label="Schließen">×</button>
+    </div>
+    <p class="cmp-small">
+      Hier entscheidest du je Zweck. Nichts ist vorausgewählt. Änderungen gelten ab sofort; ein Widerruf wirkt für die Zukunft.
+      Details stehen auch in der <a href="/datenschutz/">Datenschutzerklärung</a>.
+    </p>
+    {categories.map((c) => (
+      <fieldset class="cmp-cat">
+        <legend class="sr-only">{c.label}</legend>
+        <div class="cmp-row">
+          <span class="cmp-cat-title" aria-hidden="true">{c.label}</span>
+          <label class="cmp-switch">
+            <input type="checkbox" name={c.id} role="switch" checked={c.required} disabled={c.required} />
+            <span class="sr-only">{c.label} {c.required ? '(immer aktiv)' : 'erlauben'}</span>
+            <span class="cmp-track" aria-hidden="true"></span>
+          </label>
+        </div>
+        <p class="cmp-small">{c.description}</p>
+        <details class="cmp-details">
+          <summary>{c.services.length} Dienste anzeigen</summary>
+          {c.services.map((s) => (
+            <dl class="cmp-service">
+              <dt>Dienst</dt><dd><strong>{s.name}</strong></dd>
+              <dt>Anbieter</dt><dd>{s.provider}</dd>
+              <dt>Zweck</dt><dd>{s.purpose}</dd>
+              <dt>Daten</dt><dd>{s.data}</dd>
+              <dt>Speicherung</dt><dd>{s.storage}</dd>
+              <dt>Rechtsgrundlage</dt><dd>{s.legal}</dd>
+              <dt>Drittland</dt><dd>{s.transfer}</dd>
+              {s.privacy && <><dt>Datenschutz</dt><dd><a href={s.privacy} target="_blank" rel="noopener">Datenschutzhinweise des Anbieters</a></dd></>}
+            </dl>
+          ))}
+        </details>
+      </fieldset>
+    ))}
+    <div class="cmp-actions">
+      <button type="button" class="cmp-btn" data-consent="reject">Alle ablehnen</button>
+      <button type="button" class="cmp-btn" data-consent="save">Auswahl speichern</button>
+      <button type="button" class="cmp-btn" data-consent="accept">Alle akzeptieren</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+  import { initConsent } from '../scripts/consent';
+  initConsent();
+</script>
+
+<style>
+  /* Hidden until the head script marks the visit as "no decision yet". */
+  .cmp { display: none; position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; padding: 12px; pointer-events: none; }
+  :global(html[data-consent='pending']) .cmp { display: block; }
+  .cmp-box { pointer-events: auto; max-width: 880px; margin: 0 auto; background: var(--white); color: var(--text); border-radius: var(--radius); box-shadow: 0 10px 50px rgba(11, 0, 144, .25); padding: 22px 26px; font-size: 15px; line-height: 1.6; max-height: 80vh; overflow: auto; }
+  .cmp-h { font: 800 20px/1.3 var(--font-head); margin: 0 0 10px; color: var(--text); }
+  .cmp p { margin: 0 0 10px; }
+  .cmp-small { font-size: 13px; line-height: 1.6; }
+  .cmp a, .cmp-dialog a { color: var(--primary); text-decoration: underline; }
+  .cmp-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+  /* Accept and reject share one style on purpose: same size, colour and position weight. */
+  .cmp-btn { flex: 1 1 180px; font: 600 15px/1.2 var(--font-head); padding: 13px 18px; border-radius: 50px; border: 2px solid var(--primary); background: var(--primary); color: var(--white); cursor: pointer; }
+  .cmp-btn:hover { background: var(--deep); border-color: var(--deep); }
+  .cmp-link { flex: 0 0 auto; background: none; border: 0; padding: 10px 6px; font: 600 15px/1.2 var(--font-head); color: var(--primary); text-decoration: underline; cursor: pointer; }
+
+  .cmp-dialog { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); border: 0; border-radius: var(--radius); padding: 0; color: var(--text); box-shadow: 0 20px 60px rgba(0, 0, 0, .3); }
+  .cmp-dialog::backdrop { background: rgba(25, 15, 77, .55); }
+  .cmp-form { padding: 24px 26px; font-size: 15px; line-height: 1.6; }
+  .cmp-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .cmp-close { background: none; border: 0; font-size: 30px; line-height: 1; cursor: pointer; color: var(--text); padding: 4px 8px; }
+  .cmp-cat { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin: 14px 0 0; }
+  .cmp-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .cmp-cat-title { font: 800 17px/1.3 var(--font-head); }
+  .cmp-cat .cmp-small { margin: 6px 0; }
+  .cmp-switch { position: relative; display: inline-block; width: 48px; height: 28px; flex: none; }
+  .cmp-switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
+  .cmp-switch input:disabled { cursor: not-allowed; }
+  .cmp-track { position: absolute; inset: 0; border-radius: 28px; background: #8b8fb0; transition: background .2s; }
+  .cmp-track::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--white); transition: transform .2s; }
+  .cmp-switch input:checked + .sr-only + .cmp-track { background: var(--primary); }
+  .cmp-switch input:checked + .sr-only + .cmp-track::after { transform: translateX(20px); }
+  .cmp-switch input:disabled + .sr-only + .cmp-track { opacity: .55; }
+  .cmp-switch input:focus-visible + .sr-only + .cmp-track { outline: 3px solid var(--pink); outline-offset: 2px; }
+  .cmp-details summary { cursor: pointer; color: var(--primary); font-weight: 600; font-size: 14px; }
+  .cmp-service { display: grid; grid-template-columns: 130px 1fr; gap: 2px 12px; margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.55; }
+  .cmp-service dt { font-weight: 700; }
+  .cmp-service dd { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 767px) {
+    .cmp { padding: 6px; }
+    .cmp-box { padding: 14px 16px; font-size: 13px; line-height: 1.5; max-height: 70vh; }
+    .cmp-h { font-size: 17px; margin-bottom: 6px; }
+    .cmp p { margin-bottom: 6px; }
+    .cmp-small { font-size: 12px; line-height: 1.5; }
+    .cmp-actions { gap: 8px; margin-top: 10px; }
+    /* Reject and accept side by side, still equal in size. */
+    .cmp-btn { flex: 1 1 0; min-width: 0; padding: 11px 8px; font-size: 14px; }
+    .cmp-link { flex: 1 1 100%; padding: 4px; font-size: 14px; }
+    .cmp-form { padding: 18px 16px; font-size: 14px; }
+    .cmp-form .cmp-btn { flex: 1 1 100%; }
+    .cmp-service { grid-template-columns: 1fr; }
+    .cmp-service dd { margin-bottom: 6px; }
+  }
+</style>

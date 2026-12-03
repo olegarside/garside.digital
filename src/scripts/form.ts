@@ -25,16 +25,19 @@ export function initForms() {
     const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
     let widget: string | null = null;
 
-    // Load Turnstile only when the form comes close to the viewport (saves ~100 KB on every page view).
+    // Load Turnstile only once someone starts using the form: no contact with Cloudflare's challenge service before
+    // the visitor actually asks for the contact feature (§ 25 Abs. 2 Nr. 2 TDDDG), and ~100 KB less on every page view.
     if (key) {
-      new IntersectionObserver((entries, io) => {
-        if (!entries.some((e) => e.isIntersecting)) return;
-        io.disconnect();
+      const start = () => {
+        form.removeEventListener('focusin', start);
+        form.removeEventListener('pointerdown', start);
         loadTurnstile().then(() => {
           const ts = (window as unknown as { turnstile: TS }).turnstile;
           widget = ts.render(box, { sitekey: key, language: 'de', appearance: 'interaction-only', action: 'kontakt' });
         }).catch(() => {});
-      }, { rootMargin: '400px' }).observe(form);
+      };
+      form.addEventListener('focusin', start);
+      form.addEventListener('pointerdown', start);
     }
 
     const show = (text: string, ok: boolean) => {

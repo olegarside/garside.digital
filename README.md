@@ -51,21 +51,32 @@ public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in 
 
 ## Tracking and consent
 
-Unchanged from the WordPress setup, so the existing GTM container keeps working without edits:
+Own consent manager instead of Usercentrics (no third-party CMP, no external script), built along the
+DSK-Orientierungshilfe Digitale Dienste (v1.2, 11/2024) and Google Consent Mode v2:
 
-- **Usercentrics** Web CMP v3 (settings ID in `src/data/site.ts`), Consent Mode v2 (basic) is configured inside GTM.
+- **Config** in `src/data/consent.ts`: categories, services and texts. It feeds the banner, the settings dialog and
+  the service list on `/datenschutz/`, so all three always match. Git history documents which text was shown when.
+  Change a service or purpose → bump `consentVersion`, everyone is asked again. Decisions expire after 12 months.
+- **Banner** (`src/components/ConsentManager.astro`): "Alle ablehnen" and "Alle akzeptieren" on the first layer with
+  identical styling, nothing preselected, the page stays usable. A settings dialog lists every service.
+- **Consent Mode**: an inline script in `Base.astro` sets the default (everything denied) before GTM loads and sends
+  the `update` right away for returning visitors. On every decision `src/scripts/consent.ts` sends
+  `gtag('consent','update', …)` and pushes `{event: 'consent_update', consent_statistics, consent_version}`.
+- **Storage**: only `{v, ts, statistics}` in localStorage `gd_consent`, no user ID, nothing sent to a server.
+- **Withdrawal**: footer link `#cookie-einstellungen` (also works as a deep link) opens the settings. Withdrawing
+  deletes the `_ga*` cookies and reloads the page.
 - **Google Tag Manager** `GTM-KLC8S7HH`, loaded first-party from the server-side tagging endpoint
-  `https://data.garside.digital` (self-hosted sGTM), with Google's CDN as fallback.
+  `https://data.garside.digital` (self-hosted sGTM). Google's CDN is used as fallback only after consent.
+  GTM runs in Basic Consent Mode: all Google tags require `analytics_storage`.
 - The class names GTM listens to are kept on purpose: `.elementor-button` (CTA clicks), `form.elementor-form` with
   `name="Kontakt"` (form_view, form_start) and `.elementor-message-success` after a successful submit (generate_lead).
-- Footer link `#uc-settings` reopens the consent settings.
 
-`PUBLIC_GTM_ID=off` builds the site without GTM and Usercentrics.
+`PUBLIC_GTM_ID=off` builds the site without GTM and without the consent banner.
 
 ## Contact form
 
 `POST /api/kontakt` in `worker/index.ts`: validation → honeypot → **Cloudflare Turnstile** → e-mail to Ole.
-Turnstile is loaded only when the form comes near the viewport. Mail goes out through whichever backend is set up:
+Turnstile is loaded only when someone starts using the form. Mail goes out through whichever backend is set up:
 
 1. Cloudflare Email Service / Email Routing: a `send_email` binding named `EMAIL` in `wrangler.jsonc`, or
 2. [Resend](https://resend.com): secret `RESEND_API_KEY`.

@@ -98,14 +98,7 @@ document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
   }
 });
 
-// 4) Footer link "Cookie-Einstellungen" opens the Usercentrics second layer.
-document.addEventListener('click', (e) => {
-  const a = (e.target as Element).closest?.('a[href$="#uc-settings"]');
-  if (!a) return;
-  e.preventDefault();
-  const w = window as unknown as { __ucCmp?: { showSecondLayer?: () => void }; UC_UI?: { showSecondLayer?: () => void } };
-  w.__ucCmp?.showSecondLayer?.() ?? w.UC_UI?.showSecondLayer?.();
-});
+// 4) Footer link "Cookie-Einstellungen": handled by the consent manager (src/scripts/consent.ts).
 
 // 5) Entrance animations like the Elementor ones (fadeInUp / fadeInLeft / fadeInRight, staggered cards).
 // Only elements below the fold get them, so nothing visible on load is hidden (no LCP or CLS cost).

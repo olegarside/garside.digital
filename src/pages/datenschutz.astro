@@ -2,9 +2,64 @@
 import Base from '../layouts/Base.astro';
 import PageTitle from '../components/PageTitle.astro';
 import legal from '../data/legal.json';
+import { categories, consentMaxAgeDays } from '../data/consent';
+import { trackingOn } from '../data/site';
+
+// Section 5 ("Analyse-Tools und Werbung") is generated from src/data/consent.ts, so the privacy policy and the
+// consent banner always list the same services (DSK-Orientierungshilfe Digitale Dienste, Rz. 40).
+const marker = '<div class="uc-embed"> </div>';
+const [before, after = ''] = legal.datenschutz.split(marker);
 ---
 <Base title="Datenschutzvereinbarung - Garside.digital" description="Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen.">
   <PageTitle title="Datenschutzvereinbarung" />
-  <section class="section"><div class="wrap prose narrow" set:html={legal.datenschutz} /></section>
+  <section class="section">
+    <div class="wrap prose narrow">
+      <Fragment set:html={before} />
+      <h3>Einwilligungsverwaltung (Cookie-Einstellungen)</h3>
+      <p>
+        Für Dienste, die eine Einwilligung erfordern, nutzen wir eine selbst entwickelte Einwilligungsverwaltung ohne externen
+        Anbieter. Beim ersten Besuch können Sie einzelnen Zwecken zustimmen oder alle ablehnen. Ihre Entscheidung (Version des
+        Banners, Datum, gewählte Kategorien) wird ohne Nutzer-ID im localStorage Ihres Browsers gespeichert und nach
+        {Math.round(consentMaxAgeDays / 30)} Monaten oder bei einer Änderung der eingesetzten Dienste erneut abgefragt. An uns
+        oder Dritte wird sie nicht übertragen. Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG sowie Art. 6 Abs. 1 lit. c DSGVO
+        i. V. m. Art. 7 Abs. 1 DSGVO.
+      </p>
+      <p>
+        Die Einwilligungen werden über den Google Consent Mode (v2) an Google-Dienste weitergegeben. Ohne Einwilligung werden
+        keine Google-Analytics-Tags ausgeführt und keine Daten an Google gesendet.
+      </p>
+      {trackingOn && (
+        <p>
+          <span data-consent-status>Noch keine Auswahl getroffen.</span>{' '}
+          <button type="button" class="btn small" data-consent-open>Cookie-Einstellungen ändern</button>
+        </p>
+      )}
+      {categories.map((c) => (
+        <>
+          <h3>{c.label}</h3>
+          <p>{c.description}</p>
+          {c.services.map((s) => (
+            <>
+              <h4>{s.name}</h4>
+              <ul>
+                <li><strong>Anbieter:</strong> {s.provider}</li>
+                <li><strong>Zweck:</strong> {s.purpose}</li>
+                <li><strong>Verarbeitete Daten:</strong> {s.data}</li>
+                <li><strong>Speicherung:</strong> {s.storage}</li>
+                <li><strong>Rechtsgrundlage:</strong> {s.legal}</li>
+                <li><strong>Drittlandübermittlung:</strong> {s.transfer}</li>
+                {s.privacy && <li><a href={s.privacy} target="_blank" rel="noopener">Datenschutzhinweise des Anbieters</a></li>}
+              </ul>
+            </>
+          ))}
+        </>
+      ))}
+      <p>
+        Eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft über den Link „Cookie-Einstellungen“ im Footer jeder
+        Seite widerrufen. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Verarbeitung bleibt unberührt.
+      </p>
+      <Fragment set:html={after} />
+    </div>
+  </section>
 </Base>
 <style>.narrow { max-width: 900px; margin: 0 auto; }</style>
