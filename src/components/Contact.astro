@@ -29,11 +29,11 @@ const { contact, page } = Astro.props;
   .about { font-size: 16px; line-height: 2; }
   .right { position: relative; }
   .lady { position: absolute; right: -95px; bottom: -10px; width: 110px; z-index: 3; }
-  @media (max-width: 1320px) { .lady { display: none; } }
+  @media (max-width: 1366px) { .lady { display: none; } }
   @media (max-width: 900px) {
     .grid { grid-template-columns: 1fr; gap: 40px; }
     .me { grid-template-columns: 120px 1fr; gap: 20px; }
     .me :global(img) { width: 120px; height: 120px; }
   }
-  @media (max-width: 500px) { .me { grid-template-columns: 1fr; } }
+  @media (max-width: 767px) { .me { grid-template-columns: 1fr; } }
 </style>

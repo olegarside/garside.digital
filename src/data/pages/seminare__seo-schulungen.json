@@ -208,5 +208,6 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
- }
+ },
+ "mirror": true
 }

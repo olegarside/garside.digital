@@ -141,3 +141,22 @@ if (!reduced && 'IntersectionObserver' in window) {
     });
   });
 }
+
+// 6) Mouse track (Elementor motion effect): elements with data-mouse-track drift with the pointer.
+// Only for real mice, not touch, and not with reduced motion.
+const tracked = document.querySelectorAll<HTMLElement>('[data-mouse-track]');
+if (tracked.length && !reduced && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+  let raf = 0;
+  addEventListener('pointermove', (e) => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => {
+      raf = 0;
+      const x = e.clientX / innerWidth - 0.5, y = e.clientY / innerHeight - 0.5;
+      tracked.forEach((el) => {
+        const k = Number(el.dataset.mouseTrack) * 200; // speed 0.3 → up to ±30px
+        el.style.setProperty('--mx', `${(x * k).toFixed(1)}px`);
+        el.style.setProperty('--my', `${(y * k).toFixed(1)}px`);
+      });
+    });
+  }, { passive: true });
+}

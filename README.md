@@ -40,6 +40,10 @@ public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in 
   to AVIF/WebP with responsive `srcset` at build time. Decorative SVGs and Lottie JSON are served from `public/`.
 - **Lottie animations** are kept (as on the old site) but loaded lazily with `lottie-web`'s light build: only when an
   animation scrolls into view, the large home hero scene only after the page has finished loading.
+- **CSS**: one small inline `<style>` per page instead of 33–37 Elementor files and one ID per widget. Colours,
+  gradients and fonts are tokens in `src/styles/global.css`, shared layout primitives (`.section`, `.split`,
+  `.section-head`, `.btn`, `.card`, dark-section variants `.night` / `.vertical`) live there too, and components only
+  add scoped styles of their own. Breakpoints follow Elementor's: 1366, 1200, 1024, 900 and 767 px.
 - **No layout shift**: the typing headline reserves the width of its longest word; every image has dimensions.
 
 ## Tracking and consent

@@ -61,7 +61,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     <div class="head">
       <h1>Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true">optimieren</span></span></h1>
     </div>
-    <img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" />
+    <div class="rocket-wrap" data-mouse-track="0.3"><img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" /></div>
   </section>
 
   <!-- About -->
@@ -118,7 +118,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   </section>
 
   <!-- Reporting -->
-  <section class="section dark reporting" style={`--bg:url(${darkBg})`}>
+  <section class="section dark night vertical reporting" style={`--bg:url(${darkBg})`}>
     <Wave position="top" />
     <div class="wrap split">
       <div>
@@ -156,7 +156,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   </section>
 
   <!-- CTA band -->
-  <section class="section dark cta" style={`--bg:url(${darkBg})`}>
+  <section class="section dark night cta" style={`--bg:url(${darkBg})`}>
     <Wave position="top" />
     <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-3-min.png" width={60} class="shape-ring c1" />
     <Deco src="/img/2024/01/color-overload-gradients-artwork-kit-7-min.png" width={60} class="shape-tri c2" />
@@ -211,11 +211,13 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 
 <style>
   .home-hero { position: relative; z-index: 0; min-height: 100vh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
-  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, #4a2783 0%, #2f1569 62%, #fff 100%); }
+  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--white) 100%); }
   .home-hero .head { padding-left: 25%; }
   .home-hero h1 { color: var(--white); font-size: 3.5rem; line-height: 1.6; margin-bottom: 100px; }
   .home-hero h1 .typed { color: var(--pink); }
-  .rocket { align-self: center; height: 50vh; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
+  /* Follows the mouse like Elementor's "Mouse Track" effect (src/scripts/site.ts sets --mx/--my). */
+  .rocket-wrap { align-self: center; transform: translate(var(--mx, 0px), var(--my, 0px)); transition: transform .4s ease-out; }
+  .rocket { display: block; height: 50vh; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
   @keyframes rocket-in { from { opacity: 0; transform: translateY(60px); } }
   @keyframes rocket-float { 50% { transform: translateY(-10px); } }
   @media (min-width: 2400px) { .home-hero .head { padding-left: 30%; } }
@@ -238,7 +240,8 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   @media (max-width: 880px) { .home-hero { padding-top: 190px; } }
   @media (max-width: 767px) {
     .home-hero { min-height: 35vh; padding: 0 0 20px; }
-    .rocket { order: -1; height: 150px; margin-top: 100px; }
+    .rocket-wrap { order: -1; margin-top: 100px; }
+    .rocket { height: 150px; }
     .home-hero .head { padding: 0 var(--gutter); margin: 30px 0 30px; }
     .home-hero h1 { color: var(--text); font-size: 1.6rem; }
   }
@@ -259,7 +262,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .svc h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
   .svc p { font-size: 16px; line-height: 2; }
 
-  .reporting { padding: 120px 0 150px; --grad: linear-gradient(180deg, #190f4d 0%, #492978 100%); }
+  .reporting { padding: 120px 0 150px; }
   .about .split { grid-template-columns: 5fr 7fr; }
   .reporting .eyebrow a { color: var(--white); }
   .eyebrow.white { color: var(--white); }
@@ -271,7 +274,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .points img { width: 44px; height: 44px; margin-bottom: 16px; }
   .points p { font-size: 16px; line-height: 2; }
 
-  .cta { padding: 130px 0; --grad: linear-gradient(90deg, #492978 0%, #190f4d 100%); }
+  .cta { padding: 130px 0; }
   .cta .title { color: var(--white); margin-bottom: 30px; }
   .cta :global(.c1) { left: 10%; top: 40%; }
   .cta :global(.c2) { right: 9%; top: 30%; }
@@ -292,14 +295,14 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .table li :global(svg) { width: 16px; height: 16px; flex: none; }
   .ribbon { position: absolute; top: 18px; right: -38px; transform: rotate(45deg); background: var(--pink); color: var(--white); font: 700 12px/1 var(--font-head); padding: 7px 40px; text-transform: uppercase; }
 
-  @media (max-width: 1100px) { .grid4 { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 1024px) { .grid4 { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 900px) {
     .about .split { grid-template-columns: 1fr; }
     .tables { grid-template-columns: 1fr; max-width: 420px; }
     .prices { background-size: 220px auto, auto; }
     .portrait { margin: 0 auto; }
   }
-  @media (max-width: 600px) {
+  @media (max-width: 767px) {
     .grid4, .points { grid-template-columns: 1fr; }
     .ring { width: 150px; } .badge { width: 105px; height: 105px; font-size: 13px; padding: 12px; }
   }

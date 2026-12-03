@@ -1,10 +1,11 @@
 ---
 import SectionHead from './SectionHead.astro';
-interface Props { why: any }
-const { why } = Astro.props;
+import Img from './Img.astro';
+interface Props { why: any; /** swap text and image columns (pages where the old site mirrors this block) */ flip?: boolean }
+const { why, flip = false } = Astro.props;
 ---
 <section class="section why">
-  <div class="wrap split">
+  <div class:list={['wrap split', { reverse: flip }]}>
     <div>
       <SectionHead eyebrow={why.eyebrow} heading={why.heading} />
       <div class="intro" set:html={why.text} />
@@ -18,7 +19,7 @@ const { why } = Astro.props;
       </div>
       <a class="btn elementor-button" href="#kontakt">{why.cta}</a>
     </div>
-    <div class="img"><img src={why.image} alt="" width="560" height="420" loading="lazy" /></div>
+    <div class="img"><Img src={why.image} alt="" width={560} /></div>
   </div>
 </section>
 <style>
@@ -26,6 +27,6 @@ const { why } = Astro.props;
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 40px; margin-bottom: 40px; }
   h3 { font-size: 20px; line-height: 1.5; color: var(--pink); margin-bottom: 12px; }
   .grid p { font-size: 16px; line-height: 2; }
-  .img img { width: 100%; height: auto; }
-  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  .img :global(img) { width: 100%; height: auto; }
+  @media (max-width: 767px) { .grid { grid-template-columns: 1fr; } }
 </style>

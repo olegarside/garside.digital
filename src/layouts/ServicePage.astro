@@ -19,9 +19,10 @@ const { page } = Astro.props;
   <ServiceHero hero={page.hero} />
   <Cards cards={page.cards} />
   <Industries eyebrow={page.industries.eyebrow} heading={page.industries.heading} />
-  <Why why={page.why} />
-  <ServiceList services={page.services} />
-  <Process process={page.process} />
+  {/* Seminar and Web Analytics pages mirror these three blocks on the old site. */}
+  <Why why={page.why} flip={page.mirror} />
+  <ServiceList services={page.services} flip={page.mirror} />
+  <Process process={page.process} flip={page.mirror} />
   <Pricing pricing={page.pricing} />
   <Contact contact={page.contact} page={page.slug} />
   <Testimonials eyebrow={page.testimonials.eyebrow} heading={page.testimonials.heading} />

@@ -1,4 +1,11 @@
-/* garside.digital – design tokens taken from the former Elementor kit (kit 520). */
+/* garside.digital – global styles. Design tokens come from the former Elementor kit (kit 520).
+ *
+ * Conventions (instead of Elementor's one CSS file and one ID per widget):
+ * - Colours, gradients, fonts and spacing only as tokens below; components never hard-code brand colours.
+ * - Layout primitives live here (.wrap, .section, .split, .section-head, .btn, .card, .checks, .wave),
+ *   components only add what is specific to them in a scoped <style>.
+ * - Breakpoints (same as Elementor's): 1366 laptop, 1200, 1024 tablet, 900 two columns → one, 767 mobile.
+ */
 :root {
   --primary: #0b0090;
   --pink: #e3627e; /* brand #ea6e89, nudged to 3.3:1 so large pink headings pass WCAG AA */
@@ -11,9 +18,12 @@
   --violet: #c218fa;
   --line: #d7e1f4;
   --deep: #190f4d;
+  --plum: #492978;
   --grad: linear-gradient(90deg, var(--primary) 0%, var(--violet) 100%);
   --grad-hero: linear-gradient(90deg, var(--primary) 0%, var(--magenta) 100%);
   --grad-form: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%);
+  --grad-night: linear-gradient(90deg, var(--plum) 0%, var(--deep) 100%);
+  --grad-night-v: linear-gradient(180deg, var(--deep) 0%, var(--plum) 100%);
   --font-head: 'Jost Variable', 'Jost', system-ui, sans-serif;
   --font-body: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
   --wrap: 1200px;
@@ -47,7 +57,6 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 .section { position: relative; padding: 80px 0; }
 .section.light { background: var(--light); }
-.section.dark { color: var(--white); background: var(--primary) var(--bg, var(--grad)) center / cover no-repeat; }
 .section.dark h2, .section.dark h3, .section.dark .title { color: var(--white); }
 .center { text-align: center; }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
@@ -94,7 +103,7 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .wave svg { width: 100%; height: 100%; }
 .wave.top { top: -1px; }
 .wave.bottom { bottom: -1px; transform: rotate(180deg); }
-@media (max-width: 700px) { .wave { height: 36px; } }
+@media (max-width: 767px) { .wave { height: 36px; } }
 
 /* Check list */
 .checks { list-style: none; margin: 0 0 30px; padding: 0; }
@@ -143,9 +152,12 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .prose ul { padding-left: 1.2em; }
 .prose { overflow-wrap: anywhere; }
 
-/* Purple sections: gradient + blended artwork like the Elementor overlay (mix-blend-mode: overlay). */
-/* Like Elementor: gradient background + desaturated artwork as overlay (mix-blend-mode: overlay). */
-.section.dark { background: var(--grad); overflow: hidden; }
+/* Dark sections: gradient + desaturated artwork blended on top (Elementor overlay, mix-blend-mode: overlay).
+   Variants: default brand blue → violet (horizontal), .vertical (top → bottom), .night (plum → deep), .night.vertical. */
+.section.dark { color: var(--white); background: var(--grad); overflow: hidden; }
+.section.dark.vertical { --grad: var(--grad-form); }
+.section.dark.night { --grad: var(--grad-night); }
+.section.dark.night.vertical { --grad: var(--grad-night-v); }
 .section.dark::before, .site-footer::before { content: ''; position: absolute; inset: 0; background: var(--bg, none) center bottom / cover no-repeat; filter: saturate(0); mix-blend-mode: overlay; z-index: 0; pointer-events: none; }
 .section.dark > .wrap { position: relative; z-index: 2; }
 .shape-ring { filter: hue-rotate(140deg) saturate(1.6); }

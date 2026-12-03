@@ -1,13 +1,14 @@
 ---
 import SectionHead from './SectionHead.astro';
+import Img from './Img.astro';
 import Wave from './Wave.astro';
-interface Props { services: any }
-const { services } = Astro.props;
+interface Props { services: any; /** swap text and image columns (pages where the old site mirrors this block) */ flip?: boolean }
+const { services, flip = false } = Astro.props;
 ---
 <section class="section light svc">
   <Wave position="top" />
-  <div class="wrap split">
-    <div class="img"><img src={services.image} alt="" width="560" height="460" loading="lazy" /></div>
+  <div class:list={['wrap split', { reverse: flip }]}>
+    <div class="img"><Img src={services.image} alt="" width={560} /></div>
     <div>
       <SectionHead eyebrow={services.eyebrow} heading={services.heading} />
       <div class="intro" set:html={services.text} />
@@ -35,5 +36,5 @@ const { services } = Astro.props;
   details[open] summary::before { content: '–'; color: var(--text); }
   summary h3 { font-size: 16px; line-height: 1.3; }
   .body { padding: 16px 20px 20px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.9; }
-  .img img { width: 100%; height: auto; }
+  .img :global(img) { width: 100%; height: auto; }
 </style>

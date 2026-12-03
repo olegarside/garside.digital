@@ -3,19 +3,19 @@ import SectionHead from './SectionHead.astro';
 import Img from './Img.astro';
 import Wave from './Wave.astro';
 import { bgUrl } from '../lib/images';
-interface Props { process: any }
-const { process } = Astro.props;
+interface Props { process: any; /** swap text and image columns (pages where the old site mirrors this block) */ flip?: boolean }
+const { process, flip = false } = Astro.props;
 const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
-<section class="section dark proc" style={`--bg:url(${bg})`}>
-  <Wave position="top" color="#f3f6fc" />
-  <div class="wrap split">
+<section class="section dark vertical proc" style={`--bg:url(${bg})`}>
+  <Wave position="top" color="var(--light)" />
+  <div class:list={['wrap split', { reverse: flip }]}>
     <div>
       <h2 class="eyebrow white">{process.eyebrow}</h2>
       <p class="title">{process.heading}</p>
       <div class="text" set:html={process.text} />
     </div>
-    <div class="img"><img src={process.image} alt="" width="520" height="420" loading="lazy" /></div>
+    <div class="img"><Img src={process.image} alt="" width={520} /></div>
   </div>
 </section>
 <div class="steps-wrap">
@@ -32,10 +32,10 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.
   </div>
 </div>
 <style>
-  .proc { padding: 150px 0 200px; --grad: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%); }
+  .proc { padding: 150px 0 200px; }
   .eyebrow.white { color: var(--white); }
   .text { font-size: 16px; line-height: 2; }
-  .img img { width: 100%; max-width: 520px; margin: 0 auto; }
+  .img :global(img) { width: 100%; max-width: 520px; margin: 0 auto; }
   .steps-wrap { position: relative; margin-top: -130px; z-index: 3; padding-bottom: 40px; }
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
   .step { display: flex; flex-direction: column; align-items: center; text-align: center; }
