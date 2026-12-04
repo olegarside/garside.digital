@@ -63,6 +63,17 @@
      "https://www.linkedin.com/in/ole-garside-87650976",
      "https://www.xing.com/profile/Ole_Garside"
     ]
+   },
+   {
+    "@type": "WebSite",
+    "@id": "https://garside.digital/#website",
+    "url": "https://garside.digital/",
+    "name": "Garside.digital",
+    "alternateName": "Ole Garside",
+    "publisher": {
+     "@id": "https://garside.digital/#organization"
+    },
+    "inLanguage": "de"
    }
   ]
  },
@@ -77,18 +88,18 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/datenschutz/",
-         "name": "Datenschutzvereinbarung"
+         "name": "Datenschutzerklärung"
         }
        }
       ]
@@ -100,17 +111,6 @@
    {
     "@context": "https://schema.org",
     "@graph": [
-     {
-      "@type": "WebSite",
-      "@id": "https://garside.digital/#website",
-      "url": "https://garside.digital",
-      "name": "Garside.digital",
-      "alternateName": "Ole Garside",
-      "publisher": {
-       "@id": "https://garside.digital/#organization"
-      },
-      "inLanguage": "de"
-     },
      {
       "@type": "AboutPage",
       "@id": "https://garside.digital/#webpage",
@@ -139,15 +139,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/impressum/",
          "name": "Impressum"
@@ -163,31 +163,20 @@
     "@context": "https://schema.org",
     "@graph": [
      {
-      "@type": "WebSite",
-      "@id": "https://garside.digital/#website",
-      "url": "https://garside.digital",
-      "name": "Garside.digital",
-      "alternateName": "Ole Garside",
-      "publisher": {
-       "@id": "https://garside.digital/#organization"
-      },
-      "inLanguage": "de"
-     },
-     {
       "@type": "BreadcrumbList",
       "@id": "https://garside.digital/kontakt/#breadcrumb",
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/kontakt/",
          "name": "Kontakt"
@@ -223,15 +212,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seminare/",
          "name": "Seminare"
@@ -349,15 +338,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seminare/",
          "name": "Seminare"
@@ -365,7 +354,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/seminare/google-analytics-schulungen/",
          "name": "Google Analytics Schulungen"
@@ -480,15 +469,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seminare/",
          "name": "Seminare"
@@ -496,7 +485,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/seminare/seo-schulungen/",
          "name": "SEO Schulungen"
@@ -611,15 +600,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seo-beratung/",
          "name": "SEO Beratung"
@@ -736,15 +725,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seo-beratung/",
          "name": "SEO Beratung"
@@ -752,7 +741,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/seo-beratung/content-marketing-strategie/",
          "name": "Content Marketing Strategie"
@@ -862,15 +851,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seo-beratung/",
          "name": "SEO Beratung"
@@ -878,7 +867,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/seo-beratung/linkbuilding/",
          "name": "Linkbuilding"
@@ -1013,15 +1002,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/seo-beratung/",
          "name": "SEO Beratung"
@@ -1029,7 +1018,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/seo-beratung/seo-analysen/",
          "name": "SEO Analysen"
@@ -1139,15 +1128,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/web-analytics-beratung/",
          "name": "Web Analytics Beratung"
@@ -1257,15 +1246,15 @@
       "itemListElement": [
        {
         "@type": "ListItem",
-        "position": "1",
+        "position": 1,
         "item": {
-         "@id": "https://garside.digital",
+         "@id": "https://garside.digital/",
          "name": "Home"
         }
        },
        {
         "@type": "ListItem",
-        "position": "2",
+        "position": 2,
         "item": {
          "@id": "https://garside.digital/web-analytics-beratung/",
          "name": "Web Analytics Beratung"
@@ -1273,7 +1262,7 @@
        },
        {
         "@type": "ListItem",
-        "position": "3",
+        "position": 3,
         "item": {
          "@id": "https://garside.digital/web-analytics-beratung/piwik-pro-beratung/",
          "name": "Piwik Pro Beratung"

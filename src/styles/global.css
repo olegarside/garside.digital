@@ -75,7 +75,7 @@
     --space-section-tight: clamp(2.5rem, 1.571rem + 3.81vw, 5rem);        /* 40 → 80 */
 
     --wrap: 1200px;
-    --gutter: clamp(1rem, .8rem + .8vw, 1.25rem);                           /* 16 → 20 */
+    --gutter: clamp(1.25rem, 1.1rem + .6vw, 1.5rem);                        /* 20 → 24: side margin */
     --radius: 10px;
     accent-color: var(--pink-text);
   }
@@ -228,7 +228,10 @@
   /* Animated headline (typing effect). The hidden sizer reserves the width of the longest word (no CLS). */
   .typed-wrap { display: inline-grid; text-align: left; }
   .typed-wrap > * { grid-area: 1 / 1; }
+  /* The sizer reserves the longest word's width. Its text comes from CSS, so it is not part of the H1 that
+     search engines read ("Traffic verstehen", not "Traffic verstehenoptimieren"). */
   .typed-wrap .sizer { visibility: hidden; white-space: nowrap; }
+  .typed-wrap .sizer::before { content: attr(data-text); }
   .typed { color: var(--pink); white-space: nowrap; }
   .typed::after { content: ''; display: inline-block; width: 2px; height: .9em; margin-left: 4px; background: currentColor; vertical-align: -0.05em; animation: blink 1s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }

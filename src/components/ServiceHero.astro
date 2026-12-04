@@ -13,7 +13,7 @@ const bg = await bgUrl('/img/2025/07/bg-1-min.png');
     <div class="copy">
       <h1>
         <span class="eyebrow">{hero.h1}</span>{' '}
-        <span class="headline">{hero.before} <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(hero.words)}>{hero.words[0]}</span><span class="sizer" aria-hidden="true">{[...hero.words].sort((a, b) => b.length - a.length)[0]}</span></span>{hero.after && ` ${hero.after}`}</span>
+        <span class="headline">{hero.before} <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(hero.words)}>{hero.words[0]}</span><span class="sizer" aria-hidden="true" data-text={[...hero.words].sort((a, b) => b.length - a.length)[0]}></span></span>{hero.after && ` ${hero.after}`}</span>
       </h1>
       <div class="text" set:html={hero.text} />
       <div class="badges">

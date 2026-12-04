@@ -31,6 +31,8 @@ const { eyebrow, heading } = Astro.props;
 </section>
 <style>
   .reviews { padding-top: var(--space-section-tight); }
+  /* Straight after the contact block (same background) the contact section's bottom padding is the gap. */
+  :global(.contact) + .reviews { padding-top: 0; }
   /* The track reaches under the arrows with padding, so the card shadow fades out instead of being cut off;
      the gap is wider than that padding, so the next card never peeks in. */
   .carousel { position: relative; padding-inline: 48px; }

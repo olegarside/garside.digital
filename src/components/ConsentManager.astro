@@ -6,12 +6,13 @@
 // - does not cover the page: content, Impressum and Datenschutz stay usable (Rz. 56)
 // - withdrawal as easy as consent: footer link "Cookie-Einstellungen" on every page (Rz. 61–62)
 // - stores only the decision, no user ID (Rz. 84)
+// Titles are <p>, not <h2>: the banner comes before <main>, and the page outline should start with the H1.
 // The banner is shown by CSS (html[data-consent=pending], set in Base.astro's head) and wired by src/scripts/consent.ts.
 import { categories } from '../data/consent';
 ---
 <section class="cmp" id="cmp-banner" role="region" aria-labelledby="cmp-title">
   <div class="cmp-box">
-    <h2 id="cmp-title" class="cmp-h">Deine Privatsphäre, deine Entscheidung</h2>
+    <p id="cmp-title" class="cmp-h">Deine Privatsphäre, deine Entscheidung</p>
     <p>
       Ich möchte mit <strong>Google Analytics</strong> verstehen, wie diese Website genutzt wird, um sie zu verbessern. Mit
       „Alle akzeptieren“ willigst du ein, dass dafür Cookies auf deinem Gerät gespeichert und ausgelesen werden
@@ -33,7 +34,7 @@ import { categories } from '../data/consent';
 <dialog class="cmp-dialog" id="cmp-settings" aria-labelledby="cmp-settings-title">
   <form method="dialog" class="cmp-form">
     <div class="cmp-head">
-      <h2 id="cmp-settings-title" class="cmp-h">Cookie-Einstellungen</h2>
+      <p id="cmp-settings-title" class="cmp-h">Cookie-Einstellungen</p>
       <button type="submit" class="cmp-close" value="close" aria-label="Schließen">×</button>
     </div>
     <p class="cmp-small">

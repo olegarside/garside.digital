@@ -1,0 +1,39 @@
+---
+import schemaData from '../data/schema.json';
+// "Passende Leistungen": contextual links between the service pages, built from the Service nodes in
+// src/data/schema.json (name, description). Gives visitors (and crawlers / AI answer engines) the topic structure in plain links.
+interface Props { slug: string }
+const { slug } = Astro.props;
+const graph = (g: any): any[] => (Array.isArray(g) ? g : [g]).flatMap((x) => x['@graph'] ?? [x]);
+const services = Object.values(schemaData.pages as Record<string, any[]>).flatMap((a) => a.flatMap(graph)).filter((n) => n['@type'] === 'Service');
+// Parent page: its sub pages. Sub page: the parent first, then the sibling pages.
+const path = (u: string) => new URL(u).pathname;
+const parentOf = (p: string) => p.replace(/[^/]+\/$/, '');
+const pages = services.filter((s, i, a) => s.url && a.findIndex((x) => x.url === s.url) === i);
+const children = pages.filter((s) => parentOf(path(s.url)) === slug);
+const parent = pages.find((s) => path(s.url) === parentOf(slug) && parentOf(slug) !== '/');
+const siblings = pages.filter((s) => parentOf(path(s.url)) === parentOf(slug) && path(s.url) !== slug && parentOf(slug) !== '/');
+const related = (children.length ? children : [parent, ...siblings]).filter(Boolean).slice(0, 4);
+---
+{related.length > 0 && (
+  <nav class="section related" aria-labelledby="related-title">
+    <div class="wrap">
+      <h2 id="related-title" class="h">Passende Leistungen</h2>
+      <ul class="list auto-grid">
+        {related.map((s: any) => (
+          <li><a href={path(s.url)}><strong>{s.name}</strong><span>{s.description}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </nav>
+)}
+<style>
+  .related { padding-block: var(--space-6) var(--space-section-tight); }
+  .h { font-size: var(--fs-h3); margin-bottom: var(--space-5); }
+  .list { --min: 260px; list-style: none; margin: 0; padding: 0; gap: var(--space-4); }
+  a { display: flex; flex-direction: column; gap: var(--space-2); height: 100%; padding: var(--space-5); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); transition: border-color .25s, transform .25s; }
+  strong { font: 700 1.0625rem/1.3 var(--font-head); color: var(--primary-text); }
+  span { font-size: var(--fs-small); line-height: 1.6; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  @media (hover: hover) { a:hover { border-color: var(--pink-text); transform: translateY(-4px); } }
+  @media (max-width: 767px) { .h { text-align: center; } }
+</style>

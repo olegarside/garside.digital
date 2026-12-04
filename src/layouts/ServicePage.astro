@@ -9,6 +9,7 @@ import Process from '../components/Process.astro';
 import Pricing from '../components/Pricing.astro';
 import Contact from '../components/Contact.astro';
 import Testimonials from '../components/Testimonials.astro';
+import Related from '../components/Related.astro';
 
 // One template for all nine service pages (SEO, Web Analytics, Seminare and their sub pages);
 // the content of each page lives in src/data/pages/<slug>.json.
@@ -24,6 +25,7 @@ const { page } = Astro.props;
   <ServiceList services={page.services} flip={page.mirror} />
   <Process process={page.process} flip={page.mirror} />
   <Pricing pricing={page.pricing} />
+  <Related slug={page.slug} />
   <Contact contact={page.contact} page={page.slug} />
   <Testimonials eyebrow={page.testimonials.eyebrow} heading={page.testimonials.heading} />
 </Base>
