@@ -14,6 +14,8 @@
     b.setAttribute('aria-label', dark() ? 'Helles Design einschalten' : 'Dunkles Design einschalten');
   });
   sync();
+  // Themed SVG illustrations (Anim.astro) switch via a URL fragment; call after every theme change.
+  const themeSvgs = () => (window as any).__gdThemeSvgs?.();
   document.querySelectorAll<HTMLButtonElement>('.theme-toggle').forEach((b) => b.addEventListener('click', () => {
     const next = dark() ? 'light' : 'dark';
     root.dataset.theme = next;
@@ -21,12 +23,14 @@
     try { localStorage.setItem('gd_theme', next); } catch { /* private mode: choice lasts for this page */ }
     (window as any).dataLayer?.push({ event: 'theme_toggle', theme: next });
     sync();
+    themeSvgs();
   }));
   // Without an explicit choice, follow the system setting live.
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
     if (root.dataset.theme) return;
     root.classList.toggle('is-dark', e.matches);
     sync();
+    themeSvgs();
   });
 </script>
 <style>

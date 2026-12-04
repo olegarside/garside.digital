@@ -56,7 +56,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
        laid out like the Elementor container (padding-top 300px, headline at 25%, rocket 50vh). -->
   <section class="home-hero">
-    <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager />
+    <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager themed />
     <div class="head">
       <h1>Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true" data-text="optimieren"></span></span></h1>
     </div>
@@ -210,7 +210,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 <style>
   /* Hero: the animated scene fills the width; headline and rocket sit on top. */
   .home-hero { position: relative; z-index: 0; min-height: 100vh; min-height: 100svh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
-  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--bg) 100%); }
+  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--bg) 100%); }
   .home-hero .head { padding-left: 25%; }
   .home-hero h1 { color: var(--white); font-size: var(--fs-display); line-height: 1.5; margin-bottom: 100px; }
   .home-hero h1 .typed { color: var(--pink); }

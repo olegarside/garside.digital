@@ -2,10 +2,25 @@
 // Vector animation converted from the old Lottie files (scripts/lottie-to-svg.cjs): a plain SVG with native SMIL
 // animations, shown as <img>. No JavaScript, no JSON parsing; the browser skips painting it while it is off-screen.
 // Visitors with "reduce motion" get a still frame instead.
-interface Props { name: string; ratio: string; class?: string; eager?: boolean }
-const { name, ratio, class: cls, eager = false } = Astro.props;
+// themed: the SVG has dark colours behind "#dark" (an <img> SVG cannot see the page's theme toggle, so the URL
+// fragment switches it; same file, no second download). The inline script sets it before the first paint.
+interface Props { name: string; ratio: string; class?: string; eager?: boolean; themed?: boolean }
+const { name, ratio, class: cls, eager = false, themed = false } = Astro.props;
 ---
-<picture class:list={['illu', cls]} style={`aspect-ratio:${ratio}`}>
+<picture class:list={['illu', cls]} style={`aspect-ratio:${ratio}`} data-themed={themed ? '' : undefined}>
   <source media="(prefers-reduced-motion: reduce)" srcset={`/anim/${name}-static.svg`} />
   <img src={`/anim/${name}.svg`} alt="" width={ratio.split('/')[0].trim()} height={ratio.split('/')[1].trim()} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'low'} />
 </picture>
+{themed && (
+  <script is:inline>
+    window.__gdThemeSvgs = function () {
+      var dark = document.documentElement.classList.contains('is-dark');
+      document.querySelectorAll('picture[data-themed] img, picture[data-themed] source').forEach(function (el) {
+        var attr = el.tagName === 'IMG' ? 'src' : 'srcset';
+        var url = el.getAttribute(attr).split('#')[0];
+        el.setAttribute(attr, dark ? url + '#dark' : url);
+      });
+    };
+    window.__gdThemeSvgs();
+  </script>
+)}
