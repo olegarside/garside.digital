@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/linkbuilding/",
  "pageId": "1133",
  "meta": {
-  "title": "Linkbuilding Freelancer 🔗 Nachhaltige Backlinks mit Strategie",
+  "title": "Linkbuilding Freelancer: nachhaltige Backlinks | Ole Garside",
   "description": "Backlinks aufbauen mit Strategie: Audit, Wettbewerbsanalyse, Digital PR & Outreach. Transparente Beratung (95 €/h) – jetzt nachhaltiges Linkbuilding anfragen!",
   "ogType": "article"
  },
@@ -210,5 +210,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zum Linkbuilding",
+  "items": [
+   {
+    "q": "Kaufst du Links?",
+    "a": "<p>Nein. Gekaufte Links verstoßen gegen die Spam-Richtlinien von Google und sind ein echtes Risiko. Ich setze auf redaktionelle Erwähnungen, Kooperationen und Digital PR, also Links, die du auch ohne Google haben wollen würdest.</p>"
+   },
+   {
+    "q": "Wie viele Links brauche ich?",
+    "a": "<p>Das hängt von deiner Branche und deiner Konkurrenz ab. Oft bringen wenige starke, thematisch passende Links mehr als viele schwache. Wie groß der Abstand zu deinen Mitbewerber:innen ist, zeigt dir die Wettbewerbsanalyse.</p>"
+   },
+   {
+    "q": "Muss ich schlechte Links entwerten (Disavow)?",
+    "a": "<p>Meist nicht. Google ignoriert die meisten Spam-Links automatisch. Ein Disavow ist vor allem dann sinnvoll, wenn eine manuelle Maßnahme vorliegt oder früher in großem Stil Links gekauft wurden.</p>"
+   },
+   {
+    "q": "Helfen Backlinks auch in KI-Suchen?",
+    "a": "<p>Ja, indirekt. KI-Antworten nennen vor allem Marken, über die andere schreiben. Erwähnungen in Fachmedien und Branchenportalen stärken also beides: dein Ranking und deine Chance, in KI-Antworten aufzutauchen.</p>"
+   }
+  ]
  }
 }

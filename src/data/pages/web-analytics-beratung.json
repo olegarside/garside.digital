@@ -2,7 +2,7 @@
  "slug": "/web-analytics-beratung/",
  "pageId": "445",
  "meta": {
-  "title": "Google Analytics Beratung 🥇 vom zertifizierten Experten",
+  "title": "Google Analytics Beratung & Tracking-Setup | Ole Garside",
   "description": "Moin! Ich bin Ole und biete dir individuelle Google Analytics Beratung und Setups an. Saubere Daten statt Chaos - mit GA4, GTM & Data Studio.",
   "ogType": "article"
  },
@@ -211,5 +211,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zur Web Analytics Beratung",
+  "items": [
+   {
+    "q": "Ist Google Analytics 4 DSGVO-konform?",
+    "a": "<p>Mit der richtigen Einrichtung lässt sich GA4 datenschutzkonform nutzen: Einwilligung über ein Consent-Banner, Consent Mode v2, passende Aufbewahrungsfristen und ein Auftragsverarbeitungsvertrag mit Google. Ich setze das technisch sauber um, die rechtliche Bewertung bleibt bei deiner Datenschutzberatung.</p>"
+   },
+   {
+    "q": "Basic oder Advanced Consent Mode – was ist der Unterschied?",
+    "a": "<p>Im Basic-Modus lädt Google erst nach der Einwilligung. Im Advanced-Modus gehen schon vorher cookielose Pings an Google, damit GA4 fehlende Daten modellieren kann. Advanced bringt mehr Daten, ist aber rechtlich umstrittener.</p>"
+   },
+   {
+    "q": "Lohnt sich Server-Side Tagging für mich?",
+    "a": "<p>Wenn du viel Werbung schaltest, einen Shop betreibst oder Wert auf schnelle Seiten und Datenkontrolle legst: meistens ja. Für kleine Websites mit wenig Traffic reicht oft ein sauberes Setup im Browser. Ein Server-Container kostet je nach Hoster und Traffic meist einen kleinen monatlichen Betrag.</p>"
+   },
+   {
+    "q": "Kannst du mein bestehendes Setup prüfen?",
+    "a": "<p>Ja, das ist oft der beste Start. Ich schaue mir GA4, den Tag Manager und dein Consent-Banner an und sage dir, welche Daten fehlen, doppelt sind oder ohne Einwilligung fließen.</p>"
+   }
+  ]
+ }
 }

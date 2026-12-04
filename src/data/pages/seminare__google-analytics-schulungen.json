@@ -2,7 +2,7 @@
  "slug": "/seminare/google-analytics-schulungen/",
  "pageId": "1270",
  "meta": {
-  "title": "Google Analytics Schulung (GA4) 🎓 Praxisnah & individuell",
+  "title": "Google Analytics Schulung (GA4) für Teams | Ole Garside",
   "description": "Lerne, Daten richtig zu lesen & GA4 sicher einzurichten. Individuelle Google Analytics Schulung mit echten Beispielen & persönlicher Betreuung.",
   "ogType": "article"
  },
@@ -211,5 +211,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zur Google Analytics Schulung",
+  "items": [
+   {
+    "q": "Brauche ich ein eigenes GA4-Konto?",
+    "a": "<p>Es hilft, ist aber kein Muss. Mit deinem eigenen Konto lernst du am meisten. Alternativ nutzen wir das öffentliche Demo-Konto von Google.</p>"
+   },
+   {
+    "q": "Lernen wir auch den Google Tag Manager?",
+    "a": "<p>Ja. Events, Trigger und den Data Layer zeige ich direkt im Tag Manager, denn dort entsteht der größte Teil des Trackings.</p>"
+   },
+   {
+    "q": "Geht es auch um Datenschutz und Consent?",
+    "a": "<p>Ja. Du lernst, wie Consent Mode v2 funktioniert, was Basic und Advanced unterscheidet und wie du prüfst, ob Tags wirklich erst nach Einwilligung feuern.</p>"
+   },
+   {
+    "q": "Was ist mit Looker Studio passiert?",
+    "a": "<p>Google hat Looker Studio 2025 wieder in Data Studio umbenannt. Funktionen und Berichte sind geblieben, in der Schulung arbeiten wir damit wie gewohnt.</p>"
+   }
+  ]
+ }
 }

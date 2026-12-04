@@ -9,14 +9,20 @@ import Process from '../components/Process.astro';
 import Pricing from '../components/Pricing.astro';
 import Contact from '../components/Contact.astro';
 import Testimonials from '../components/Testimonials.astro';
+import Faq from '../components/Faq.astro';
 import Related from '../components/Related.astro';
 
 // One template for all nine service pages (SEO, Web Analytics, Seminare and their sub pages);
 // the content of each page lives in src/data/pages/<slug>.json.
 interface Props { page: any }
 const { page } = Astro.props;
+const strip = (h: string) => h.replace(/<[^>]+>/g, '');
+const faqSchema = page.faq ? [{
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: page.faq.items.map((i: any) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: strip(i.a) } })),
+}] : [];
 ---
-<Base title={page.meta.title} description={page.meta.description} ogType="article">
+<Base title={page.meta.title} description={page.meta.description} ogType="article" schema={faqSchema}>
   <ServiceHero hero={page.hero} />
   <Cards cards={page.cards} />
   <Industries eyebrow={page.industries.eyebrow} heading={page.industries.heading} />
@@ -25,6 +31,7 @@ const { page } = Astro.props;
   <ServiceList services={page.services} flip={page.mirror} />
   <Process process={page.process} flip={page.mirror} />
   <Pricing pricing={page.pricing} />
+  {page.faq && <Faq faq={page.faq} />}
   <Related slug={page.slug} />
   <Contact contact={page.contact} page={page.slug} />
   <Testimonials eyebrow={page.testimonials.eyebrow} heading={page.testimonials.heading} />

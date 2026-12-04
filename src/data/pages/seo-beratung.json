@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/",
  "pageId": "656",
  "meta": {
-  "title": "SEO Freelancer 🏆 15 Jahre Erfahrung in SEO Beratung",
+  "title": "SEO Freelancer & SEO Beratung | Ole Garside",
   "description": "Persönliche SEO Beratung vom erfahrenen Freelancer. Über 15 Jahre Erfahrung – für KMUs & Agenturen. Jetzt unverbindlich anfragen!",
   "ogType": "article"
  },
@@ -210,5 +210,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zur SEO Beratung",
+  "items": [
+   {
+    "q": "Wie lange dauert es, bis SEO wirkt?",
+    "a": "<p>Technische Fehler zu beheben zeigt oft schon nach wenigen Wochen Wirkung. Neue Inhalte und Links brauchen meist drei bis sechs Monate, bis sie sich spürbar in den Rankings zeigen. Ich sag dir vorher ehrlich, womit du am schnellsten etwas erreichst.</p>"
+   },
+   {
+    "q": "Brauche ich eine Agentur oder reicht ein Freelancer?",
+    "a": "<p>Für die meisten kleinen und mittleren Unternehmen reicht ein:e erfahrene:r Freelancer:in völlig. Du hast eine feste Ansprechperson, keine Abstimmungsschleifen über drei Ebenen und zahlst nur für das, was wirklich gemacht wird.</p>"
+   },
+   {
+    "q": "Ist SEO durch KI-Suchen nicht bald überflüssig?",
+    "a": "<p>Nein. KI-Übersichten, der KI-Modus und ChatGPT greifen auf Inhalte zurück, die gut auffindbar, verständlich und vertrauenswürdig sind. Genau das ist SEO. Was sich ändert: Es geht nicht mehr nur um Klicks, sondern auch darum, als Quelle genannt zu werden.</p>"
+   },
+   {
+    "q": "Setzt du die Maßnahmen auch selbst um?",
+    "a": "<p>Wenn du magst, ja. Ich kann direkt im CMS arbeiten, Briefings für dein Team oder deine Entwickler:innen schreiben oder dich bei der Umsetzung begleiten. Was am besten passt, klären wir im Erstgespräch.</p>"
+   }
+  ]
  }
 }

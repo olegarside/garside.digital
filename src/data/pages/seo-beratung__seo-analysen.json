@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/seo-analysen/",
  "pageId": "1186",
  "meta": {
-  "title": "SEO Analyse & SEO Audit 🧩 Freelancer mit 15 Jahren Erfahrung",
+  "title": "SEO Analyse & SEO Audit vom Freelancer | Ole Garside",
   "description": "Gründliche SEO Analysen & SEO Audits vom Freelancer. Über 15 Jahre Erfahrung, klare Maßnahmen & ehrliche Beratung – jetzt anfragen!",
   "ogType": "article"
  },
@@ -211,5 +211,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zur SEO Analyse",
+  "items": [
+   {
+    "q": "Was bekomme ich bei einer SEO Analyse?",
+    "a": "<p>Eine priorisierte Maßnahmenliste statt eines 80-seitigen Tool-Exports. Zu jedem Punkt steht, warum er wichtig ist, wie viel Aufwand er macht und wer ihn umsetzen kann. Dazu gibt es ein Gespräch, in dem wir die Ergebnisse zusammen durchgehen.</p>"
+   },
+   {
+    "q": "Wie lange dauert ein SEO Audit?",
+    "a": "<p>Je nach Größe der Website meist ein bis drei Wochen. Kleine Websites gehen schneller, große Shops mit vielen tausend URLs brauchen mehr Zeit für Crawls und Auswertung.</p>"
+   },
+   {
+    "q": "Welchen Zugang brauchst du?",
+    "a": "<p>Am besten Lesezugriff auf die Google Search Console und dein Analytics-Tool. Ein CMS-Zugang ist nicht nötig, hilft aber bei der Prüfung von Vorlagen und Weiterleitungen.</p>"
+   },
+   {
+    "q": "Prüfst du auch die Sichtbarkeit in KI-Suchen?",
+    "a": "<p>Ja. Ich schaue, ob deine Website in KI-Übersichten und im KI-Modus als Quelle auftaucht, ob KI-Crawler sie lesen dürfen und wie viel Traffic schon aus KI-Suchen kommt.</p>"
+   }
+  ]
  }
 }

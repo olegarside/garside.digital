@@ -2,7 +2,7 @@
  "slug": "/web-analytics-beratung/piwik-pro-beratung/",
  "pageId": "1333",
  "meta": {
-  "title": "Piwik PRO Beratung 🔒 Datenschutzkonformes Web Analytics Setup",
+  "title": "Piwik PRO Beratung & Setup | Ole Garside",
   "description": "Hol dir sauberes Tracking mit Piwik PRO – DSGVO-konform, präzise & flexibel. Ich unterstütze dich bei Einrichtung, Reporting & Migration von Google Analytics zu Piwik PRO",
   "ogType": "article"
  },
@@ -207,5 +207,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zu Piwik PRO",
+  "items": [
+   {
+    "q": "Brauche ich mit Piwik PRO kein Cookie-Banner?",
+    "a": "<p>Doch, in den meisten Fällen schon. Auch wenn Piwik PRO Daten in der EU hostet, braucht Tracking mit Cookies oder Nutzerprofilen in der Regel eine Einwilligung. Piwik PRO bringt dafür einen eigenen Consent Manager mit.</p>"
+   },
+   {
+    "q": "Was kostet Piwik PRO?",
+    "a": "<p>Piwik PRO hat einen kostenlosen Einstiegsplan mit Traffic-Limit und kostenpflichtige Pläne für größere Websites. Welcher passt, hängt von deinem Traffic und deinen Anforderungen ab. Die aktuellen Konditionen prüfen wir gemeinsam.</p>"
+   },
+   {
+    "q": "Kann ich GA4 und Piwik PRO parallel nutzen?",
+    "a": "<p>Ja, das ist bei einer Migration sogar sinnvoll. So vergleichst du die Zahlen eine Weile, bevor du umstellst. Ich richte beides über einen Tag Manager ein, damit nichts doppelt gepflegt werden muss.</p>"
+   },
+   {
+    "q": "Können meine Daten aus GA4 übernommen werden?",
+    "a": "<p>Historische Daten lassen sich nicht direkt importieren. Deshalb exportieren wir wichtige Berichte vorher, und das neue Tracking startet mit einer sauberen Struktur.</p>"
+   }
+  ]
+ }
 }

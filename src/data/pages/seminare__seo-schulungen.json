@@ -2,7 +2,7 @@
  "slug": "/seminare/seo-schulungen/",
  "pageId": "1317",
  "meta": {
-  "title": "SEO Schulungen & Seminare 🎓 Praxisnah & individuell für Teams & Agenturen",
+  "title": "SEO Schulung & Seminar für Teams | Ole Garside",
   "description": "Lerne Suchmaschinenoptimierung mit echten Beispielen. Individuelle SEO Schulungen & Seminare mit über 15 Jahren Erfahrung – praxisnah, verständlich & auf dein Projekt zugeschnitten. Jetzt Termin sichern!",
   "ogType": "article"
  },
@@ -213,5 +213,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zur SEO Schulung",
+  "items": [
+   {
+    "q": "Brauche ich Vorwissen?",
+    "a": "<p>Nein. Ich starte da, wo du stehst. Für Einsteiger:innen geht es um die Grundlagen, für Fortgeschrittene um Technik, Strategie und KI-Suchen.</p>"
+   },
+   {
+    "q": "Geht es auch um KI-Suchen?",
+    "a": "<p>Ja. Wie Googles KI-Übersichten und der KI-Modus Quellen auswählen und was du dafür tun kannst, ist fester Teil der Schulung.</p>"
+   },
+   {
+    "q": "Wie viele Teilnehmende sind sinnvoll?",
+    "a": "<p>Für Workshops mit Übungen am eigenen Projekt sind bis zu acht Personen ideal. Bei mehr Teilnehmenden planen wir mehr Vortrag und weniger Einzelübungen.</p>"
+   },
+   {
+    "q": "Welche Tools nutzen wir?",
+    "a": "<p>Vor allem die Google Search Console und kostenlose Tools. Wenn ihr bereits Sistrix, Ahrefs oder ähnliche Tools nutzt, arbeiten wir direkt damit.</p>"
+   }
+  ]
+ }
 }

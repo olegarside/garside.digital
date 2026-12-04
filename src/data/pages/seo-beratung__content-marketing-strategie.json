@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/content-marketing-strategie/",
  "pageId": "1203",
  "meta": {
-  "title": "Content Marketing Strategie 🧠 vom erfahrenen SEO Freelancer",
+  "title": "Content Marketing Strategie & Beratung | Ole Garside",
   "description": "Individuelle Content Marketing Beratung vom SEO Freelancer. Datenbasierte Strategien, Content Audits & SEO-Texte – persönlich, ehrlich, effektiv.",
   "ogType": "article"
  },
@@ -208,5 +208,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zur Content Strategie",
+  "items": [
+   {
+    "q": "Schreibst du die Texte auch selbst?",
+    "a": "<p>Mein Fokus liegt auf Strategie, Themenplanung und Briefings. Texte schreibe ich auf Anfrage selbst oder ich arbeite mit deinem Team oder deinen Texter:innen zusammen und prüfe die Ergebnisse.</p>"
+   },
+   {
+    "q": "Darf ich Inhalte mit KI schreiben?",
+    "a": "<p>Ja, solange sie hilfreich sind. Google bewertet KI-Texte nach demselben Maßstab wie alle anderen. Massenhaft generierte Texte ohne eigene Erfahrung oder Daten bringen dir aber weder Rankings noch Zitate in KI-Antworten.</p>"
+   },
+   {
+    "q": "Wie oft sollte ich neue Inhalte veröffentlichen?",
+    "a": "<p>Lieber regelmäßig und gut als häufig und dünn. Für viele Unternehmen reichen ein bis zwei starke Inhalte im Monat, dazu die Pflege der bestehenden Seiten. Oft bringt ein Update alter Inhalte mehr als ein neuer Artikel.</p>"
+   },
+   {
+    "q": "Woran messe ich den Erfolg?",
+    "a": "<p>An Sichtbarkeit, Klicks aus der Search Console und an dem, was danach passiert: Anfragen, Leads oder Verkäufe in GA4. Ich baue dir dafür ein Dashboard, das du ohne Fachwissen lesen kannst.</p>"
+   }
+  ]
  }
 }
