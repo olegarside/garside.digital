@@ -6,7 +6,7 @@ const { cards } = Astro.props;
 <section class="section cards-sec">
   <div class="wrap">
     <SectionHead eyebrow={cards.eyebrow} heading={cards.heading} center />
-    <div class="cards">
+    <div class="cards auto-grid">
       {cards.items.map((c: any) => (
         <article class="card">
           <div class="icon" aria-hidden="true"><img src={c.icon} alt="" width="56" height="56" loading="lazy" /></div>
@@ -19,14 +19,13 @@ const { cards } = Astro.props;
   </div>
 </section>
 <style>
-  .cards-sec { padding-top: 60px; }
-  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; }
-  .card { text-align: center; padding: 70px 34px 60px; display: flex; flex-direction: column; align-items: center; }
-  .icon { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 26px; background: radial-gradient(circle at 50% 70%, var(--primary) 0 45%, var(--violet) 100%); box-shadow: 0 0 30px rgba(194, 24, 250, .55); }
-  .icon img { width: 56px; height: 56px; filter: brightness(0) invert(1); }
-  h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
+  .cards-sec { padding-top: var(--space-section-tight); }
+  .cards { --min: 280px; }
+  .card { text-align: center; padding-block: clamp(2.5rem, 2rem + 2vw, 4rem) clamp(2rem, 1.6rem + 1.6vw, 3.5rem); display: flex; flex-direction: column; align-items: center; }
+  .icon { width: clamp(96px, 87px + 2.3vw, 120px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; margin-bottom: var(--space-5); background: radial-gradient(circle at 50% 70%, var(--primary) 0 45%, var(--violet) 100%); box-shadow: 0 0 30px rgba(194, 24, 250, .55); }
+  .icon img { width: 46%; height: auto; filter: brightness(0) invert(1); }
+  h3 { margin-bottom: var(--space-3); }
   h3 a { color: inherit; }
-  h3 a:hover { color: var(--pink); }
-  .card p { font-size: 16px; line-height: 2; margin-bottom: 22px; flex: 1; }
-  @media (max-width: 900px) { .cards { grid-template-columns: 1fr; gap: 30px; } }
+  @media (hover: hover) { h3 a:hover { color: var(--pink-text); } }
+  .card p { margin-bottom: var(--space-5); flex: 1; }
 </style>

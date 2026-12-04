@@ -7,19 +7,18 @@ interface Props { process: any; /** swap text and image columns (pages where the
 const { process, flip = false } = Astro.props;
 const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
-<section class="section dark vertical proc" style={`--bg:url(${bg})`}>
+<section class="section dark vertical proc" style={`--bg-art:url(${bg})`}>
   <Wave position="top" color="var(--light)" />
   <div class:list={['wrap split', { reverse: flip }]}>
     <div>
-      <h2 class="eyebrow white">{process.eyebrow}</h2>
-      <p class="title">{process.heading}</p>
+      <SectionHead eyebrow={process.eyebrow} heading={process.heading} white />
       <div class="text" set:html={process.text} />
     </div>
     <div class="img"><Img src={process.image} alt="" width={520} /></div>
   </div>
 </section>
 <div class="steps-wrap">
-  <div class="wrap steps">
+  <div class="wrap steps auto-grid">
     {process.steps.map((s: any) => (
       <div class="step">
         <Img src={s.img} alt={s.alt} width={110} />
@@ -32,16 +31,13 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-2-min.
   </div>
 </div>
 <style>
-  .proc { padding: 150px 0 200px; }
-  .eyebrow.white { color: var(--white); }
-  .text { font-size: 16px; line-height: 2; }
+  .proc { padding-block: var(--space-section-wave) calc(var(--space-section-wave) + 4rem); }
+  .text :global(p) { max-width: 60ch; }
   .img :global(img) { width: 100%; max-width: 520px; margin: 0 auto; }
-  .steps-wrap { position: relative; margin-top: -130px; z-index: 3; padding-bottom: 40px; }
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .steps-wrap { position: relative; margin-top: calc(-1 * (var(--space-section-wave) - 1.5rem)); z-index: 3; padding-bottom: var(--space-6); }
+  .steps { --min: 260px; }
   .step { display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .step :global(img) { width: 110px; height: auto; margin-bottom: -40px; position: relative; z-index: 2; }
-  .step .card { padding: 54px 30px 30px; width: 100%; flex: 1; }
-  .step h3 { font-size: 20px; margin-bottom: 12px; }
-  .step p { font-size: 16px; line-height: 2; }
-  @media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .proc { padding-bottom: 170px; } }
+  .step :global(img) { width: clamp(88px, 80px + 2vw, 110px); height: auto; margin-bottom: -40px; position: relative; z-index: 2; }
+  .step .card { padding-top: 3.5rem; width: 100%; flex: 1; }
+  .step h3 { margin-bottom: var(--space-3); }
 </style>

@@ -36,6 +36,17 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
     <meta name="theme-color" content="#0b0090" />
+    <meta name="color-scheme" content="light dark" />
+    <script is:inline>
+      // Apply a saved theme before first paint (no flash). Without a saved choice the system setting wins.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('gd_theme'); } catch (e) {}
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        var dark = t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('is-dark', dark);
+      })();
+    </script>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

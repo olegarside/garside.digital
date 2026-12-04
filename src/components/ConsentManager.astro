@@ -86,18 +86,18 @@ import { categories } from '../data/consent';
   /* Hidden until the head script marks the visit as "no decision yet". */
   .cmp { display: none; position: fixed; z-index: 90; left: 0; right: 0; bottom: 0; padding: 12px; pointer-events: none; }
   :global(html[data-consent='pending']) .cmp { display: block; }
-  .cmp-box { pointer-events: auto; max-width: 880px; margin: 0 auto; background: var(--white); color: var(--text); border-radius: var(--radius); box-shadow: 0 10px 50px rgba(11, 0, 144, .25); padding: 22px 26px; font-size: 15px; line-height: 1.6; max-height: 80vh; overflow: auto; }
+  .cmp-box { pointer-events: auto; max-width: 880px; margin: 0 auto; background: var(--surface); color: var(--text); border-radius: var(--radius); box-shadow: 0 10px 50px light-dark(rgba(11, 0, 144, .25), rgba(0, 0, 0, .6)); padding: 22px 26px; font-size: 15px; line-height: 1.6; max-height: 80vh; overflow: auto; }
   .cmp-h { font: 800 20px/1.3 var(--font-head); margin: 0 0 10px; color: var(--text); }
   .cmp p { margin: 0 0 10px; }
   .cmp-small { font-size: 13px; line-height: 1.6; }
-  .cmp a, .cmp-dialog a { color: var(--primary); text-decoration: underline; }
+  .cmp a, .cmp-dialog a { color: var(--primary-text); text-decoration: underline; }
   .cmp-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
   /* Accept and reject share one style on purpose: same size, colour and position weight. */
   .cmp-btn { flex: 1 1 180px; font: 600 15px/1.2 var(--font-head); padding: 13px 18px; border-radius: 50px; border: 2px solid var(--primary); background: var(--primary); color: var(--white); cursor: pointer; }
   .cmp-btn:hover { background: var(--deep); border-color: var(--deep); }
-  .cmp-link { flex: 0 0 auto; background: none; border: 0; padding: 10px 6px; font: 600 15px/1.2 var(--font-head); color: var(--primary); text-decoration: underline; cursor: pointer; }
+  .cmp-link { flex: 0 0 auto; background: none; border: 0; padding: 10px 6px; font: 600 15px/1.2 var(--font-head); color: var(--primary-text); text-decoration: underline; cursor: pointer; }
 
-  .cmp-dialog { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); border: 0; border-radius: var(--radius); padding: 0; color: var(--text); box-shadow: 0 20px 60px rgba(0, 0, 0, .3); }
+  .cmp-dialog { width: min(720px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); border: 0; border-radius: var(--radius); padding: 0; color: var(--text); background: var(--surface); box-shadow: 0 20px 60px rgba(0, 0, 0, .3); }
   .cmp-dialog::backdrop { background: rgba(25, 15, 77, .55); }
   .cmp-form { padding: 24px 26px; font-size: 15px; line-height: 1.6; }
   .cmp-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -109,13 +109,13 @@ import { categories } from '../data/consent';
   .cmp-switch { position: relative; display: inline-block; width: 48px; height: 28px; flex: none; }
   .cmp-switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; z-index: 1; }
   .cmp-switch input:disabled { cursor: not-allowed; }
-  .cmp-track { position: absolute; inset: 0; border-radius: 28px; background: #8b8fb0; transition: background .2s; }
+  .cmp-track { position: absolute; inset: 0; border-radius: 28px; background: var(--muted); transition: background .2s; }
   .cmp-track::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--white); transition: transform .2s; }
   .cmp-switch input:checked + .sr-only + .cmp-track { background: var(--primary); }
   .cmp-switch input:checked + .sr-only + .cmp-track::after { transform: translateX(20px); }
   .cmp-switch input:disabled + .sr-only + .cmp-track { opacity: .55; }
   .cmp-switch input:focus-visible + .sr-only + .cmp-track { outline: 3px solid var(--pink); outline-offset: 2px; }
-  .cmp-details summary { cursor: pointer; color: var(--primary); font-weight: 600; font-size: 14px; }
+  .cmp-details summary { cursor: pointer; color: var(--primary-text); font-weight: 600; font-size: 14px; }
   .cmp-service { display: grid; grid-template-columns: 130px 1fr; gap: 2px 12px; margin: 12px 0 0; padding: 12px 0 0; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.55; }
   .cmp-service dt { font-weight: 700; }
   .cmp-service dd { margin: 0; overflow-wrap: anywhere; }

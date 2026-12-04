@@ -1,180 +1,282 @@
 /* garside.digital – global styles. Design tokens come from the former Elementor kit (kit 520).
  *
- * Conventions (instead of Elementor's one CSS file and one ID per widget):
- * - Colours, gradients, fonts and spacing only as tokens below; components never hard-code brand colours.
- * - Layout primitives live here (.wrap, .section, .split, .section-head, .btn, .card, .checks, .wave),
- *   components only add what is specific to them in a scoped <style>.
- * - Breakpoints (same as Elementor's): 1366 laptop, 1200, 1024 tablet, 900 two columns → one, 767 mobile.
+ * Conventions:
+ * - Colours, type sizes, spacing and buttons only as tokens below; components never hard-code them.
+ * - Everything here sits in cascade layers. Component styles (Astro scoped <style>) are unlayered and therefore
+ *   always win, without specificity tricks.
+ * - Sizes are fluid (clamp() between a 390px phone and a 1440px desktop), so few media queries are needed.
+ *   Remaining breakpoints: 1366 laptop, 1200, 1024 tablet, 900 two columns → one, 767 mobile.
+ * - Dark mode: colours are light-dark() pairs. The page follows the system setting; the header button stores
+ *   an explicit choice as html[data-theme] (see Base.astro / ThemeToggle.astro).
  */
-:root {
-  --primary: #0b0090;
-  --pink: #e3627e; /* brand #ea6e89, nudged to 3.3:1 so large pink headings pass WCAG AA */
-  /* Darker pink for small text on light backgrounds (WCAG AA 4.5:1); --pink stays for large type and accents. */
-  --pink-text: #c93d60;
-  --text: #000f5c;
-  --white: #fff;
-  --light: #f3f6fc;
-  --magenta: #f36eff;
-  --violet: #c218fa;
-  --line: #d7e1f4;
-  --deep: #190f4d;
-  --cyan: #2cccff;
-  --plum: #492978;
-  --grad: linear-gradient(90deg, var(--primary) 0%, var(--violet) 100%);
-  --grad-hero: linear-gradient(90deg, var(--primary) 0%, var(--magenta) 100%);
-  --grad-form: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%);
-  --grad-icon: linear-gradient(180deg, var(--violet) 0%, var(--cyan) 100%);
-  --grad-night: linear-gradient(90deg, var(--plum) 0%, var(--deep) 100%);
-  --grad-night-v: linear-gradient(180deg, var(--deep) 0%, var(--plum) 100%);
-  --font-head: 'Jost Variable', 'Jost', system-ui, sans-serif;
-  --font-body: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
-  --wrap: 1200px;
-  --gutter: 20px;
-  --radius: 10px;
-  --shadow: 0 10px 40px rgba(11, 0, 144, 0.08);
-  color-scheme: light;
+@layer reset, tokens, base, layout, components, utilities;
+
+@layer tokens {
+  :root {
+    color-scheme: light dark;
+
+    /* Brand colours (same in both themes) */
+    --primary: #0b0090;
+    --pink: #e3627e; /* brand #ea6e89, nudged to 3.3:1 so large pink headings pass WCAG AA */
+    --magenta: #f36eff;
+    --violet: #c218fa;
+    --deep: #190f4d;
+    --cyan: #2cccff;
+    --plum: #492978;
+    --white: #fff; /* text and icons on dark/gradient areas, in both themes */
+
+    /* Theme colours */
+    --bg: light-dark(#fff, #0f0a33);
+    --surface: light-dark(#fff, #1a1347);       /* cards, banner, accordion */
+    --light: light-dark(#f3f6fc, #15103d);      /* light sections, tiles */
+    --text: light-dark(#000f5c, #e8e9ff);
+    --muted: light-dark(#4a507a, #b4b8dc);
+    --line: light-dark(#d7e1f4, #2e2766);
+    --primary-text: light-dark(#0b0090, #b3b8ff); /* primary blue used as text or outline */
+    --pink-text: light-dark(#c4385b, #ff8fa6);    /* pink for small text: 4.7:1 on --light, 5.1:1 on white / 7:1 (dark) */
+    --shadow-color: light-dark(rgba(11, 0, 144, .08), rgba(0, 0, 0, .45));
+    --shadow: 0 10px 40px var(--shadow-color);
+    --focus: light-dark(#c93d60, #ff8fa6);
+
+    /* Buttons: white on #c93d60 = 4.9:1 (WCAG AA for normal text) */
+    --btn-bg: #c93d60;
+    --btn-bg-hover: var(--primary);
+    --btn-shadow: 0 10px 20px rgba(201, 61, 96, .3);
+    --btn-h: 3rem;        /* 48px */
+    --btn-h-sm: 2.5rem;   /* 40px */
+
+    /* Gradients */
+    --grad: linear-gradient(90deg, var(--primary) 0%, var(--violet) 100%);
+    --grad-hero: linear-gradient(90deg, var(--primary) 0%, var(--magenta) 100%);
+    --grad-form: linear-gradient(180deg, var(--primary) 0%, var(--violet) 100%);
+    --grad-icon: linear-gradient(180deg, var(--violet) 0%, var(--cyan) 100%);
+    --grad-night: linear-gradient(90deg, var(--plum) 0%, var(--deep) 100%);
+    --grad-night-v: linear-gradient(180deg, var(--deep) 0%, var(--plum) 100%);
+
+    /* Type: six steps, fluid from 390px to 1440px viewport */
+    --font-head: 'Jost Variable', 'Jost', system-ui, sans-serif;
+    --font-body: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+    --fs-display: clamp(2.125rem, 1.614rem + 2.095vw, 3.5rem);  /* 34 → 56: home and service hero */
+    --fs-h1: clamp(2rem, 1.536rem + 1.905vw, 3.25rem);          /* 32 → 52: page titles */
+    --fs-h2: clamp(1.75rem, 1.494rem + 1.048vw, 2.4375rem);     /* 28 → 39: section titles */
+    --fs-h3: clamp(1.25rem, 1.157rem + .381vw, 1.5rem);         /* 20 → 24: cards, services */
+    --fs-lead: clamp(1.0625rem, 1.039rem + .095vw, 1.125rem);   /* 17 → 18: intro text */
+    --fs-body: clamp(1rem, .977rem + .095vw, 1.0625rem);        /* 16 → 17 */
+    --fs-small: .875rem;                                         /* 14: eyebrow, captions, footer */
+    --lh-body: 1.7;
+    --lh-head: 1.2;
+
+    /* Spacing: a 4px scale for gaps, three section rhythms */
+    --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;
+    --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem; --space-8: 4rem;
+    --gap: clamp(1.5rem, .943rem + 2.286vw, 3rem);                         /* 24 → 48: grid gaps */
+    --space-section: clamp(4rem, 2.7rem + 5.333vw, 7.5rem);                /* 64 → 120 */
+    --space-section-wave: clamp(5.5rem, 3.893rem + 6.476vw, 9.75rem);      /* 88 → 156: sections with waves */
+    --space-section-tight: clamp(2.5rem, 1.571rem + 3.81vw, 5rem);        /* 40 → 80 */
+
+    --wrap: 1200px;
+    --gutter: clamp(1rem, .8rem + .8vw, 1.25rem);                           /* 16 → 20 */
+    --radius: 10px;
+    accent-color: var(--pink-text);
+  }
+  :root[data-theme='light'] { color-scheme: light; }
+  :root[data-theme='dark'] { color-scheme: dark; }
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 20px; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-body {
-  margin: 0;
-  background: var(--white);
-  color: var(--text);
-  font: 400 16px/2 var(--font-body);
-  overflow-x: hidden;
-}
-img, svg, video { max-width: 100%; height: auto; display: block; }
-a { color: var(--pink-text); text-decoration: none; transition: color .2s; }
-a:hover { color: var(--primary); }
-p { margin: 0 0 1em; }
-p:last-child { margin-bottom: 0; }
-h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-height: 1.2; margin: 0; color: var(--text); }
-:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
-.skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--white); padding: 8px 16px; }
-.skip:focus { left: 8px; top: 8px; }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-
-.wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
-.section { position: relative; padding: 80px 0; }
-.section.light { background: var(--light); }
-.section.dark h2, .section.dark h3, .section.dark .title { color: var(--white); }
-.center { text-align: center; }
-.split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-.split.reverse > :first-child { order: 2; }
-@media (max-width: 900px) {
-  .section { padding: 60px 0; }
-  .split { grid-template-columns: 1fr; gap: 40px; }
-  .split.reverse > :first-child { order: 0; }
+@layer reset {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 20px; }
+  img, svg, video { max-width: 100%; height: auto; display: block; }
+  p { margin: 0 0 1em; }
+  p:last-child { margin-bottom: 0; }
 }
 
-/* Section heading pattern from the old site: small pink eyebrow (h2) + big title. */
-.eyebrow { display: block; font: 800 16px/1.6 var(--font-head); color: var(--pink-text); margin: 0 0 10px; }
-.title { font: 800 clamp(28px, 3.4vw, 39px)/1.2 var(--font-head); color: var(--text); margin: 0 0 20px; }
-.title-pink { color: var(--pink); font: 800 clamp(28px, 3.4vw, 39px)/1.2 var(--font-head); margin: 0 0 10px; }
-.title-pink a { color: inherit; }
-.subtitle { font: 800 16px/1.6 var(--font-head); color: var(--text); margin: 0 0 20px; }
-.lead { max-width: 1000px; margin: 0 auto 50px; }
-.section-head { margin-bottom: 50px; }
-.section-head.center .lead { margin-bottom: 0; }
-/* Intro text right after a section heading: Elementor's text-editor style (18px / 500). */
-.lead, .section-head ~ p, .section-head .lead { font-size: 18px; line-height: 1.8; font-weight: 500; }
-/* Inside a two-column block the heading sits close to its text, like on the old site. */
-.split .section-head { margin-bottom: 20px; }
-@media (max-width: 767px) { .lead, .section-head ~ p, .section-head .lead { font-size: 16px; line-height: 1.9; } }
+@layer base {
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 var(--fs-body)/var(--lh-body) var(--font-body);
+    overflow-x: clip;
+  }
+  a { color: var(--pink-text); text-decoration: none; transition: color .2s; }
+  @media (hover: hover) { a:hover { color: var(--primary-text); } }
+  h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-height: var(--lh-head); margin: 0; color: var(--text); text-wrap: balance; }
+  p, li, blockquote { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+  .section.dark :focus-visible, .site-header :focus-visible, .site-footer :focus-visible, .hero :focus-visible { outline-color: var(--white); }
+  ::selection { background: var(--pink); color: var(--white); }
+  .skip { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--surface); padding: 8px 16px; }
+  .skip:focus { left: 8px; top: 8px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
-/* Buttons (class "elementor-button" kept on purpose: GTM trigger "Click - Elementor CTA Button" listens to it). */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  font: 500 16px/1.2 var(--font-head);
-  color: var(--white); background: var(--pink);
-  padding: 16px 28px; border-radius: 50px; border: 0; cursor: pointer;
-  box-shadow: 0 10px 20px rgba(234, 110, 137, 0.35);
-  transition: transform .25s, background .25s, color .25s;
+  /* Smooth page-to-page transitions (cross-document View Transitions; ignored where unsupported). */
+  @view-transition { navigation: auto; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    @view-transition { navigation: none; }
+  }
 }
-.btn:hover { color: var(--white); background: var(--primary); transform: translateY(-2px); }
-.btn.white { background: var(--white); color: var(--primary); box-shadow: 0 10px 20px rgba(0, 0, 0, .15); }
-.btn.white:hover { background: var(--pink); color: var(--white); }
-.btn.small { padding: 10px 18px; font-size: 15px; }
-.btn.pulse { animation: pulse 2.4s ease-in-out infinite; }
-@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 
-/* Wave separators between sections: one SVG path used as a mask, coloured via --wave. */
-.wave { position: absolute; left: 0; width: 100%; height: 70px; pointer-events: none; z-index: 1; background: var(--wave, var(--white));
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
-          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
-.wave.top { top: -1px; }
-.wave.bottom { bottom: -1px; rotate: 180deg; }
-.wave.flip { scale: -1 1; }
-@media (max-width: 767px) { .wave { height: 36px; } }
-
-/* Check list */
-.checks { list-style: none; margin: 0 0 30px; padding: 0; }
-.checks li { position: relative; padding-left: 32px; margin-bottom: 8px; line-height: 1.7; }
-.checks li::before {
-  content: ''; position: absolute; left: 0; top: .35em; width: 16px; height: 16px;
-  background: currentColor;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M173.9 439.4 7.5 273c-10-10-10-26.2 0-36.2l36.2-36.2c10-10 26.2-10 36.2 0L192 312.7 432.1 72.6c10-10 26.2-10 36.2 0l36.2 36.2c10 10 10 26.2 0 36.2L210.1 439.4c-10 10-26.2 10-36.2 0z'/%3E%3C/svg%3E") center / contain no-repeat;
-          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M173.9 439.4 7.5 273c-10-10-10-26.2 0-36.2l36.2-36.2c10-10 26.2-10 36.2 0L192 312.7 432.1 72.6c10-10 26.2-10 36.2 0l36.2 36.2c10 10 10 26.2 0 36.2L210.1 439.4c-10 10-26.2 10-36.2 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+@layer layout {
+  .wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+  .section { position: relative; padding-block: var(--space-section); }
+  .section.light { background: var(--light); }
+  .section.tight { padding-block: var(--space-section-tight); }
+  .section.waves { padding-block: var(--space-section-wave); }
+  .center { text-align: center; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 1.6rem + 2.3vw, 3.75rem); align-items: center; }
+  .split.reverse > :first-child { order: 2; }
+  /* Card grids size themselves: as many columns as fit, no breakpoints needed. */
+  .auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min, 260px)), 1fr)); gap: var(--gap); }
+  @media (max-width: 900px) {
+    .split { grid-template-columns: 1fr; }
+    .split.reverse > :first-child { order: 0; }
+  }
 }
-.checks.bold li { font-weight: 700; }
 
-/* Line icons coloured by CSS: the SVG is only a mask, so one file works in any colour or gradient. */
-.mask-icon { display: block; width: var(--size, 50px); aspect-ratio: 1; background: var(--icon-fill, currentColor);
-  -webkit-mask: var(--icon) left center / contain no-repeat; mask: var(--icon) left center / contain no-repeat; }
-.mask-icon.grad { --icon-fill: var(--grad-icon); }
-.mask-icon.magenta { --icon-fill: var(--magenta); }
-.mask-icon.pink { --icon-fill: var(--pink); }
+@layer components {
+  /* Section heading: one heading element holding the small pink eyebrow and the big title, so the keyword line
+     and the visible title both belong to the heading (SEO and screen readers). */
+  .section-head { margin-bottom: var(--space-7); }
+  .split .section-head { margin-bottom: var(--space-5); }
+  .heading { margin: 0 0 var(--space-5); }
+  .section-head .heading:last-child { margin-bottom: 0; }
+  .eyebrow { display: block; font: 800 1rem/1.5 var(--font-head); color: var(--pink-text); margin: 0 0 var(--space-3); }
+  .eyebrow a { color: inherit; }
+  .eyebrow.white, .section.dark .eyebrow.white { color: var(--white); }
+  .title { display: block; font: 800 var(--fs-h2)/var(--lh-head) var(--font-head); color: var(--text); margin: 0 0 var(--space-5); text-wrap: balance; }
+  .heading .title { margin: 0; }
+  .title a { color: inherit; }
+  .title-pink { color: var(--pink); font: 800 var(--fs-h2)/var(--lh-head) var(--font-head); margin: 0 0 var(--space-3); }
+  .title-pink a { color: inherit; }
+  .subtitle { font: 800 var(--fs-body)/1.6 var(--font-head); color: var(--text); margin: 0 0 var(--space-5); }
+  .section.dark h2, .section.dark h3, .section.dark .title { color: var(--white); }
+  .section.dark .eyebrow { color: var(--pink); }
+  /* Intro text after a heading */
+  .lead, .section-head ~ p, .section-head .lead { font-size: var(--fs-lead); line-height: 1.75; font-weight: 500; }
+  .lead { max-width: 65ch; margin: 0 auto var(--space-7); }
+  .section-head.center .lead { margin: var(--space-5) auto 0; }
 
-/* Cards */
-.card { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); padding: 40px 30px; }
+  /* Buttons (class "elementor-button" kept on purpose: GTM trigger "Click - Elementor CTA Button" listens to it).
+     Two sizes, three colours: pink (default), .white (on dark), .dark. */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+    min-height: var(--btn-h); padding: .75rem 1.75rem;
+    font: 600 1rem/1.2 var(--font-head); text-align: center;
+    color: var(--white); background: var(--btn-bg);
+    border-radius: 50px; border: 0; cursor: pointer;
+    box-shadow: var(--btn-shadow);
+    transition: transform .25s, background-color .25s, color .25s;
+  }
+  .btn.small { min-height: var(--btn-h-sm); padding: .5rem 1.25rem; }
+  .btn.white { background: var(--white); color: var(--primary); box-shadow: 0 10px 20px rgba(0, 0, 0, .15); }
+  .btn.dark { background: var(--deep); box-shadow: none; }
+  @media (hover: hover) {
+    .btn:hover { color: var(--white); background: var(--btn-bg-hover); transform: translateY(-2px); }
+    .btn.white:hover, .btn.dark:hover { background: var(--btn-bg); color: var(--white); }
+  }
+  .btn.pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 
-/* Animated headline (typing effect, replaces Elementor Pro "Animated Headline") */
-/* The hidden sizer reserves the width of the longest word, so typing never shifts the layout (CLS). */
-.typed-wrap { display: inline-grid; text-align: left; }
-.typed-wrap > * { grid-area: 1 / 1; }
-.typed-wrap .sizer { visibility: hidden; white-space: nowrap; }
-.typed { color: var(--pink); white-space: nowrap; }
-.typed::after { content: ''; display: inline-block; width: 2px; height: .9em; margin-left: 4px; background: currentColor; vertical-align: -0.05em; animation: blink 1s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+  /* Wave separators between sections: one SVG path used as a mask, coloured via --wave. */
+  .wave { position: absolute; left: 0; width: 100%; height: clamp(36px, 23px + 3.3vw, 70px); pointer-events: none; z-index: 1; background: var(--wave, var(--bg));
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 0v28c180 30 360 42 560 30S900 8 1100 10s260 22 340 30V0z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+  .wave.top { top: -1px; }
+  .wave.bottom { bottom: -1px; rotate: 180deg; }
+  .wave.flip { scale: -1 1; }
 
-/* Entrance animations (added by src/scripts/site.ts to elements below the fold only). */
-.anim { opacity: 0; transition: opacity .7s ease, transform .9s cubic-bezier(.2, .7, .3, 1); transition-delay: var(--d, 0ms); }
-.anim.up { transform: translateY(50px); }
-.anim.left { transform: translateX(-60px); }
-.anim.right { transform: translateX(60px); }
-.anim.in { opacity: 1; transform: none; }
-@media (max-width: 900px) { .anim.left, .anim.right { transform: translateY(40px); } }
+  /* Check list */
+  .checks { list-style: none; margin: 0 0 var(--space-6); padding: 0; }
+  .checks li { position: relative; padding-left: 2rem; margin-bottom: var(--space-2); }
+  .checks li::before {
+    content: ''; position: absolute; left: 0; top: .4em; width: 1rem; height: 1rem;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M173.9 439.4 7.5 273c-10-10-10-26.2 0-36.2l36.2-36.2c10-10 26.2-10 36.2 0L192 312.7 432.1 72.6c10-10 26.2-10 36.2 0l36.2 36.2c10 10 10 26.2 0 36.2L210.1 439.4c-10 10-26.2 10-36.2 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M173.9 439.4 7.5 273c-10-10-10-26.2 0-36.2l36.2-36.2c10-10 26.2-10 36.2 0L192 312.7 432.1 72.6c10-10 26.2-10 36.2 0l36.2 36.2c10 10 10 26.2 0 36.2L210.1 439.4c-10 10-26.2 10-36.2 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .checks.bold li { font-weight: 700; }
 
-/* Animated SVG illustrations (Anim.astro): aspect-ratio keeps the space reserved, so nothing jumps. */
-.illu { position: relative; display: block; width: 100%; }
-.illu img { display: block; width: 100%; height: 100%; }
+  /* Line icons coloured by CSS: the SVG is only a mask, so one file works in any colour or gradient. */
+  .mask-icon { display: block; width: var(--size, 50px); aspect-ratio: 1; background: var(--icon-fill, currentColor);
+    -webkit-mask: var(--icon) left center / contain no-repeat; mask: var(--icon) left center / contain no-repeat; }
+  .mask-icon.grad { --icon-fill: var(--grad-icon); }
+  .mask-icon.magenta { --icon-fill: var(--magenta); }
+  .mask-icon.pink { --icon-fill: var(--pink); }
 
-/* Decorative floating shapes */
-.deco { position: absolute; pointer-events: none; z-index: 0; animation: float 7s ease-in-out infinite; }
-@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-.rel { position: relative; z-index: 2; }
+  /* Cards */
+  .card { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem) clamp(1.25rem, 1rem + 1vw, 1.875rem); }
+  .card h3 { font-size: var(--fs-h3); }
 
-/* Rich text from the CMS */
-.prose h2 { font-size: 26px; margin: 1.6em 0 .6em; }
-.prose h3 { font-size: 21px; margin: 1.4em 0 .5em; }
-.prose h4 { font-size: 18px; margin: 1.2em 0 .4em; }
-.prose ul { padding-left: 1.2em; }
-.prose { overflow-wrap: anywhere; }
+  /* Carousel controls (Testimonials, Industries): arrows 44px, dots 24px hit area (WCAG 2.2 target size). */
+  .carousel .prev, .carousel .next { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: none; border: 0; color: inherit; cursor: pointer; }
+  .carousel .dots { display: flex; flex-wrap: wrap; justify-content: center; }
+  .carousel .dots button { width: 28px; height: 28px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+  .carousel .dots button::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--dot, var(--line)); transition: transform .2s; }
+  .carousel .dots button[aria-current]::before { background: var(--dot-active, var(--pink)); transform: scale(1.25); }
+  /* 12 dots stay on one row on a 360px phone: 24px wide targets (WCAG 2.5.8 minimum). */
+  @media (max-width: 480px) { .carousel .dots { flex-wrap: nowrap; } .carousel .dots button { width: 24px; flex: none; } }
 
-/* Dark sections: gradient + desaturated artwork blended on top (Elementor overlay, mix-blend-mode: overlay).
-   Variants: default brand blue → violet (horizontal), .vertical (top → bottom), .night (plum → deep), .night.vertical. */
-.section.dark { color: var(--white); background: var(--grad); overflow: hidden; }
-.section.dark.vertical { --grad: var(--grad-form); }
-.section.dark.night { --grad: var(--grad-night); }
-.section.dark.night.vertical { --grad: var(--grad-night-v); }
-.section.dark::before, .site-footer::before { content: ''; position: absolute; inset: 0; background: var(--bg, none) center bottom / cover no-repeat; filter: saturate(0); mix-blend-mode: overlay; z-index: 0; pointer-events: none; }
-.section.dark > .wrap { position: relative; z-index: 2; }
-/* Floating shapes drawn in CSS (the old site used blurred PNGs as masks): ring, triangle, dot. */
-.shape { position: absolute; z-index: 1; pointer-events: none; width: var(--size, 80px); aspect-ratio: 1; animation: float 7s ease-in-out infinite; }
-.shape.ring { background: linear-gradient(90deg, var(--violet), var(--pink));
-  -webkit-mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%);
-          mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%); }
-.shape.tri { background: linear-gradient(90deg, var(--magenta), var(--cyan)); clip-path: polygon(0 0, 100% 0, 50% 100%); filter: blur(.5px); animation-delay: -2s; }
-.shape.dot { --size: 30px; border-radius: 50%; background: linear-gradient(180deg, var(--cyan), var(--violet)); box-shadow: 0 0 8px color-mix(in srgb, var(--violet) 60%, transparent); animation-delay: -4s; }
+  /* Animated headline (typing effect). The hidden sizer reserves the width of the longest word (no CLS). */
+  .typed-wrap { display: inline-grid; text-align: left; }
+  .typed-wrap > * { grid-area: 1 / 1; }
+  .typed-wrap .sizer { visibility: hidden; white-space: nowrap; }
+  .typed { color: var(--pink); white-space: nowrap; }
+  .typed::after { content: ''; display: inline-block; width: 2px; height: .9em; margin-left: 4px; background: currentColor; vertical-align: -0.05em; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* Animated SVG illustrations (Anim.astro): aspect-ratio keeps the space reserved, so nothing jumps. */
+  .illu { position: relative; display: block; width: 100%; }
+  .illu img { display: block; width: 100%; height: 100%; }
+
+  /* Decorative floating shapes */
+  .deco { position: absolute; pointer-events: none; z-index: 0; animation: float 7s ease-in-out infinite; }
+  @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  .rel { position: relative; z-index: 2; }
+
+  /* Rich text from the CMS */
+  .prose { overflow-wrap: anywhere; }
+  .prose h2 { font-size: var(--fs-h3); margin: 1.6em 0 .6em; }
+  .prose h3 { font-size: 1.25rem; margin: 1.4em 0 .5em; }
+  .prose h4 { font-size: 1.125rem; margin: 1.2em 0 .4em; }
+  .prose ul { padding-left: 1.2em; }
+  .prose p, .prose li { max-width: 75ch; }
+
+  /* Dark sections: gradient + desaturated artwork blended on top (Elementor overlay, mix-blend-mode: overlay).
+     Variants: default brand blue → violet (horizontal), .vertical (top → bottom), .night (plum → deep), .night.vertical. */
+  .section.dark { color: var(--white); background: var(--grad); overflow: hidden; }
+  .section.dark.vertical { --grad: var(--grad-form); }
+  .section.dark.night { --grad: var(--grad-night); }
+  .section.dark.night.vertical { --grad: var(--grad-night-v); }
+  .section.dark::before, .site-footer::before { content: ''; position: absolute; inset: 0; background: var(--bg-art, none) center bottom / cover no-repeat; filter: saturate(0); mix-blend-mode: overlay; z-index: 0; pointer-events: none; }
+  .section.dark > .wrap { position: relative; z-index: 2; }
+  /* Floating shapes drawn in CSS: ring, triangle, dot. */
+  .shape { position: absolute; z-index: 1; pointer-events: none; width: var(--size, 80px); aspect-ratio: 1; animation: float 7s ease-in-out infinite; }
+  .shape.ring { background: linear-gradient(90deg, var(--violet), var(--pink));
+    -webkit-mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%);
+            mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%); }
+  .shape.tri { background: linear-gradient(90deg, var(--magenta), var(--cyan)); clip-path: polygon(0 0, 100% 0, 50% 100%); filter: blur(.5px); animation-delay: -2s; }
+  .shape.dot { --size: 30px; border-radius: 50%; background: linear-gradient(180deg, var(--cyan), var(--violet)); box-shadow: 0 0 8px color-mix(in srgb, var(--violet) 60%, transparent); animation-delay: -4s; }
+}
+
+@layer utilities {
+  /* Entrance animations (fadeInUp / Left / Right like the old site), only below the fold (src/scripts/site.ts
+     adds the classes). Browsers with scroll-driven animations run them in CSS, tied to the scroll position;
+     the others get the IntersectionObserver fallback (.in). */
+  .anim { transition-delay: var(--d, 0ms); }
+  .anim.up { --from: translateY(50px); }
+  .anim.left { --from: translateX(-60px); }
+  .anim.right { --from: translateX(60px); }
+  @media (max-width: 900px) { .anim.left, .anim.right { --from: translateY(40px); } }
+  @supports (animation-timeline: view()) {
+    .anim { animation: reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  }
+  @supports not (animation-timeline: view()) {
+    .anim { opacity: 0; transform: var(--from); transition: opacity .7s ease, transform .9s cubic-bezier(.2, .7, .3, 1); }
+    .anim.in { opacity: 1; transform: none; }
+  }
+  @keyframes reveal { from { opacity: 0; transform: var(--from); } }
+}

@@ -9,7 +9,7 @@ const { why, flip = false } = Astro.props;
     <div>
       <SectionHead eyebrow={why.eyebrow} heading={why.heading} />
       <div class="intro" set:html={why.text} />
-      <div class="grid">
+      <div class="why-grid auto-grid">
         {why.items.map((i: any) => (
           <div>
             <h3>{i.title}</h3>
@@ -23,10 +23,8 @@ const { why, flip = false } = Astro.props;
   </div>
 </section>
 <style>
-  .intro { margin-bottom: 40px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 40px; margin-bottom: 40px; }
-  h3 { font-size: 20px; line-height: 1.5; color: var(--pink); margin-bottom: 12px; }
-  .grid p { font-size: 16px; line-height: 2; }
+  .intro { margin-bottom: var(--space-6); }
+  .why-grid { --min: 220px; gap: var(--space-6) var(--gap); margin-bottom: var(--space-6); }
+  h3 { font-size: var(--fs-h3); color: var(--pink); margin-bottom: var(--space-3); }
   .img :global(img) { width: 100%; height: auto; }
-  @media (max-width: 767px) { .grid { grid-template-columns: 1fr; } }
 </style>

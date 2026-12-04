@@ -28,7 +28,7 @@ src/
   layouts/            Base (head, consent, GTM) and the shared ServicePage template
   components/         one component per section type (hero, cards, accordion, pricing, contact form, …)
   pages/              home, kontakt, impressum, datenschutz, 404 and the [...slug] route for service pages
-  scripts/            typing headline, lazy Lottie, carousels, contact form
+  scripts/            typing headline, scroll-reveal fallback, carousels, contact form
 worker/index.ts       Cloudflare Worker: only handles POST /api/kontakt, everything else is static
 scripts/headers.mjs   writes dist/_headers (security headers, caching, X-Robots-Tag on staging)
 public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in structured data)
@@ -43,11 +43,22 @@ public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in 
   on the main thread, and a still frame for visitors who prefer reduced motion. The Lottie sources stay in
   `design/lottie/`; after changing one, run `node scripts/lottie-to-svg.cjs design/lottie/<name>.json
   public/anim/<name>.svg --static public/anim/<name>-static.svg` (needs Playwright and the `lottie-web` dev dependency; add `--reverse` for the
-  ping-pong service illustrations, `--step 2 --tol 0.8` keeps 60 fps files small).
-- **CSS**: one small inline `<style>` per page instead of 33–37 Elementor files and one ID per widget. Colours,
-  gradients and fonts are tokens in `src/styles/global.css`, shared layout primitives (`.section`, `.split`,
-  `.section-head`, `.btn`, `.card`, dark-section variants `.night` / `.vertical`) live there too, and components only
-  add scoped styles of their own. Breakpoints follow Elementor's: 1366, 1200, 1024, 900 and 767 px.
+  ping-pong service illustrations, `--step 2 --tol 0.8` keeps 60 fps files small, `--css <file>` embeds a
+  stylesheet, e.g. `design/lottie/hero-scene.dark.css` for the dark-mode clouds; give layers a `cl` class to target them).
+- **CSS**: one small inline `<style>` per page instead of 33–37 Elementor files and one ID per widget.
+  `src/styles/global.css` is split into cascade layers (`reset, tokens, base, layout, components, utilities`);
+  Astro's scoped component styles are unlayered and therefore always win over them.
+  - **Tokens**: colours are `light-dark()` pairs (`--bg`, `--surface`, `--text`, `--line`, `--primary-text`,
+    `--pink-text`, …), font sizes (`--fs-display` … `--fs-small`) and spacing (`--space-1` … `--space-8`,
+    `--space-section`, `--gap`) are fluid `clamp()` values from 390 to 1440 px. Use tokens, not raw px or hex.
+  - **Dark mode** follows the system setting; the header button (`ThemeToggle.astro`) stores an override in
+    `localStorage.gd_theme` and sets `data-theme` plus the `is-dark` class on `<html>` before first paint.
+  - **Layout**: `.auto-grid` (`--min` sets the column width) replaces most breakpoints, the contact block uses a
+    container query. Remaining breakpoints: 1366, 1024, 900 and 767 px.
+  - **Motion**: entrance animations are scroll-driven (`animation-timeline: view()`) with an IntersectionObserver
+    fallback, page changes use View Transitions, and `prefers-reduced-motion` turns all of it off.
+  - **Accessibility**: tap targets ≥ 44 px, one visible focus ring (`--focus`), text colours checked for 4.5:1 in
+    both themes, hover effects only on devices that can hover.
 - **Graphics in CSS instead of Elementor widgets**: line icons are SVG masks filled with a colour or gradient
   (`.mask-icon`), the floating ring/triangle/dot shapes are pure CSS (`.shape`), wave separators are one shared CSS
   mask, and the experience badge ripple is a `box-shadow` animation. No extra images or Lottie files for decoration.

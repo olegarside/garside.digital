@@ -1,0 +1,7 @@
+/* Dark mode for the home hero scene. An SVG shown as <img> follows the color-scheme of its <img> element,
+   so the clouds blend into the dark page instead of ending in white. */
+@media (prefers-color-scheme: dark) {
+  .cloud-front path, .white-bg path { fill: #0f0a33; }
+  .cloud-middle path { fill: #3b2f80; }
+  .cloud-back path[fill="rgb(255,255,255)"] { fill: #2a2166; }
+}

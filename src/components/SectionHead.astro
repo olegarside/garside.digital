@@ -1,7 +1,9 @@
 ---
-// Old-site heading pattern: the small pink line is the h2 (kept for SEO parity), the big line is visual title.
-interface Props { eyebrow: string; heading: string; center?: boolean; pink?: boolean; href?: string | null; level?: 'h1' | 'h2' }
-const { eyebrow, heading, center = false, pink = false, href, level = 'h2' } = Astro.props;
+// Section heading: the small pink eyebrow (keyword line, as on the old site) and the big title live in ONE
+// heading element, so both count for SEO and screen readers read them as one heading.
+// `pink`: the old "big pink link + small subtitle" variant, where the pink line itself is the heading.
+interface Props { eyebrow: string; heading: string; center?: boolean; pink?: boolean; href?: string | null; level?: 'h1' | 'h2'; white?: boolean }
+const { eyebrow, heading, center = false, pink = false, href, level = 'h2', white = false } = Astro.props;
 const E = level;
 ---
 <div class:list={['section-head', { center }]}>
@@ -11,10 +13,10 @@ const E = level;
       <p class="subtitle">{heading}</p>
     </>
   ) : (
-    <>
-      <E class="eyebrow">{eyebrow}</E>
-      <p class="title" set:html={heading} />
-    </>
+    <E class="heading">
+      <span class:list={['eyebrow', { white }]}>{href ? <a href={href}>{eyebrow}</a> : eyebrow}</span>{' '}
+      <span class="title" set:html={heading} />
+    </E>
   )}
   <slot />
 </div>

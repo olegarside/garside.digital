@@ -71,9 +71,11 @@ if (!reduced && 'IntersectionObserver' in window) {
   const rules: [string, string, number?][] = [
     ['.split > :first-child, .contact .grid > :first-child', 'left'],
     ['.split > :last-child, .contact .grid > :last-child', 'right'],
-    ['.grid4 > *, .cards > *, .plans > *, .tables > *, .steps > *, .points > *', 'up', 150],
+    ['.grid4 > *, .cards > *, .plans > *, .tables > *, .steps > *, .points > *, .why-grid > *', 'up', 150],
     ['.section-head, .carousel, .cta .wrap > *', 'up'],
   ];
+  // Browsers with scroll-driven animations run the entrance in CSS (global.css); only the others need the observer.
+  const cssTimeline = CSS.supports('animation-timeline: view()');
   const marked = new Set<Element>();
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
@@ -94,7 +96,7 @@ if (!reduced && 'IntersectionObserver' in window) {
       const i = stagger && el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
       if (i) el.style.setProperty('--d', `${Math.min(i, 4) * (stagger ?? 0)}ms`);
       el.classList.add('anim', dir);
-      io.observe(el);
+      if (!cssTimeline) io.observe(el);
     });
   });
 }

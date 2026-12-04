@@ -1,5 +1,6 @@
 ---
 import Logo from './Logo.astro';
+import ThemeToggle from './ThemeToggle.astro';
 import { icons } from './Icons';
 import { nav, site } from '../data/site';
 const path = Astro.url.pathname;
@@ -20,8 +21,9 @@ const path = Astro.url.pathname;
         <ul>
           {nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
         </ul>
-        <a href="/kontakt/" id="kontakt-button" class="btn elementor-button pulse">Kostenlose Analyse</a>
+        <a href="/kontakt/" id="kontakt-button" class="btn small elementor-button pulse">Kostenlose Analyse</a>
       </nav>
+      <ThemeToggle />
     </div>
   </div>
 </header>
@@ -36,41 +38,39 @@ const path = Astro.url.pathname;
   });
 </script>
 <style>
-  /* Matches the Elementor header: 1280px wide, 20px from the top, topbar with a light rule, 18px nav. */
-  .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); padding-top: 20px; }
+  /* Matches the Elementor header: 1280px wide, topbar with a light rule. */
+  .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); padding-top: clamp(.75rem, .5rem + 1vw, 1.25rem); }
   .site-header > .wrap { max-width: calc(1280px + 2 * var(--gutter)); }
-  .topbar { display: flex; justify-content: flex-end; align-items: center; gap: 22px; min-height: 43px; padding-bottom: 4px; font: 500 15px/1.6 var(--font-body); border-bottom: 1px solid rgba(215, 225, 244, .35); }
-  .topbar a { color: var(--white); display: inline-flex; align-items: center; gap: 8px; }
-  .topbar a:hover { color: var(--pink); }
+  .topbar { display: flex; justify-content: flex-end; align-items: center; gap: var(--space-5); min-height: 43px; padding-bottom: var(--space-1); font: 500 .9375rem/1.6 var(--font-body); border-bottom: 1px solid rgba(215, 225, 244, .35); }
+  .topbar a { color: var(--white); display: inline-flex; align-items: center; gap: var(--space-2); min-height: 32px; }
   .topbar :global(svg) { width: 15px; height: 15px; }
-  .bar { display: flex; align-items: center; justify-content: space-between; min-height: 92px; gap: 20px; }
-  .bar :global(.logo) { font-size: 30px; }
+  .bar { display: flex; align-items: center; gap: var(--space-4); min-height: 92px; }
+  .bar :global(.logo) { font-size: 30px; margin-right: auto; }
   .bar :global(.logo img) { width: 50px; height: 50px; }
-  nav { display: flex; align-items: center; gap: 30px; }
-  nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 30px; }
-  nav ul a { color: var(--white); font: 500 18px/1.2 var(--font-head); }
-  nav ul a:hover, nav ul a[aria-current] { color: var(--pink); }
-  nav .btn { font-size: 18px; padding: 18px 24px; }
-  .burger { display: none; background: none; border: 0; padding: 10px; cursor: pointer; }
+  nav { display: flex; align-items: center; gap: var(--space-6); }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-6); }
+  nav ul a { color: var(--white); font: 500 1.125rem/1.2 var(--font-head); display: inline-block; padding-block: var(--space-2); }
+  nav ul a[aria-current] { color: var(--pink); }
+  @media (hover: hover) { .topbar a:hover, nav ul a:hover { color: var(--pink); } }
+  .burger { display: none; width: 44px; height: 44px; background: none; border: 0; padding: 9px; cursor: pointer; }
   .burger span { display: block; width: 26px; height: 3px; margin: 5px 0; background: var(--white); border-radius: 2px; transition: transform .25s, opacity .25s; }
   .burger[aria-expanded='true'] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   .burger[aria-expanded='true'] span:nth-child(2) { opacity: 0; }
   .burger[aria-expanded='true'] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
   @media (max-width: 1024px) {
-    .bar { position: relative; }
-    .burger { display: block; margin-left: auto; }
+    .bar { position: relative; gap: var(--space-2); }
+    .burger { display: block; }
     /* Tablet: burger + CTA stay visible, the links drop down. */
-    nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--primary); padding: 10px var(--gutter) 20px; border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0,0,0,.25); }
+    nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--primary); padding: var(--space-2) var(--gutter) var(--space-4); border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0, 0, 0, .25); }
     nav.open ul { display: flex; }
-    nav ul a { display: block; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.15); }
+    nav ul a { display: block; padding: var(--space-3) 0; border-bottom: 1px solid rgba(255, 255, 255, .15); }
+    nav ul li:last-child a { border-bottom: 0; }
   }
   @media (max-width: 767px) {
-    .site-header { padding-top: 14px; }
     .topbar { display: none; }
     .bar { min-height: 56px; }
-    .bar :global(.logo) { font-size: 26px; }
-    .bar :global(.logo img) { width: 42px; height: 42px; }
+    .bar :global(.logo) { font-size: 24px; }
+    .bar :global(.logo img) { width: 40px; height: 40px; }
     nav .btn { display: none; }
-    nav.open ul { padding-bottom: 10px; }
   }
 </style>

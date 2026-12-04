@@ -9,6 +9,7 @@ const [, , inFile, outFile, ...rest] = process.argv;
 const reverse = rest.includes('--reverse');
 const step = rest.includes('--step') ? +rest[rest.indexOf('--step') + 1] : 1; // sample every n-th frame
 const staticOut = rest.includes('--static') ? rest[rest.indexOf('--static') + 1] : null;
+const cssFile = rest.includes('--css') ? rest[rest.indexOf('--css') + 1] : null; // extra <style>, e.g. dark-mode colours
 const staticFrame = rest.includes('--static-frame') ? +rest[rest.indexOf('--static-frame') + 1] : null;
 const TOL = rest.includes('--tol') ? +rest[rest.indexOf('--tol') + 1] : 0.4; // max deviation (user units, degrees, scale/opacity in %) when dropping samples
 
@@ -155,6 +156,8 @@ const data = JSON.parse(fs.readFileSync(inFile, 'utf8'));
     .replace(/^<svg (?![^>]*xmlns:xlink)/, '<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
     .replace(/ preserveAspectRatio="xMidYMid meet"/, '');
   if (!svg.includes('xmlns="http://www.w3.org/2000/svg"')) svg = svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ');
+  const style = cssFile ? `<style>${fs.readFileSync(cssFile, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').trim()}</style>` : '';
+  if (style) svg = svg.replace(/^(<svg[^>]*>)/, `$1${style}`);
   fs.writeFileSync(outFile, svg);
   console.log(path.basename(outFile), 'frames', frames, 'fps', fr, 'animations', animCount, 'bytes', svg.length);
 
@@ -169,6 +172,7 @@ const data = JSON.parse(fs.readFileSync(inFile, 'utf8'));
     st = st.replace(/ style="width: 100%; height: 100%; transform: translate3d\(0px, 0px, 0px\); content-visibility: visible;"/, '').replace(/ preserveAspectRatio="xMidYMid meet"/, '');
     if (!st.includes('xmlns="http://www.w3.org/2000/svg"')) st = st.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ');
     if (!st.includes('xmlns:xlink')) st = st.replace(/^<svg (?![^>]*xmlns:xlink)/, '<svg xmlns:xlink="http://www.w3.org/1999/xlink" ');
+    if (style) st = st.replace(/^(<svg[^>]*>)/, `$1${style}`);
     fs.writeFileSync(staticOut, st);
     console.log(path.basename(staticOut), 'bytes', st.length);
   }

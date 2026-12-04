@@ -68,7 +68,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     <div class="wrap split">
       <div class="portrait">
         <p class="badge">über 15 Jahre<br />Erfahrung</p>
-        <Img src="/img/ole/ole-garside.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" />
+        <Img src="/img/ole/ole-garside-raum.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" quality={85} />
       </div>
       <div>
         <SectionHead eyebrow="Web Analyst Experte & SEO Freelancer" heading="Moin, ich bin Ole Garside" />
@@ -90,7 +90,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <SectionHead eyebrow="Meine Freelance Dienstleistungen" heading="Optimiere deinen Traffic" center>
         <p class="lead">Ich helfe dir, deinen Website-Traffic richtig zu erfassen, zu verstehen und ihn mit Hilfe von Suchmaschinenoptimierung zu steigern.</p>
       </SectionHead>
-      <div class="grid4">
+      <div class="grid4 auto-grid">
         {services.map((s) => (
           <a class="svc" href={s.href}>
             <span class="mask-icon grad" style={`--icon:url(${s.icon})`} aria-hidden="true"></span>
@@ -116,12 +116,11 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   </section>
 
   <!-- Reporting -->
-  <section class="section dark night vertical reporting" style={`--bg:url(${darkBg})`}>
+  <section class="section dark night vertical reporting" style={`--bg-art:url(${darkBg})`}>
     <Wave position="top" />
     <div class="wrap split">
       <div>
-        <h2 class="eyebrow white"><a href="/web-analytics-beratung/">Website Reporting: Zahlen, die dir wirklich helfen</a></h2>
-        <p class="title">Mach deine Daten zum Erfolgsfaktor!</p>
+        <SectionHead eyebrow="Website Reporting: Zahlen, die dir wirklich helfen" heading="Mach deine Daten zum Erfolgsfaktor!" href="/web-analytics-beratung/" white />
         <p>Zahlen sollen dir helfen, nicht verwirren. Ich erstelle individuelle Website-Reports, die genau auf deine Ziele abgestimmt sind. Ob Klicks, Conversions oder Umsatz – du bekommst Antworten, die wirklich zählen. Mit klaren Dashboards behältst du jederzeit den Überblick und sparst Zeit.</p>
         <ul class="checks bold">
           <li>Klarheit: Verständliche Dashboards statt Datenchaos</li>
@@ -144,7 +143,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <div>
         <h2 class="title"><a href="/seo-beratung/">SEO: Mehr Sichtbarkeit, mehr Erfolg</a></h2>
         <p class="subtitle sub-lg">Erreiche mit gezielter Suchmaschinenoptimierung die richtige Zielgruppe, verbessere deine Rankings und steigere die Performance deiner Website nachhaltig</p>
-        <div class="points">
+        <div class="points auto-grid">
           {seoPoints.map((p) => (
             <div><span class="mask-icon magenta" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p>{p.text}</p></div>
           ))}
@@ -154,13 +153,13 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   </section>
 
   <!-- CTA band -->
-  <section class="section dark night cta" style={`--bg:url(${darkBg})`}>
+  <section class="section dark night cta" style={`--bg-art:url(${darkBg})`}>
     <Wave position="top" />
     <span class="shape ring c1" aria-hidden="true"></span>
     <span class="shape tri c2" aria-hidden="true"></span>
     <span class="shape dot c3" aria-hidden="true"></span>
     <div class="wrap center">
-      <h3 class="title">Wie gut ist deine Website?</h3>
+      <h2 class="title">Wie gut ist deine Website?</h2>
       <a class="btn elementor-button" href="#kontakt">Kostenloser SEO Check</a>
     </div>
     <Wave position="bottom" />
@@ -172,7 +171,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <div>
         <SectionHead eyebrow="Schulungen: Wissen aufbauen, das wirkt" heading="Google Analytics 4 & SEO praxisnah erklärt - für Teams und Einzelpersonen" pink href="/seminare/" />
         <p>Du willst endlich verstehen, was wirklich hinter deinen Zahlen steckt – oder dein SEO-Wissen strategisch vertiefen? In meinen Schulungen vermittle ich dir oder deinem Team das nötige Know-how, um datenbasierte Entscheidungen selbstbewusst zu treffen. Ob Einführung in Google Analytics 4, technische Einblicke ins Tracking, maßgeschneiderte SEO-Strategien oder Dashboards in Looker Studio – die Inhalte richte ich individuell nach deinem Kenntnisstand und deinen Zielen aus. Klar, verständlich und direkt anwendbar im Alltag.</p>
-        <div class="points">
+        <div class="points auto-grid">
           {trainingPoints.map((p) => (
             <div><span class="mask-icon pink" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p><strong>{p.b}</strong> {p.t}</p></div>
           ))}
@@ -189,7 +188,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <SectionHead eyebrow="Freiberufliche SEO & Analytics Beratung" heading="So viel kostet der Spaß" center>
         <p class="lead">Ich bin großer Fan von Transparenz. Deshalb findest du hier meine Preise. Du zahlst nur für das, was du brauchst. Keine versteckten Kosten oder Konditionen. Ich verkaufe ja keine Jamba Sparabos.</p>
       </SectionHead>
-      <div class="tables">
+      <div class="tables auto-grid">
         {prices.map((p) => (
           <article class:list={['table', { featured: p.ribbon }]}>
             {p.ribbon && <span class="ribbon">{p.ribbon}</span>}
@@ -209,10 +208,11 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 </Base>
 
 <style>
-  .home-hero { position: relative; z-index: 0; min-height: 100vh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
-  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--white) 100%); }
+  /* Hero: the animated scene fills the width; headline and rocket sit on top. */
+  .home-hero { position: relative; z-index: 0; min-height: 100vh; min-height: 100svh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
+  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; clip-path: inset(0 0 3px 0); background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--bg) 100%); }
   .home-hero .head { padding-left: 25%; }
-  .home-hero h1 { color: var(--white); font-size: 3.5rem; line-height: 1.6; margin-bottom: 100px; }
+  .home-hero h1 { color: var(--white); font-size: var(--fs-display); line-height: 1.5; margin-bottom: 100px; }
   .home-hero h1 .typed { color: var(--pink); }
   /* Follows the mouse like Elementor's "Mouse Track" effect (src/scripts/site.ts sets --mx/--my). */
   .rocket-wrap { align-self: center; transform: translate(var(--mx, 0px), var(--my, 0px)); transition: transform .4s ease-out; }
@@ -227,89 +227,75 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   }
   @media (max-width: 1200px) {
     .home-hero { min-height: 75vh; }
-    .home-hero h1 { font-size: 3rem; }
     .rocket { height: 25vh; }
   }
   @media (max-width: 1024px) {
     .home-hero { min-height: 50vh; padding-top: 240px; }
     .home-hero .head { padding-left: 20%; }
-    .home-hero h1 { font-size: 2rem; margin-bottom: 0; }
+    .home-hero h1 { margin-bottom: 0; }
     .rocket { height: 200px; }
   }
   @media (max-width: 880px) { .home-hero { padding-top: 190px; } }
+  /* Phones: the scene is a banner on top (rocket in the clouds), the headline follows on the page background. */
   @media (max-width: 767px) {
-    .home-hero { min-height: 35vh; padding: 0 0 20px; }
-    .rocket-wrap { order: -1; margin-top: 100px; }
-    .rocket { height: 150px; }
-    .home-hero .head { padding: 0 var(--gutter); margin: 30px 0 30px; }
-    .home-hero h1 { color: var(--text); font-size: 1.6rem; }
+    .home-hero { min-height: 0; padding: 0; }
+    .rocket-wrap { order: -1; margin-top: 88px; }
+    .rocket { height: 140px; }
+    .home-hero .head { padding: 0 var(--gutter); margin: var(--space-6) 0 0; }
+    .home-hero h1 { color: var(--text); font-size: var(--fs-h2); line-height: 1.3; }
   }
 
+  .about .split { grid-template-columns: 5fr 7fr; }
   .portrait { position: relative; max-width: 470px; }
-  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; }
-  /* Experience badge: a plain circle with a CSS ripple (replaces Elementor heading + circle mask + Lottie). */
-  .badge { position: absolute; left: 10px; top: 40px; z-index: 3; display: grid; place-items: center; width: 140px; aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--pink); color: var(--white); text-align: center; white-space: nowrap; font: 700 16px/1.6 var(--font-head); animation: ripple 2.4s ease-out infinite; }
+  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+  /* Experience badge: a plain circle with a CSS ripple. */
+  .badge { position: absolute; left: 2%; top: 8%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); animation: ripple 2.4s ease-out infinite; }
   @keyframes ripple {
     0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pink) 55%, transparent); }
     45%, 100% { box-shadow: 0 0 0 34px color-mix(in srgb, var(--pink) 0%, transparent); }
   }
-  @media (max-width: 1366px) { .badge { width: 128px; font-size: 14px; } }
-  .about .badges { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 30px 0 40px; }
+  /* Certificates carry their own backgrounds, so they read the same in light and dark mode. */
+  .about .badges { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin: var(--space-6) 0 var(--space-7); }
   .about .badges > :global(*) { min-width: 0; }
   .about .badges :global(img) { height: auto; max-height: 75px; width: auto; max-width: 100%; }
 
-  .services { padding-top: 40px; }
-  .grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
-  .svc { background: var(--light); border-radius: var(--radius); padding: 40px 40px 34px; color: var(--text); transition: transform .25s, box-shadow .25s; }
-  .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); }
-  .svc .mask-icon { --size: 50px; margin-bottom: 24px; }
-  .svc h3 { font-size: 25px; line-height: 1.4; margin-bottom: 14px; }
-  .svc p { font-size: 16px; line-height: 2; }
+  .services { padding-top: var(--space-section-tight); }
+  .grid4 { --min: 240px; }
+  .svc { background: var(--light); border-radius: var(--radius); padding: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); color: var(--text); transition: transform .25s, box-shadow .25s; }
+  @media (hover: hover) { .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); } }
+  .svc .mask-icon { --size: 50px; margin-bottom: var(--space-5); }
+  .svc h3 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
 
-  .reporting { padding: 120px 0 150px; }
-  .about .split { grid-template-columns: 5fr 7fr; }
-  .reporting .eyebrow a { color: var(--white); }
-  .eyebrow.white { color: var(--white); }
-  .reporting .checks { margin-top: 30px; }
+  .reporting, .cta { padding-block: var(--space-section-wave); }
+  .reporting .checks { margin-top: var(--space-6); }
 
-  .title a { color: inherit; }
-  .sub-lg { font: 500 18px/1.8 var(--font-body); color: var(--primary); }
-  .points { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 30px; }
-  .points .mask-icon { --size: 60px; margin-bottom: 16px; }
-  @media (max-width: 1024px) { .svc .mask-icon { --size: 60px; } .points .mask-icon { --size: 50px; } }
-  .points p { font-size: 16px; line-height: 2; }
+  .sub-lg { font: 500 var(--fs-lead)/1.75 var(--font-body); color: var(--primary-text); }
+  .points { --min: 220px; gap: var(--space-6) var(--gap); margin-top: var(--space-6); }
+  .points .mask-icon { --size: 56px; margin-bottom: var(--space-4); }
 
-  .cta { padding: 130px 0; }
-  .cta .title { color: var(--white); margin-bottom: 30px; }
+  .cta .title { color: var(--white); margin-bottom: var(--space-6); }
   .c1 { left: 10%; top: 40%; }
   .c2 { right: 9%; top: 30%; }
   .c3 { left: 18%; top: 66%; }
 
-  .prices { padding: 130px 0 220px; background: var(--rocket) right bottom / 380px auto no-repeat, var(--light); }
-  .tables { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1000px; margin: 0 auto; align-items: center; }
-  .table { position: relative; overflow: hidden; background: #f8f9fa; border-radius: var(--radius); text-align: center; padding-bottom: 34px; box-shadow: var(--shadow); }
-  .table.featured { padding-bottom: 50px; }
-  .table header { background: var(--primary); color: var(--white); padding: 26px 20px 22px; }
-  .table h3 { color: var(--white); font-size: 24px; margin-bottom: 4px; }
-  .table header p { font-size: 13px; line-height: 1.5; }
-  .price { font: 800 64px/1 var(--font-head); color: var(--pink); padding: 40px 0 10px; }
-  .price sup { font-size: 24px; vertical-align: super; }
-  .price small { display: block; font: 400 15px/1.6 var(--font-body); color: var(--text); margin-top: 6px; }
-  .table ul { list-style: none; margin: 20px 40px 30px; padding: 0; text-align: left; font-size: 14px; }
-  .table li { display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid #e0e0e0; }
+  .prices { padding-block: var(--space-section-wave) calc(var(--space-section-wave) + 4rem); background: var(--rocket) right bottom / clamp(160px, 100px + 18vw, 380px) auto no-repeat, var(--light); }
+  .tables { --min: 260px; gap: var(--space-5); max-width: 1000px; margin: 0 auto; align-items: center; }
+  .table { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--radius); text-align: center; padding-bottom: var(--space-6); box-shadow: var(--shadow); }
+  .table.featured { padding-bottom: var(--space-7); }
+  .table header { background: var(--primary); color: var(--white); padding: var(--space-5) var(--space-5) var(--space-4); }
+  .table h3 { color: var(--white); font-size: var(--fs-h3); margin-bottom: var(--space-1); }
+  .table header p { font-size: var(--fs-small); line-height: 1.5; }
+  .price { font: 800 clamp(3rem, 2.6rem + 1.6vw, 4rem)/1 var(--font-head); color: var(--pink); padding: var(--space-7) 0 var(--space-2); }
+  .price sup { font-size: 1.5rem; vertical-align: super; }
+  .price small { display: block; font: 400 .9375rem/1.6 var(--font-body); color: var(--text); margin-top: var(--space-2); }
+  .table ul { list-style: none; margin: var(--space-5) clamp(1.25rem, .8rem + 1.8vw, 2.5rem) var(--space-6); padding: 0; text-align: left; font-size: .9375rem; }
+  .table li { display: flex; gap: var(--space-3); align-items: center; padding: var(--space-2) 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
   .table li:last-child { border-bottom: 0; }
   .table li :global(svg) { width: 16px; height: 16px; flex: none; }
-  .ribbon { position: absolute; top: 18px; right: -38px; transform: rotate(45deg); background: var(--pink); color: var(--white); font: 700 12px/1 var(--font-head); padding: 7px 40px; text-transform: uppercase; }
+  .ribbon { position: absolute; top: 18px; right: -38px; transform: rotate(45deg); background: var(--btn-bg); color: var(--white); font: 700 .8125rem/1 var(--font-head); letter-spacing: .04em; padding: 7px 40px; text-transform: uppercase; }
 
-  @media (max-width: 1024px) { .grid4 { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 900px) {
     .about .split { grid-template-columns: 1fr; }
-    .tables { grid-template-columns: 1fr; max-width: 420px; }
-    .prices { background-size: 220px auto, auto; }
-    .portrait { margin: 0 auto; }
-  }
-  @media (max-width: 767px) {
-    .grid4, .points { grid-template-columns: 1fr; }
-    .badge { width: 110px; font-size: 12px; line-height: 1.4; }
+    .portrait { margin: 0 auto; width: min(100%, 420px); }
   }
 </style>

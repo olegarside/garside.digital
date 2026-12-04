@@ -14,7 +14,7 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-1-min.
     </SectionHead>
     <div class="plans">
       {pricing.plans.map((p: any, i: number) => (
-        <article class:list={['plan', { featured: i === 0 }]} style={i === 0 ? `--bg:url(${bg})` : undefined}>
+        <article class:list={['plan', { featured: i === 0 }]} style={i === 0 ? `--bg-art:url(${bg})` : undefined}>
           <h3>{p.name}</h3>
           <p class="price"><span class="pre">{p.prefix}</span> <span class="num">{p.price}</span> {p.period && <span class="per">{p.period}</span>}</p>
           <ul class="checks">{p.features.map((f: string) => <li>{f}</li>)}</ul>
@@ -25,15 +25,14 @@ const bg = await bgUrl('/img/2025/07/color-overload-gradients-artwork-kit-1-min.
   <Wave position="bottom" />
 </section>
 <style>
-  .pricing { padding: 130px 0 150px; }
-  .plans { display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; }
-  .plan { background: var(--white); border-radius: var(--radius); padding: 40px 40px 34px; width: 340px; box-shadow: var(--shadow); text-align: center; }
-  .plan.featured { color: var(--white); padding: 50px 40px; background: var(--bg) center / cover, var(--grad-form); background-blend-mode: overlay; }
+  .pricing { padding-block: var(--space-section-wave); }
+  .plans { display: flex; justify-content: center; align-items: center; gap: var(--space-5); flex-wrap: wrap; }
+  .plan { background: var(--surface); border-radius: var(--radius); padding: var(--space-7) clamp(1.5rem, 1rem + 2vw, 2.5rem) var(--space-6); width: min(100%, 340px); box-shadow: var(--shadow); text-align: center; }
+  .plan.featured { color: var(--white); padding-block: 3.25rem; background: var(--bg-art) center / cover, var(--grad-form); background-blend-mode: overlay; }
   .plan.featured h3, .plan.featured .num { color: var(--white); }
-  h3 { font-size: 20px; margin-bottom: 8px; }
-  .price { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 20px; font-family: var(--font-head); font-weight: 800; line-height: 1; }
-  .pre { font-size: 18px; }
-  .num { font-size: 60px; color: var(--text); }
-  .per { font-size: 18px; }
-  .checks { text-align: left; font-size: 16px; }
+  h3 { font-size: var(--fs-h3); margin-bottom: var(--space-2); }
+  .price { display: flex; align-items: center; justify-content: center; gap: var(--space-2); margin: 0 0 var(--space-5); font-family: var(--font-head); font-weight: 800; line-height: 1; }
+  .pre, .per { font-size: 1.125rem; }
+  .num { font-size: clamp(3rem, 2.7rem + 1.2vw, 3.75rem); color: var(--text); }
+  .checks { text-align: left; }
 </style>

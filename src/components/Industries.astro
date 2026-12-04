@@ -3,20 +3,18 @@ import shared from '../data/shared.json';
 import { icons } from './Icons';
 import { bgUrl } from '../lib/images';
 import Wave from './Wave.astro';
+import SectionHead from './SectionHead.astro';
 interface Props { eyebrow: string; heading: string; waveTop?: string; waveBottom?: string }
-const { eyebrow, heading, waveTop = 'var(--white)', waveBottom = 'var(--white)' } = Astro.props;
+const { eyebrow, heading, waveTop = 'var(--bg)', waveBottom = 'var(--bg)' } = Astro.props;
 const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
-<section class="section dark night industries" style={`--bg:url(${bg})`}>
+<section class="section dark night industries" style={`--bg-art:url(${bg})`}>
   <Wave position="top" color={waveTop} />
   <span class="shape ring s1" aria-hidden="true"></span>
   <span class="shape tri s2" aria-hidden="true"></span>
   <span class="shape dot s3" aria-hidden="true"></span>
   <div class="wrap">
-    <div class="section-head center">
-      <h2 class="eyebrow">{eyebrow}</h2>
-      <p class="title">{heading}</p>
-    </div>
+    <SectionHead eyebrow={eyebrow} heading={heading} center />
     <div class="carousel" data-carousel data-autoplay="5000" role="region" aria-roledescription="carousel" aria-label="Branchen">
       <button class="prev" type="button" aria-label="Zurück"><Fragment set:html={icons.chevronLeft} /></button>
       <ul class="track">
@@ -34,24 +32,21 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   <Wave position="bottom" color={waveBottom} />
 </section>
 <style>
-  .industries { padding: 140px 0 130px; }
-  .carousel { position: relative; padding: 0 60px; }
-  .track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 40px) / 3); column-gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .industries { padding-block: var(--space-section-wave); --dot: rgba(255, 255, 255, .35); --dot-active: var(--white); }
+  .carousel { position: relative; padding-inline: 52px; }
+  .track { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2 * var(--gap)) / 3); column-gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .track::-webkit-scrollbar { display: none; }
   .track li { scroll-snap-align: start; text-align: center; display: flex; flex-direction: column; align-items: center; }
-  .ico { display: block; width: 90px; height: 90px; margin-bottom: 14px; }
+  .ico { display: block; width: clamp(64px, 52px + 3vw, 90px); aspect-ratio: 1; margin-bottom: var(--space-3); }
   .ico :global(svg) { width: 100%; height: 100%; }
-  h3 { font-size: 26px; color: var(--white); }
-  .prev, .next { position: absolute; top: 45px; background: none; border: 0; color: var(--white); cursor: pointer; padding: 10px; }
+  h3 { font-size: var(--fs-h3); color: var(--white); }
+  .prev, .next { top: clamp(10px, 3vw, 23px); color: var(--white); }
   .prev { left: 0; } .next { right: 0; }
   .prev :global(svg), .next :global(svg) { width: 14px; height: 22px; }
-  .dots { display: flex; justify-content: center; gap: 0; margin-top: 34px; }
-  .dots :global(button) { width: 24px; height: 24px; border: 0; padding: 0; background: none; cursor: pointer; display: grid; place-items: center; }
-  .dots :global(button)::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: rgba(0,0,0,.35); }
-  .dots :global(button[aria-current])::before { background: var(--white); }
+  .dots { margin-top: var(--space-6); }
   .s1 { left: 4%; top: 90px; }
   .s2 { right: 3%; top: 120px; }
   .s3 { left: 10%; top: 62%; }
-  @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - 20px) / 2); } .industries :global(.deco) { display: none; } }
-  @media (max-width: 767px) { .track { grid-auto-columns: 100%; } .carousel { padding: 0 40px; } }
+  @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - var(--gap)) / 2); } .industries :global(.shape) { display: none; } }
+  @media (max-width: 767px) { .track { grid-auto-columns: 100%; } .carousel { padding-inline: 44px; } }
 </style>
