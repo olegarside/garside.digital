@@ -7,5 +7,5 @@ const { name, ratio, class: cls, eager = false } = Astro.props;
 ---
 <picture class:list={['illu', cls]} style={`aspect-ratio:${ratio}`}>
   <source media="(prefers-reduced-motion: reduce)" srcset={`/anim/${name}-static.svg`} />
-  <img src={`/anim/${name}.svg`} alt="" width={ratio.split('/')[0].trim()} height={ratio.split('/')[1].trim()} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? undefined : 'low'} />
+  <img src={`/anim/${name}.svg`} alt="" width={ratio.split('/')[0].trim()} height={ratio.split('/')[1].trim()} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : 'low'} />
 </picture>
