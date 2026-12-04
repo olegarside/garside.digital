@@ -2,7 +2,9 @@
    "#dark" to the image URL when the dark theme is active (src/components/Anim.astro, ThemeToggle.astro) and the
    :target rules below recolour the clouds. Same file, no second download.
    "cloud-front" is the front-most bank and must equal the page background (--bg dark, #0f0a33) so the scene runs
-   seamlessly into the next section; its layers are semi-transparent (fine on white), so force them opaque. */
+   seamlessly into the next section; its layers are semi-transparent (fine on white), so force them opaque.
+   It must also be painted above cloud-middle and cloud-back (layer order in hero-scene.json): their translucent
+   fills would otherwise tint it lighter than the background. On white the order makes no visible difference. */
 #dark:target ~ * .white-bg path { fill: #0f0a33; }
 #dark:target ~ * .cloud-front path { fill: #0f0a33; fill-opacity: 1; }
 #dark:target ~ * .cloud-front g { opacity: 1; }
