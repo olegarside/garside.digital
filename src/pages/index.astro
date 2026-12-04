@@ -54,7 +54,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 ---
 <Base title={meta.title} description={meta.description}>
   <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
-       laid out like the Elementor container (padding-top 300px, headline at 25%, rocket 50vh). -->
+       On desktops the hero is --hero-h tall (85% of the screen), the scene sits on its bottom edge. -->
   <section class="home-hero">
     <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager themed />
     <div class="head">
@@ -209,7 +209,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
 
 <style>
   /* Hero: the animated scene fills the width; headline and rocket sit on top. */
-  .home-hero { position: relative; z-index: 0; min-height: 100vh; min-height: 100svh; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
+  .home-hero { position: relative; z-index: 0; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
   .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--bg) 100%); }
   .home-hero .head { padding-left: 25%; }
   .home-hero h1 { color: var(--white); font-size: var(--fs-display); line-height: 1.5; margin-bottom: 100px; }
@@ -217,19 +217,24 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .home-hero h1 .eyebrow { color: var(--pink); }
   /* Follows the mouse like Elementor's "Mouse Track" effect (src/scripts/site.ts sets --mx/--my). */
   .rocket-wrap { align-self: center; transform: translate(var(--mx, 0px), var(--my, 0px)); transition: transform .4s ease-out; }
-  .rocket { display: block; height: 50vh; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
+  .rocket { display: block; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
   @keyframes rocket-in { from { opacity: 0; transform: translateY(60px); } }
   @keyframes rocket-float { 50% { transform: translateY(-10px); } }
+  /* Desktop: hero a bit shorter than the screen, so the next section peeks in. The scene is anchored to the bottom
+     (clouds always meet the next section, the sky is cropped at the top) and covers the hero at any aspect ratio.
+     The rocket takes the height left under the headline. */
+  @media (min-width: 1025px) {
+    .home-hero { height: var(--hero-h); padding-top: calc(var(--hero-h) * .3); }
+    .home-hero :global(.scene) { top: auto; bottom: 0; left: 50%; translate: -50% 0; width: max(100%, var(--hero-h) * 16 / 9); }
+    .home-hero h1 { margin-bottom: calc(var(--hero-h) * .08); }
+    .rocket-wrap { flex: 1 1 0; min-height: 0; }
+    .rocket { height: 100%; }
+    /* The white (dark: night) cloud band already gives air above the next section, so it starts tighter
+       and its heading shows at the bottom of the screen. */
+    .home-hero + .section { padding-top: var(--space-section-tight); }
+  }
   @media (min-width: 2400px) { .home-hero .head { padding-left: 30%; } }
-  @media (max-width: 1366px) {
-    .home-hero .head { padding-left: 10%; }
-    .home-hero h1 { margin-bottom: 150px; }
-    .rocket { height: 30vh; }
-  }
-  @media (max-width: 1200px) {
-    .home-hero { min-height: 75vh; }
-    .rocket { height: 25vh; }
-  }
+  @media (max-width: 1366px) { .home-hero .head { padding-left: 10%; } }
   @media (max-width: 1024px) {
     .home-hero { min-height: 50vh; padding-top: 240px; }
     .home-hero .head { padding-left: 20%; }
