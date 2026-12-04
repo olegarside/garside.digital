@@ -110,7 +110,7 @@ SEO and GEO (answer engines) come from one source, `src/data/schema.json`:
 - JSON-LD on every page (Organization, Person, WebSite globally; Service, WebPage, BreadcrumbList per page).
 - `/llms.txt` (`src/pages/llms.txt.ts`) lists the services with descriptions and prices from the same Service nodes.
 - "Passende Leistungen" (`src/components/Related.astro`) links each service page to its parent, siblings or sub pages.
-- Sitemap `<lastmod>` is the last Git commit of the page's content file (`astro.config.mjs`), not the build time.
+- Sitemap `<lastmod>` is the last Git commit of the page's content file (`astro.config.mjs`), not the build time; it is left out when the build runs on a shallow clone (Cloudflare Workers Builds default).
 - Typing headlines keep their reserved width in CSS (`data-text`), so the H1 text stays clean.
 
 Canonical URLs always point to `https://garside.digital/`.
