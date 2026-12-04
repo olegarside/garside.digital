@@ -2,56 +2,68 @@
 // Small, dismissible hint to the other language. No automatic redirect: search engines crawl mostly from the US
 // and must see every page as it is, and people abroad keep the page they asked for.
 // Shown only when the browser's first language is the other one (English on German pages, German on English pages),
-// never next to an open consent banner, never to bots, and never again once the visitor has chosen (localStorage
-// "gd_lang"). So German visitors with a German browser never see it.
+// never to bots, and never again once the visitor has chosen (localStorage "gd_lang"). So German visitors with a
+// German browser never see it.
+// Never two boxes at once: while the consent banner is open, the hint is one line inside the banner
+// (ConsentManager.astro, .cmp-lang). The separate box only appears for visitors who answered the banner earlier,
+// and at most once per session.
 import { counterpart, homeOf, langOf } from '../i18n';
 const lang = langOf(Astro.url.pathname);
 const target = lang === 'de' ? 'en' : 'de';
 const href = counterpart(Astro.url.pathname) ?? homeOf(target);
+const hreflang = target === 'en' ? 'en-CA' : 'de';
 const l = target === 'en'
-  ? { text: 'This page is also available in English.', go: 'Switch to English', close: 'Close' }
-  : { text: 'Diese Seite gibt es auch auf Deutsch.', go: 'Zur deutschen Version', close: 'Schließen' };
+  ? { text: 'Also available in English.', go: 'Switch to English', close: 'Close' }
+  : { text: 'Auch auf Deutsch verfügbar.', go: 'Zur deutschen Version', close: 'Schließen' };
 ---
-<aside class="lang-hint" id="lang-hint" lang={target === 'en' ? 'en-CA' : 'de'} data-target={target} hidden>
-  <p>{l.text}</p>
-  <a class="btn small" href={href} hreflang={target === 'en' ? 'en-CA' : 'de'} data-lang-switch={target}>{l.go}</a>
+<aside class="lang-hint" id="lang-hint" lang={hreflang} data-target={target} hidden>
+  <p><span>{l.text}</span> <a href={href} hreflang={hreflang} data-lang-switch={target}>{l.go} →</a></p>
   <button type="button" class="x" aria-label={l.close} data-lang-stay={lang}>×</button>
 </aside>
 <script>
   const KEY = 'gd_lang';
+  const SEEN = 'gd_lang_seen';
   const box = document.getElementById('lang-hint');
-  const remember = (v: string) => { try { localStorage.setItem(KEY, v); } catch { /* private mode */ } };
-  // Any language switch (this hint or the header link) counts as a choice.
+  const store = (s: Storage, k: string, v: string) => { try { s.setItem(k, v); } catch { /* private mode */ } };
+  const read = (s: Storage, k: string) => { try { return s.getItem(k); } catch { return null; } };
+  // Any language switch (this hint, the banner line or the header link) counts as a choice.
   document.addEventListener('click', (e) => {
     const a = (e.target as Element).closest?.<HTMLElement>('[data-lang-switch]');
     if (a?.dataset.langSwitch) {
-      remember(a.dataset.langSwitch);
+      store(localStorage, KEY, a.dataset.langSwitch);
       (window as any).dataLayer?.push({ event: 'language_switch', language: a.dataset.langSwitch });
     }
   });
   if (box) {
-    let saved: string | null = null;
-    try { saved = localStorage.getItem(KEY); } catch { /* private mode */ }
     const first = (navigator.languages?.[0] ?? navigator.language ?? '').toLowerCase();
-    const wanted = !saved && first.startsWith(box.dataset.target ?? '-') && !/bot|crawl|spider|lighthouse/i.test(navigator.userAgent);
-    if (wanted) {
-      // Wait until the consent banner is answered: one box at a time.
-      const html = document.documentElement;
-      const show = () => { if (!html.hasAttribute('data-consent')) { box.hidden = false; obs.disconnect(); } };
-      const obs = new MutationObserver(show);
-      obs.observe(html, { attributes: true, attributeFilter: ['data-consent'] });
-      show();
+    const wanted = !read(localStorage, KEY) && !read(sessionStorage, SEEN)
+      && first.startsWith(box.dataset.target ?? '-') && !/bot|crawl|spider|lighthouse/i.test(navigator.userAgent);
+    const line = document.querySelector<HTMLElement>('#cmp-banner .cmp-lang');
+    if (wanted && line && document.documentElement.getAttribute('data-consent') === 'pending') {
+      // Consent banner open: one line inside it instead of a second box.
+      line.lang = box.lang;
+      line.innerHTML = box.querySelector('p')!.innerHTML;
+      line.hidden = false;
+      store(sessionStorage, SEEN, '1');
+    } else if (wanted) {
+      box.hidden = false;
+      store(sessionStorage, SEEN, '1');
     }
     box.querySelector<HTMLElement>('[data-lang-stay]')?.addEventListener('click', (e) => {
-      remember((e.currentTarget as HTMLElement).dataset.langStay ?? '');
+      store(localStorage, KEY, (e.currentTarget as HTMLElement).dataset.langStay ?? '');
       box.hidden = true;
     });
   }
 </script>
 <style>
-  .lang-hint { position: fixed; z-index: 80; left: 16px; bottom: 16px; max-width: min(360px, calc(100vw - 32px)); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); padding: var(--space-4) var(--space-7) var(--space-4) var(--space-5); background: var(--surface); color: var(--text); border-radius: var(--radius); box-shadow: 0 10px 40px light-dark(rgba(11, 0, 144, .22), rgba(0, 0, 0, .6)); font-size: var(--fs-small); line-height: 1.5; }
+  /* Compact: one line with a text link, so it never competes with the page or the consent banner. */
+  .lang-hint { position: fixed; z-index: 80; left: 16px; bottom: 16px; max-width: calc(100vw - 32px); display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4); background: var(--surface); color: var(--text); border-radius: 50px; box-shadow: 0 6px 24px light-dark(rgba(11, 0, 144, .18), rgba(0, 0, 0, .5)); font-size: var(--fs-small); line-height: 1.4; }
   .lang-hint[hidden] { display: none; }
-  .lang-hint p { margin: 0; flex: 1 1 100%; }
-  .x { position: absolute; top: 4px; right: 4px; width: 44px; height: 44px; background: none; border: 0; font-size: 26px; line-height: 1; color: var(--text); cursor: pointer; }
-  @media (max-width: 767px) { .lang-hint { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
+  .lang-hint p { margin: 0; }
+  .lang-hint a { color: var(--pink-text); font-weight: 700; white-space: nowrap; }
+  .x { flex: none; width: 36px; height: 36px; background: none; border: 0; font-size: 22px; line-height: 1; color: var(--text); cursor: pointer; border-radius: 50%; }
+  @media (max-width: 767px) {
+    .lang-hint { left: 8px; right: 8px; bottom: 8px; border-radius: var(--radius); }
+    .lang-hint p { flex: 1; }
+  }
 </style>

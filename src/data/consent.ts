@@ -83,7 +83,7 @@ export const categories: Category[] = [
         purpose:
           'Reichweitenmessung und Auswertung der Nutzung (Seitenaufrufe, Scrolltiefe, Klicks, Formular-Interaktionen). Keine Werbung, keine Personalisierung.',
         data: 'Pseudonyme Kennung, gekürzte bzw. nicht gespeicherte IP-Adresse, aufgerufene Seiten, Interaktionen, Gerät, Browser, ungefährer Standort (Land/Region).',
-        storage: 'Cookies „_ga“ und „_ga_C0K3GX9NRV“ (je 2 Jahre), Server-Cookie „FPID“ (2 Jahre)',
+        storage: 'Cookies „_ga“ und „_ga_C0K3GX9NRV“ (je 2 Jahre), Server-Cookies „FPID“ (2 Jahre) und „FPLC“ (20 Stunden)',
         legal: '§ 25 Abs. 1 TDDDG und Art. 6 Abs. 1 lit. a DSGVO (Einwilligung)',
         transfer:
           'Die Daten laufen zuerst über den eigenen Tagging-Server des Betreibers (data.garside.digital) und werden dann an Google übermittelt. Eine Übermittlung in die USA ist möglich; Google LLC ist unter dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO).',
@@ -160,7 +160,7 @@ export const categoriesEn: Category[] = [
         provider: googleEn,
         purpose: 'Measures and analyzes website use (page views, scroll depth, clicks, form interactions). No advertising, no personalization.',
         data: 'Pseudonymous identifier, truncated or unstored IP address, pages viewed, interactions, device, browser, approximate location (country/region).',
-        storage: 'Cookies “_ga” and “_ga_C0K3GX9NRV” (2 years each), server cookie “FPID” (2 years)',
+        storage: 'Cookies “_ga” and “_ga_C0K3GX9NRV” (2 years each), server cookies “FPID” (2 years) and “FPLC” (20 hours)',
         legal: 'Your express consent (opt-in), which you can withdraw at any time',
         transfer:
           'Data first passes through the operator’s own tagging server (data.garside.digital) and is then sent to Google. ' + usTransfer,
