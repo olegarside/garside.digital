@@ -39,7 +39,7 @@
    "text": "Jetzt Termin anfragen",
    "href": "#kontakt"
   },
-  "lottie": "/lottie/data-analytics-seminar.json",
+  "animation": "data-analytics-seminar",
   "photo": {
    "src": "/img/2025/07/gitzbrecht-5.jpg",
    "alt": "Ole Garside"

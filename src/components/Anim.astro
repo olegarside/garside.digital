@@ -1,0 +1,11 @@
+---
+// Vector animation converted from the old Lottie files (scripts/lottie-to-svg.cjs): a plain SVG with native SMIL
+// animations, shown as <img>. No JavaScript, no JSON parsing; the browser skips painting it while it is off-screen.
+// Visitors with "reduce motion" get a still frame instead.
+interface Props { name: string; ratio: string; class?: string; eager?: boolean }
+const { name, ratio, class: cls, eager = false } = Astro.props;
+---
+<picture class:list={['illu', cls]} style={`aspect-ratio:${ratio}`}>
+  <source media="(prefers-reduced-motion: reduce)" srcset={`/anim/${name}-static.svg`} />
+  <img src={`/anim/${name}.svg`} alt="" width={ratio.split('/')[0].trim()} height={ratio.split('/')[1].trim()} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? undefined : 'low'} />
+</picture>

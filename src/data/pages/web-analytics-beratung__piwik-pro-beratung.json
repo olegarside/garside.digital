@@ -37,7 +37,7 @@
    "text": "Jetzt loslegen!",
    "href": "#kontakt"
   },
-  "lottie": "/lottie/web-analytics-beratung.json",
+  "animation": "web-analytics-beratung",
   "photo": {
    "src": "/img/2025/07/gitzbrecht-5.jpg",
    "alt": "Ole Garside"

@@ -35,7 +35,7 @@
    "text": "Lass uns über deine Inhalte sprechen!",
    "href": "#kontakt"
   },
-  "lottie": "/lottie/seo-beratung.json",
+  "animation": "seo-beratung",
   "photo": {
    "src": "/img/2025/07/gitzbrecht-5.jpg",
    "alt": "Ole Garside"

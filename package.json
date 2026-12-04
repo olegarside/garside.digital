@@ -13,10 +13,10 @@
     "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/jost": "^5.3.0",
     "@fontsource-variable/manrope": "^5.3.0",
-    "astro": "^7.4.14",
-    "lottie-web": "^5.13.0"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
+    "lottie-web": "^5.13.0",
     "wrangler": "^4.170.0"
   },
   "overrides": {

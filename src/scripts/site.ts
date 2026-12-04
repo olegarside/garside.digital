@@ -22,43 +22,7 @@ document.querySelectorAll<HTMLElement>('[data-words]').forEach((el) => {
   setTimeout(tick, 2200);
 });
 
-// 2) Lottie animations: lottie-web (light SVG renderer) is loaded only when an animation scrolls into view.
-const lotties = document.querySelectorAll<HTMLElement>('[data-lottie]');
-if (lotties.length) {
-  const load = (el: HTMLElement) =>
-    import('lottie-web/build/player/lottie_light').then(({ default: lottie }) => {
-      const anim = lottie.loadAnimation({
-        container: el,
-        renderer: 'svg',
-        loop: el.dataset.loop !== 'false',
-        autoplay: !reduced,
-        path: el.dataset.lottie,
-        rendererSettings: { preserveAspectRatio: el.dataset.fit || 'xMidYMid meet', progressiveLoad: true },
-      });
-      if (el.dataset.reverse === 'true') {
-        let dir = 1;
-        anim.loop = false;
-        anim.addEventListener('complete', () => { dir = -dir; anim.setDirection(dir as 1 | -1); anim.play(); });
-      }
-      if (reduced) anim.addEventListener('DOMLoaded', () => anim.goToAndStop(anim.totalFrames / 2, true));
-      // Pause off-screen to save CPU on long pages.
-      new IntersectionObserver(([e]) => (e.isIntersecting ? !reduced && anim.play() : anim.pause())).observe(el);
-    });
-  // Big scenes (home hero) wait until the page is idle, so they never compete with the first render.
-  const afterLoad = (fn: () => void) => {
-    const go = () => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 3000 }) : setTimeout(fn, 1500));
-    document.readyState === 'complete' ? go() : addEventListener('load', go, { once: true });
-  };
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => {
-      if (!e.isIntersecting) return;
-      io.unobserve(e.target);
-      const el = e.target as HTMLElement;
-      el.dataset.delay ? afterLoad(() => load(el)) : load(el);
-    });
-  }, { rootMargin: '200px' });
-  lotties.forEach((el) => io.observe(el));
-}
+// 2) The illustrations are plain animated SVGs now (src/components/Anim.astro), no script needed.
 
 // 3) Carousels (industries, testimonials): native horizontal scroll-snap + arrow buttons + dots + autoplay.
 document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {

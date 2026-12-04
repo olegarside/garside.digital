@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import SectionHead from '../components/SectionHead.astro';
 import Img from '../components/Img.astro';
-import Lottie from '../components/Lottie.astro';
+import Anim from '../components/Anim.astro';
 import Wave from '../components/Wave.astro';
 import Industries from '../components/Industries.astro';
 import Contact from '../components/Contact.astro';
@@ -53,10 +53,10 @@ const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-
 const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 700);
 ---
 <Base title={meta.title} description={meta.description}>
-  <!-- Hero: full-width Lottie scene (sky, planets, clouds) behind the typing headline and the rocket,
+  <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
        laid out like the Elementor container (padding-top 300px, headline at 25%, rocket 50vh). -->
   <section class="home-hero">
-    <Lottie src="/lottie/background.json" ratio="16 / 9" class="scene" delay />
+    <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager />
     <div class="head">
       <h1>Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true">optimieren</span></span></h1>
     </div>
@@ -68,7 +68,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     <div class="wrap split">
       <div class="portrait">
         <p class="badge">über 15 Jahre<br />Erfahrung</p>
-        <Img src="/img/2024/01/ole-gitzbrecht-1080p.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" />
+        <Img src="/img/ole/ole-garside.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" />
       </div>
       <div>
         <SectionHead eyebrow="Web Analyst Experte & SEO Freelancer" heading="Moin, ich bin Ole Garside" />

@@ -147,9 +147,9 @@ h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-heigh
 .anim.in { opacity: 1; transform: none; }
 @media (max-width: 900px) { .anim.left, .anim.right { transform: translateY(40px); } }
 
-/* Lottie container: keeps space reserved so nothing jumps when the animation loads. */
-.lottie { position: relative; width: 100%; }
-.lottie svg { display: block; }
+/* Animated SVG illustrations (Anim.astro): aspect-ratio keeps the space reserved, so nothing jumps. */
+.illu { position: relative; display: block; width: 100%; }
+.illu img { display: block; width: 100%; height: 100%; }
 
 /* Decorative floating shapes */
 .deco { position: absolute; pointer-events: none; z-index: 0; animation: float 7s ease-in-out infinite; }

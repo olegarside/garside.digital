@@ -37,9 +37,13 @@ public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in 
 - **Content** was migrated from the live WordPress pages (rendered HTML), so text, headings and meta titles match
   1:1. The URLs (with trailing slash) are identical, which allows a move without losing rankings.
 - **Images** from `/wp-content/uploads/` live in `src/assets/img/` with the same year/month path and are converted
-  to AVIF/WebP with responsive `srcset` at build time. Decorative SVGs and Lottie JSON are served from `public/`.
-- **Lottie animations** are kept (as on the old site) but loaded lazily with `lottie-web`'s light build: only when an
-  animation scrolls into view, the large home hero scene only after the page has finished loading.
+  to AVIF/WebP with responsive `srcset` at build time. Decorative SVGs and the animations are served from `public/`.
+- **Animations**: the old Lottie illustrations are converted once into plain SVGs with native SMIL animation
+  (`public/anim/`, shown with `<img>` by `src/components/Anim.astro`). No `lottie-web`, no JSON parsing, no script
+  on the main thread, and a still frame for visitors who prefer reduced motion. The Lottie sources stay in
+  `design/lottie/`; after changing one, run `node scripts/lottie-to-svg.cjs design/lottie/<name>.json
+  public/anim/<name>.svg --static public/anim/<name>-static.svg` (needs Playwright and the `lottie-web` dev dependency; add `--reverse` for the
+  ping-pong service illustrations, `--step 2 --tol 0.8` keeps 60 fps files small).
 - **CSS**: one small inline `<style>` per page instead of 33–37 Elementor files and one ID per widget. Colours,
   gradients and fonts are tokens in `src/styles/global.css`, shared layout primitives (`.section`, `.split`,
   `.section-head`, `.btn`, `.card`, dark-section variants `.night` / `.vertical`) live there too, and components only

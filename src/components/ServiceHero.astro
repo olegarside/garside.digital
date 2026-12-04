@@ -1,6 +1,6 @@
 ---
 import Img from './Img.astro';
-import Lottie from './Lottie.astro';
+import Anim from './Anim.astro';
 import Wave from './Wave.astro';
 import Deco from './Deco.astro';
 import { bgUrl } from '../lib/images';
@@ -20,7 +20,7 @@ const bg = await bgUrl('/img/2025/07/bg-1-min.png');
       <a class="btn elementor-button" href={hero.cta.href}>{hero.cta.text}</a>
     </div>
     <div class="visual">
-      <Lottie src={hero.lottie} ratio={hero.lottie.includes('seo-beratung') ? '1000 / 656' : '1 / 1'} reverse />
+      <Anim name={hero.animation} ratio={hero.animation === 'seo-beratung' ? '1000 / 656' : '1 / 1'} eager />
       <div class="photo"><Img src={hero.photo.src} alt={hero.photo.alt} width={180} sizes="180px" /></div>
     </div>
   </div>

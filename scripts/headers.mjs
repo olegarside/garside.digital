@@ -34,7 +34,7 @@ const lines = [
   '/img/*',
   '  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400',
   '',
-  '/lottie/*',
+  '/anim/*',
   '  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400',
   '',
 ];

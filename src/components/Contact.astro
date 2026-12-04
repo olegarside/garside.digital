@@ -11,7 +11,7 @@ const { contact, page } = Astro.props;
       <SectionHead eyebrow={contact.eyebrow} heading={contact.heading} />
       <div class="intro" set:html={contact.html} />
       <div class="me">
-        <Img src="/img/2024/01/ole-gitzbrecht-1080p.jpg" alt="Ole Garside" width={215} sizes="215px" />
+        <Img src="/img/ole/ole-garside-portrait.jpg" alt="Ole Garside" width={215} sizes="215px" dpr={3} quality={80} />
         <div class="about" set:html={contact.about} />
       </div>
     </div>

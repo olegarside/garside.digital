@@ -11,11 +11,15 @@ interface Props {
   loading?: 'lazy' | 'eager';
   fetchpriority?: 'high' | 'low' | 'auto';
   sizes?: string;
+  /** Highest pixel density in the srcset (3 for small portraits that should stay sharp on phones). */
+  dpr?: 2 | 3;
+  /** Encoder quality; the default suits photos, small faces look better a bit higher. */
+  quality?: number;
 }
-const { src, alt, width, class: cls, loading = 'lazy', fetchpriority, sizes } = Astro.props;
+const { src, alt, width, class: cls, loading = 'lazy', fetchpriority, sizes, dpr = 2, quality } = Astro.props;
 const meta = lookup(src);
 const w = meta ? Math.min(width, meta.width) : width;
-const widths = meta ? [...new Set([w, Math.min(w * 2, meta.width)])] : [];
+const widths = meta ? [...new Set([1, 2, 3].filter((d) => d <= dpr).map((d) => Math.min(w * d, meta.width)))] : [];
 ---
 {meta ? (
   <Picture
@@ -26,6 +30,7 @@ const widths = meta ? [...new Set([w, Math.min(w * 2, meta.width)])] : [];
     height={Math.round((w * meta.height) / meta.width)}
     sizes={sizes ?? `(max-width: ${w + 40}px) calc(100vw - 40px), ${w}px`}
     formats={['avif', 'webp']}
+    quality={quality}
     class={cls}
     loading={loading}
     decoding="async"
