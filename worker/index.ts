@@ -150,12 +150,16 @@ function quality(accept: string, type: string): number {
 const tokens = (text: string) => Math.ceil(text.length / 4);
 
 /**
- * Pages: one permanent redirect to the trailing-slash URL (the asset store would answer with a 307),
+ * Pages: old WordPress URLs from public/_redirects first, then one permanent redirect to the trailing-slash URL (the asset store would answer with a 307),
  * Markdown for agents that ask for it (Accept: text/markdown, preferred over HTML), otherwise the HTML.
  * Both variants live at the same URL, so every page response says "Vary: Accept" for caches.
  */
 async function servePage(req: Request, url: URL, env: Env): Promise<Response> {
   if (!url.pathname.endsWith('/')) {
+    // A 301 from public/_redirects (old WordPress URLs) wins, so /lebenslauf goes to / in one hop instead of two.
+    // The asset store's own trailing-slash redirect is a 307, so a 301 here can only come from _redirects.
+    const res = await env.ASSETS.fetch(req);
+    if (res.status === 301) return res;
     url.pathname += '/';
     return Response.redirect(url.toString(), 301);
   }

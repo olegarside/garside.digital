@@ -17,3 +17,37 @@
 /wp-content/uploads/web-analytics-beratung.json /lottie/web-analytics-beratung.json 301
 /wp-content/uploads/data-analytics-seminar.json /lottie/data-analytics-seminar.json 301
 /wp-content/uploads/2024/01/ole-gitzbrecht-logo_blue.svg /favicon.svg 301
+
+# Old WordPress pages (former .htaccess 301 rules), each with and without trailing slash.
+/en/technical-seo/ /seo-beratung/seo-analysen/ 301
+/en/technical-seo /seo-beratung/seo-analysen/ 301
+/technisches-seo/ /seo-beratung/seo-analysen/ 301
+/technisches-seo /seo-beratung/seo-analysen/ 301
+/en/seo-freelance/tf-idf-analysis/ /seo-beratung/content-marketing-strategie/ 301
+/en/seo-freelance/tf-idf-analysis /seo-beratung/content-marketing-strategie/ 301
+/seo-freelancer/wdf-idf-analyse/ /seo-beratung/content-marketing-strategie/ 301
+/seo-freelancer/wdf-idf-analyse /seo-beratung/content-marketing-strategie/ 301
+/en/seo-freelance/ / 301
+/en/seo-freelance / 301
+/en/seo-freelance/top-10-seo-myths-2022/ / 301
+/en/seo-freelance/top-10-seo-myths-2022 / 301
+/seo-freelancer/ / 301
+/seo-freelancer / 301
+/seo-freelancer/top-10-seo-mythen-2022/ / 301
+/seo-freelancer/top-10-seo-mythen-2022 / 301
+/en/google-analytics-4/ /web-analytics-beratung/ 301
+/en/google-analytics-4 /web-analytics-beratung/ 301
+/en/google-analytics-consulting/ /web-analytics-beratung/ 301
+/en/google-analytics-consulting /web-analytics-beratung/ 301
+/google-analytics-4/ /web-analytics-beratung/ 301
+/google-analytics-4 /web-analytics-beratung/ 301
+/google-analytics-beratung/ /web-analytics-beratung/ 301
+/google-analytics-beratung /web-analytics-beratung/ 301
+/lebenslauf/ / 301
+/lebenslauf / 301
+/en/ / 301
+/en / 301
+/en/resume/ / 301
+/en/resume / 301
+/wp-content/uploads/Lebenslauf_Ole-Gitzbrecht.pdf / 301
+/wp-content/uploads/Lebenslauf_Ole-Gitzbrecht.pdf/ / 301
