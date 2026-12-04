@@ -2,7 +2,7 @@
  "slug": "/seminare/seo-schulungen/",
  "pageId": "1317",
  "meta": {
-  "title": "SEO Schulungen & Seminare 🎓 Praxisnah & individuell für Teams & Agenturen",
+  "title": "SEO Schulung & Seminar für Teams | Ole Garside",
   "description": "Lerne Suchmaschinenoptimierung mit echten Beispielen. Individuelle SEO Schulungen & Seminare mit über 15 Jahren Erfahrung – praxisnah, verständlich & auf dein Projekt zugeschnitten. Jetzt Termin sichern!",
   "ogType": "article"
  },
@@ -128,6 +128,10 @@
    {
     "title": "OffPage & Local SEO",
     "html": "<p>Im letzten Teil des SEO Trainings geht’s um Autorität, Vertrauen und Sichtbarkeit außerhalb deiner eigenen Website. Du lernst, wie du Backlinks analysierst, nachhaltige Linkaufbau-Strategien entwickelst und lokale SEO-Faktoren nutzt. Dazu gehört auch die Arbeit mit dem <a href=\"https://www.google.com/intl/de_de/business/\" rel=\"noopener\" target=\"_blank\">Google Unternehmensprofil</a>. Ziel: ein gesundes, starkes Profil, das Google als relevant einstuft – und echte Nutzer überzeugt.</p>"
+   },
+   {
+    "title": "SEO für KI-Suchen",
+    "html": "<p>Wie entstehen Googles KI-Übersichten und die Antworten im KI-Modus, und warum wird mal deine Seite zitiert und mal nicht? Wir schauen uns an, was du dafür tun kannst und was nur Mythos ist, wie du KI-Crawler in der robots.txt steuerst und wie du KI-Traffic in GA4 und der Search Console findest. Grundlage sind Googles <a href=\"https://developers.google.com/search/docs/appearance/ai-features?hl=de\" rel=\"noopener\" target=\"_blank\">Hinweise zu KI-Funktionen</a> und Beispiele aus deiner eigenen Branche.</p>"
    }
   ],
   "cta": "Lass uns dein SEO Seminar planen!",
@@ -209,5 +213,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zur SEO Schulung",
+  "items": [
+   {
+    "q": "Brauche ich Vorwissen?",
+    "a": "<p>Nein. Ich starte da, wo du stehst. Für Einsteiger:innen geht es um die Grundlagen, für Fortgeschrittene um Technik, Strategie und KI-Suchen.</p>"
+   },
+   {
+    "q": "Geht es auch um KI-Suchen?",
+    "a": "<p>Ja. Wie Googles KI-Übersichten und der KI-Modus Quellen auswählen und was du dafür tun kannst, ist fester Teil der Schulung.</p>"
+   },
+   {
+    "q": "Wie viele Teilnehmende sind sinnvoll?",
+    "a": "<p>Für Workshops mit Übungen am eigenen Projekt sind bis zu acht Personen ideal. Bei mehr Teilnehmenden planen wir mehr Vortrag und weniger Einzelübungen.</p>"
+   },
+   {
+    "q": "Welche Tools nutzen wir?",
+    "a": "<p>Vor allem die Google Search Console und kostenlose Tools. Wenn ihr bereits Sistrix, Ahrefs oder ähnliche Tools nutzt, arbeiten wir direkt damit.</p>"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/content-marketing-strategie/",
  "pageId": "1203",
  "meta": {
-  "title": "Content Marketing Strategie 🧠 vom erfahrenen SEO Freelancer",
+  "title": "Content Marketing Strategie & Beratung | Ole Garside",
   "description": "Individuelle Content Marketing Beratung vom SEO Freelancer. Datenbasierte Strategien, Content Audits & SEO-Texte – persönlich, ehrlich, effektiv.",
   "ogType": "article"
  },
@@ -107,7 +107,7 @@
   "items": [
    {
     "title": "Content Marketing Analyse: wo du wirklich stehst",
-    "html": "<p>Bevor Content entsteht, analysiere ich bestehende Inhalte, Rankings und Nutzerverhalten. Welche Themen funktionieren? Wo gibt es Lücken oder Kannibalisierungen? Auf Basis von Tools wie Google Search Console und Analytics erkenne ich, welche Inhalte Sichtbarkeit bringen – und welche nur Platz belegen. Die Grundlage bildet Googles Ansatz <a href=\"https://developers.google.com/search/blog/2022/08/helpful-content-update\" rel=\"noopener\" target=\"_blank\">„Create helpful, reliable, people-first content“</a>. Ziel: Klarheit über den Status quo und eine datenbasierte Entscheidungsgrundlage für deine Content Strategie.</p>"
+    "html": "<p>Bevor Content entsteht, analysiere ich bestehende Inhalte, Rankings und Nutzerverhalten. Welche Themen funktionieren? Wo gibt es Lücken oder Kannibalisierungen? Auf Basis von Tools wie Google Search Console und Analytics erkenne ich, welche Inhalte Sichtbarkeit bringen – und welche nur Platz belegen. Die Grundlage bildet Googles Ansatz <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de\" rel=\"noopener\" target=\"_blank\">„Create helpful, reliable, people-first content“</a>. Ziel: Klarheit über den Status quo und eine datenbasierte Entscheidungsgrundlage für deine Content Strategie.</p>"
    },
    {
     "title": "Themen- & Keywordstrategie: Content, der Suchintention trifft",
@@ -122,8 +122,12 @@
     "html": "<p>Texte sind das Herz jeder Content Strategie – aber nur, wenn sie suchintentionbasiert, klar strukturiert und lesbar sind. Ich entwickle SEO Texte mit Fokus auf Nutzer:innen, unterstützt durch semantische Analyse, Lesbarkeitsoptimierung und klare Content-Strukturen. Dabei berücksichtige ich die <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Richtlinien zu „Helpful Content“ und nutzerzentrierter Sprache</a>. Ziel: Inhalte, die informieren, überzeugen und ranken.</p>"
    },
    {
+    "title": "Content für Menschen – und für KI-Antworten",
+    "html": "<p>Gute Inhalte werden heute nicht nur gelesen, sondern auch von KI-Suchen zusammengefasst und zitiert. Ich achte darauf, dass deine Texte klare Antworten auf echte Fragen geben, eigene Erfahrungen und Daten zeigen und sauber gegliedert sind. Massenhaft generierte KI-Texte ohne Mehrwert helfen dir dabei wenig: Google bewertet <a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=de\" rel=\"noopener\" target=\"_blank\">KI-generierte Inhalte</a> nach demselben Maßstab wie alle anderen – sind sie hilfreich oder nicht?</p>"
+   },
+   {
     "title": "Erfolgsmessung & Content Performance Analyse",
-    "html": "<p>Nach der Veröffentlichung endet die Arbeit nicht. Ich messe, wie Inhalte performen – über Klicks, Verweildauer, Rankings und Conversions. Auf Basis von Google Analytics 4 und Looker Studio entstehen übersichtliche Reports, die zeigen, welche Themen funktionieren und welche optimiert werden sollten. So wird Content Marketing zu einem lernenden System – messbar, nachvollziehbar und kontinuierlich besser.</p>"
+    "html": "<p>Nach der Veröffentlichung endet die Arbeit nicht. Ich messe, wie Inhalte performen – über Klicks, Verweildauer, Rankings und Conversions. Auf Basis von Google Analytics 4 und Data Studio entstehen übersichtliche Reports, die zeigen, welche Themen funktionieren und welche optimiert werden sollten. So wird Content Marketing zu einem lernenden System – messbar, nachvollziehbar und kontinuierlich besser.</p>"
    }
   ],
   "cta": "Content Strategie starten",
@@ -204,5 +208,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zur Content Strategie",
+  "items": [
+   {
+    "q": "Schreibst du die Texte auch selbst?",
+    "a": "<p>Mein Fokus liegt auf Strategie, Themenplanung und Briefings. Texte schreibe ich auf Anfrage selbst oder ich arbeite mit deinem Team oder deinen Texter:innen zusammen und prüfe die Ergebnisse.</p>"
+   },
+   {
+    "q": "Darf ich Inhalte mit KI schreiben?",
+    "a": "<p>Ja, solange sie hilfreich sind. Google bewertet KI-Texte nach demselben Maßstab wie alle anderen. Massenhaft generierte Texte ohne eigene Erfahrung oder Daten bringen dir aber weder Rankings noch Zitate in KI-Antworten.</p>"
+   },
+   {
+    "q": "Wie oft sollte ich neue Inhalte veröffentlichen?",
+    "a": "<p>Lieber regelmäßig und gut als häufig und dünn. Für viele Unternehmen reichen ein bis zwei starke Inhalte im Monat, dazu die Pflege der bestehenden Seiten. Oft bringt ein Update alter Inhalte mehr als ein neuer Artikel.</p>"
+   },
+   {
+    "q": "Woran messe ich den Erfolg?",
+    "a": "<p>An Sichtbarkeit, Klicks aus der Search Console und an dem, was danach passiert: Anfragen, Leads oder Verkäufe in GA4. Ich baue dir dafür ein Dashboard, das du ohne Fachwissen lesen kannst.</p>"
+   }
+  ]
  }
 }

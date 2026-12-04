@@ -17,13 +17,15 @@ interface Props {
   ogType?: string;
   /** Path of a preload-worthy hero image (LCP). */
   preload?: string;
+  /** Extra JSON-LD nodes for this page (e.g. FAQPage), added after the ones from schema.json. */
+  schema?: object[];
 }
-const { title, description, ogType = 'website', preload } = Astro.props;
+const { title, description, ogType = 'website', preload, schema: extraSchema = [] } = Astro.props;
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
 const ogImage = new URL('/img/og-image.jpg', Astro.site).href;
 const pageSchema = (schemaData.pages as Record<string, object[]>)[path] ?? [];
-const schema = [schemaData.global, ...pageSchema];
+const schema = [schemaData.global, ...pageSchema, ...extraSchema];
 const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtmId}`;
 ---
 <!doctype html>

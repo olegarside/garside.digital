@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/linkbuilding/",
  "pageId": "1133",
  "meta": {
-  "title": "Linkbuilding Freelancer 🔗 Nachhaltige Backlinks mit Strategie",
+  "title": "Linkbuilding Freelancer: nachhaltige Backlinks | Ole Garside",
   "description": "Backlinks aufbauen mit Strategie: Audit, Wettbewerbsanalyse, Digital PR & Outreach. Transparente Beratung (95 €/h) – jetzt nachhaltiges Linkbuilding anfragen!",
   "ogType": "article"
  },
@@ -49,7 +49,7 @@
   "items": [
    {
     "title": "Backlink Audit & Profilanalyse",
-    "text": "Erhalte eine detaillierte Analyse deines Backlinkprofils – inklusive Bewertung der Qualität, toxischer Links und Wachstums­potenziale",
+    "text": "Erhalte eine detaillierte Analyse deines Backlinkprofils – inklusive Bewertung der Qualität, Risiken und Wachstums­potenziale",
     "href": null,
     "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
     "button": "Angebot anfragen",
@@ -120,8 +120,12 @@
     "html": "<p>Echte Reichweite entsteht durch Partnerschaften mit seriösen Medien. Durch gezielte Outreach-Kampagnen platziere ich Inhalte in Fachmagazinen, Branchenportalen und PR-Plattformen, die thematisch zu deinem Angebot passen. Diese redaktionellen Backlinks sind besonders wertvoll, da sie sowohl von Google als auch von Leser:innen als vertrauenswürdig wahrgenommen werden. Außerdem führen sie häufig zu sekundären Effekten – etwa Erwähnungen, Social Shares oder natürliche Folge-Links.</p>"
    },
    {
+    "title": "Digital PR & Erwähnungen für KI-Suchen",
+    "html": "<p>KI-Suchen wie Googles KI-Modus oder ChatGPT nennen vor allem Marken, über die im Netz geschrieben wird. Erwähnungen in Fachmedien, Vergleichsartikeln und Branchenportalen wirken deshalb doppelt: als klassischer Backlink und als Quelle, aus der KI-Antworten entstehen. Ich plane deinen Linkaufbau so, dass er auch deine Sichtbarkeit in KI-Antworten stärkt – mit Themen und Daten, die Redaktionen wirklich aufgreifen.</p>"
+   },
+   {
     "title": "Link Audit & Google Penalties",
-    "html": "<p>Ein regelmäßiger Link-Audit schützt deine Domain vor Abstrafungen. Ich analysiere dein Backlinkprofil mit Tools wie Ahrefs oder Google Search Console, identifiziere toxische oder verdächtige Links und bereite bei Bedarf ein <a href=\"https://support.google.com/webmasters/answer/2648487\" rel=\"noopener\" target=\"_blank\">Disavow-File</a> für Google vor. So stellst du sicher, dass dein Linkprofil natürlich bleibt und deine Rankings langfristig stabil sind. Besonders nach Domain-Umzügen oder Agenturwechseln ist eine solche Prüfung essenziell, um Altlasten zu vermeiden.</p>"
+    "html": "<p>Google ignoriert die meisten Spam-Links inzwischen automatisch, ein Disavow ist also selten nötig. Wichtig wird ein Link-Audit, wenn eine manuelle Maßnahme in der Search Console steht oder früher Links gekauft wurden. Ich analysiere dein Backlinkprofil mit Tools wie Ahrefs oder der Google Search Console, finde echte Risiken und bereite nur dann ein <a href=\"https://support.google.com/webmasters/answer/2648487\" rel=\"noopener\" target=\"_blank\">Disavow-File</a> für Google vor. So steckst du keine Zeit in Panik vor „toxischen Links“, sondern in Links, die wirklich etwas bringen. Besonders nach Domain-Umzügen oder Agenturwechseln ist eine solche Prüfung essenziell, um Altlasten zu vermeiden.</p>"
    },
    {
     "title": "Linkbuilding für Local SEO",
@@ -166,7 +170,7 @@
     "name": "Linkbuilding Beratung",
     "features": [
      "Individuelle Beratung zu Offpage-Strategie & Backlinkprofil",
-     "Bewertung bestehender Links & Identifizierung toxischer Domains",
+     "Bewertung bestehender Links & Risiken aus Altlasten",
      "Wettbewerbsanalyse und Chancenbewertung",
      "Entwicklung einer nachhaltigen Linkaufbau-Strategie",
      "Transparent abrechenbar – minutengenaue Zeiterfassung"
@@ -206,5 +210,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zum Linkbuilding",
+  "items": [
+   {
+    "q": "Kaufst du Links?",
+    "a": "<p>Nein. Gekaufte Links verstoßen gegen die Spam-Richtlinien von Google und sind ein echtes Risiko. Ich setze auf redaktionelle Erwähnungen, Kooperationen und Digital PR, also Links, die du auch ohne Google haben wollen würdest.</p>"
+   },
+   {
+    "q": "Wie viele Links brauche ich?",
+    "a": "<p>Das hängt von deiner Branche und deiner Konkurrenz ab. Oft bringen wenige starke, thematisch passende Links mehr als viele schwache. Wie groß der Abstand zu deinen Mitbewerber:innen ist, zeigt dir die Wettbewerbsanalyse.</p>"
+   },
+   {
+    "q": "Muss ich schlechte Links entwerten (Disavow)?",
+    "a": "<p>Meist nicht. Google ignoriert die meisten Spam-Links automatisch. Ein Disavow ist vor allem dann sinnvoll, wenn eine manuelle Maßnahme vorliegt oder früher in großem Stil Links gekauft wurden.</p>"
+   },
+   {
+    "q": "Helfen Backlinks auch in KI-Suchen?",
+    "a": "<p>Ja, indirekt. KI-Antworten nennen vor allem Marken, über die andere schreiben. Erwähnungen in Fachmedien und Branchenportalen stärken also beides: dein Ranking und deine Chance, in KI-Antworten aufzutauchen.</p>"
+   }
+  ]
  }
 }

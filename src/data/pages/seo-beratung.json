@@ -2,7 +2,7 @@
  "slug": "/seo-beratung/",
  "pageId": "656",
  "meta": {
-  "title": "SEO Freelancer 🏆 15 Jahre Erfahrung in SEO Beratung",
+  "title": "SEO Freelancer & SEO Beratung | Ole Garside",
   "description": "Persönliche SEO Beratung vom erfahrenen Freelancer. Über 15 Jahre Erfahrung – für KMUs & Agenturen. Jetzt unverbindlich anfragen!",
   "ogType": "article"
  },
@@ -124,8 +124,12 @@
     "html": "<p>Eine gute Platzierung ist wertlos, wenn Nutzer:innen sofort abspringen. Deshalb optimiere ich Landingpages so, dass sie sowohl bei Google als auch bei deinen Kund:innen punkten. Dabei verbinde ich SEO mit UX: klare Strukturen, relevante Inhalte, schnelle Ladezeiten und überzeugende Call-to-Actions. So bleiben Besucher:innen länger, interagieren stärker und konvertieren häufiger. Besonders im E-Commerce und B2B sind optimierte Landingpages entscheidend für Umsatz und Leadgenerierung. Kurz gesagt: Mehr Sichtbarkeit, bessere Nutzererfahrung und höhere Conversion Rates – alles auf einer Seite vereint. Grundlage sind <a href=\"https://developers.google.com/search/docs/appearance/page-experience?hl=de\" rel=\"noopener\" target=\"_blank\">Googles Hinweise zur Seitenerfahrung</a>.</p>"
    },
    {
+    "title": "Sichtbar in KI-Suchen: KI-Übersichten, KI-Modus & ChatGPT",
+    "html": "<p>Google antwortet inzwischen auch bei uns mit <a href=\"https://blog.google/intl/de-de/produkte/suchen-entdecken/ki-modus-startet-in-dach/\" rel=\"noopener\" target=\"_blank\">KI-Übersichten und dem KI-Modus</a>, und viele fragen direkt ChatGPT, Perplexity oder Gemini. Dort zählt, ob dein Angebot als Quelle genannt wird. Die gute Nachricht: Die Grundlage ist solides SEO – crawlbare Seiten, klare Antworten, echte Expertise und Erwähnungen auf anderen Websites. Ich prüfe, ob KI-Crawler deine Seite überhaupt lesen dürfen, gliedere Inhalte so, dass sie sich gut zitieren lassen, und zeige dir in GA4 und der Search Console, wie viel Traffic aus KI-Suchen schon bei dir ankommt. Ohne Buzzword-Bingo und ohne „GEO-Hacks“ – Google sagt selbst, dass für die <a href=\"https://developers.google.com/search/docs/appearance/ai-features?hl=de\" rel=\"noopener\" target=\"_blank\">KI-Funktionen der Suche</a> keine Sonderoptimierung nötig ist.</p>"
+   },
+   {
     "title": "Offpage SEO & Linkbuilding",
-    "html": "<p>Backlinks sind immer noch einer der stärksten Ranking-Faktoren. Ein sauberes und starkes Linkprofil signalisiert Google Autorität und Vertrauen. Ich analysiere deine bestehende Linkstruktur, entferne toxische Links und entwickle eine nachhaltige Strategie für hochwertigen Linkaufbau. Dabei setze ich auf relevante Quellen, digitale PR und organische Methoden, die langfristig wirken. Ziel ist nicht Masse, sondern Qualität: wenige, aber starke Links, die dein Projekt wirklich weiterbringen. Google selbst warnt im <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=de#link-spam\" rel=\"noopener\" target=\"_blank\">Linkspam-Update</a> vor unnatürlichen Methoden – deshalb setze ich nur auf <a href=\"/seo-beratung/linkbuilding/\">sauberes und nachhaltiges Linkbuilding</a>.</p>"
+    "html": "<p>Backlinks sind weiterhin ein wichtiges Signal für Autorität und Vertrauen – bei Google genauso wie bei KI-Suchen, die vor allem Quellen zitieren, über die andere schreiben. Ich analysiere deine bestehende Linkstruktur, finde Risiken aus gekauften Altlasten und entwickle eine nachhaltige Strategie für hochwertigen Linkaufbau. Dabei setze ich auf relevante Quellen, digitale PR und organische Methoden, die langfristig wirken. Ziel ist nicht Masse, sondern Qualität: wenige, aber starke Links, die dein Projekt wirklich weiterbringen. Google selbst warnt im <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=de#link-spam\" rel=\"noopener\" target=\"_blank\">Linkspam-Update</a> vor unnatürlichen Methoden – deshalb setze ich nur auf <a href=\"/seo-beratung/linkbuilding/\">sauberes und nachhaltiges Linkbuilding</a>.</p>"
    }
   ],
   "cta": "Jetzt SEO Beratung starten!",
@@ -206,5 +210,26 @@
  "testimonials": {
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
+ },
+ "faq": {
+  "heading": "Fragen zur SEO Beratung",
+  "items": [
+   {
+    "q": "Wie lange dauert es, bis SEO wirkt?",
+    "a": "<p>Technische Fehler zu beheben zeigt oft schon nach wenigen Wochen Wirkung. Neue Inhalte und Links brauchen meist drei bis sechs Monate, bis sie sich spürbar in den Rankings zeigen. Ich sag dir vorher ehrlich, womit du am schnellsten etwas erreichst.</p>"
+   },
+   {
+    "q": "Brauche ich eine Agentur oder reicht ein Freelancer?",
+    "a": "<p>Für die meisten kleinen und mittleren Unternehmen reicht ein:e erfahrene:r Freelancer:in völlig. Du hast eine feste Ansprechperson, keine Abstimmungsschleifen über drei Ebenen und zahlst nur für das, was wirklich gemacht wird.</p>"
+   },
+   {
+    "q": "Ist SEO durch KI-Suchen nicht bald überflüssig?",
+    "a": "<p>Nein. KI-Übersichten, der KI-Modus und ChatGPT greifen auf Inhalte zurück, die gut auffindbar, verständlich und vertrauenswürdig sind. Genau das ist SEO. Was sich ändert: Es geht nicht mehr nur um Klicks, sondern auch darum, als Quelle genannt zu werden.</p>"
+   },
+   {
+    "q": "Setzt du die Maßnahmen auch selbst um?",
+    "a": "<p>Wenn du magst, ja. Ich kann direkt im CMS arbeiten, Briefings für dein Team oder deine Entwickler:innen schreiben oder dich bei der Umsetzung begleiten. Was am besten passt, klären wir im Erstgespräch.</p>"
+   }
+  ]
  }
 }

@@ -2,8 +2,8 @@
  "slug": "/web-analytics-beratung/",
  "pageId": "445",
  "meta": {
-  "title": "Google Analytics Beratung 🥇 vom zertifizierten Experten",
-  "description": "Moin! Ich bin Ole und biete dir individuelle Google Analytics Beratung und Setups an. Saubere Daten statt Chaos - mit GA4, GTM & Looker Studio.",
+  "title": "Google Analytics Beratung & Tracking-Setup | Ole Garside",
+  "description": "Moin! Ich bin Ole und biete dir individuelle Google Analytics Beratung und Setups an. Saubere Daten statt Chaos - mit GA4, GTM & Data Studio.",
   "ogType": "article"
  },
  "hero": {
@@ -64,7 +64,7 @@
     "buttonHref": "#kontakt"
    },
    {
-    "title": "Google Looker Studio Dashboards",
+    "title": "Google Data Studio Dashboards",
     "text": "Individuelle Reports, automatisiert & leicht verständlich",
     "href": null,
     "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
@@ -105,7 +105,7 @@
  "services": {
   "eyebrow": "Web Analytics Leistungen",
   "heading": "Technisch sauber. Datenschutzkonform. Passend für dein Setup.",
-  "text": "<p>So unterstütze ich dich bei der Einrichtung und Optimierung deines Trackings – von GA4 bis Looker Studio!</p>",
+  "text": "<p>So unterstütze ich dich bei der Einrichtung und Optimierung deines Trackings – von GA4 bis Data Studio!</p>",
   "items": [
    {
     "title": "Google Tag Manager Setup & Optimierung",
@@ -117,15 +117,19 @@
    },
    {
     "title": "E-Commerce Tracking mit GA4",
-    "html": "<p>Du betreibst einen Online-Shop? Dann ist korrektes E-Commerce-Tracking essenziell. Ich implementiere das GA4 Enhanced E-Commerce Tracking – inklusive Produktansichten, Warenkorbaktionen, Checkouts und Käufen. Dabei passe ich das Setup exakt auf dein Shopsystem (Shopify, WooCommerce, Shopware etc.) und deine Geschäftsziele an. So erhältst du belastbare Daten zur Performance deiner Produkte und Funnels – ideal zur Optimierung deiner Conversion Rate.</p>"
+    "html": "<p>Du betreibst einen Online-Shop? Dann ist korrektes E-Commerce-Tracking essenziell. Ich implementiere die E-Commerce-Events von GA4 – inklusive Produktansichten, Warenkorbaktionen, Checkouts und Käufen. Dabei passe ich das Setup exakt auf dein Shopsystem (Shopify, WooCommerce, Shopware etc.) und deine Geschäftsziele an. So erhältst du belastbare Daten zur Performance deiner Produkte und Funnels – ideal zur Optimierung deiner Conversion Rate.</p>"
    },
    {
     "title": "Cookie Consent & DSGVO-Konformität",
-    "html": "<p>Ich helfe dir, Cookie-Banner rechtskonform zu integrieren und dein gesamtes Tracking datenschutzfreundlich aufzusetzen. Ob Usercentrics, OneTrust, ConsentManager oder Piwik Pro – ich konfiguriere die Tools so, dass Tags erst nach Einwilligung feuern. Zusätzlich aktiviere ich den <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode?hl=de\" rel=\"noopener\" target=\"_blank\">Google Consent Mode (v2)</a>, unterstütze bei der Dokumentation und prüfe bestehende Setups. So schützt du deine User und bist auf der sicheren Seite.</p>"
+    "html": "<p>Ich helfe dir, Cookie-Banner rechtskonform zu integrieren und dein gesamtes Tracking datenschutzfreundlich aufzusetzen. Ob Usercentrics, OneTrust, ConsentManager, Piwik PRO oder ein eigener, schlanker Banner – ich konfiguriere die Tools so, dass Tags erst nach Einwilligung feuern. Zusätzlich aktiviere ich den <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode?hl=de\" rel=\"noopener\" target=\"_blank\">Google Consent Mode (v2)</a>, unterstütze bei der Dokumentation und prüfe bestehende Setups. So schützt du deine User und bist auf der sicheren Seite. Dabei erkläre ich dir auch den Unterschied zwischen Basic und Advanced Consent Mode: Im Basic-Modus lädt Google gar nichts, bis jemand zustimmt. Im Advanced-Modus gehen auch ohne Einwilligung cookielose Pings an Google, aus denen GA4 die Lücken modelliert. Welche Variante zu dir passt, ist eher eine rechtliche als eine technische Frage – ich zeige dir, was sie für deine Daten bedeutet, und du entscheidest gemeinsam mit deiner Datenschutzberatung.</p>"
    },
    {
-    "title": "Dashboards mit Looker Studio (ehemals Data Studio)",
-    "html": "<p>Ich entwickle interaktive Dashboards mit <a href=\"https://lookerstudio.google.com/overview\" rel=\"noopener\" target=\"_blank\">Looker Studio</a>, die deine Daten aus Google Analytics, Sistrix, Social Media oder anderen Quellen zentral zusammenführen. Die Reports sind übersichtlich, individuell aufbereitet und automatisch aktualisiert – ideal für Teams, Stakeholder oder Agenturkunden. Ich zeige dir, wie du mit wenigen Klicks siehst, was wirklich wichtig ist: Conversion-Pfade, Kanalleistung oder Zielerreichung.</p>"
+    "title": "Server-Side Tagging & First-Party-Tracking",
+    "html": "<p>Adblocker, Safaris Tracking-Schutz und kurze Cookie-Laufzeiten kosten dich heute spürbar Daten. Beim Server-Side Tagging laufen deine Messdaten zuerst über einen eigenen Tagging-Server unter deiner Domain, zum Beispiel <code>data.deine-domain.de</code>, und gehen erst von dort an GA4 oder andere Tools. Das bringt dir stabilere Daten, schnellere Seiten (weniger Skripte im Browser) und mehr Kontrolle: Du entscheidest, welche Daten deine Website überhaupt verlassen, und kannst IP-Adressen oder URL-Parameter vorher entfernen. Ich setze den <a href=\"https://developers.google.com/tag-platform/tag-manager/server-side?hl=de\" rel=\"noopener\" target=\"_blank\">serverseitigen Google Tag Manager</a> für dich auf – je nach Budget bei einem Hoster wie Stape, in der Google Cloud oder auf eigener Infrastruktur – und verbinde ihn sauber mit deinem Consent. Wichtig: Server-Side ersetzt keine Einwilligung. Ohne Zustimmung wird auch auf dem Server nicht getrackt.</p>"
+   },
+   {
+    "title": "Dashboards mit Data Studio (früher Looker Studio)",
+    "html": "<p>Ich entwickle interaktive Dashboards mit <a href=\"https://lookerstudio.google.com/overview\" rel=\"noopener\" target=\"_blank\">Data Studio</a>, die deine Daten aus Google Analytics, Sistrix, Social Media oder anderen Quellen zentral zusammenführen. Die Reports sind übersichtlich, individuell aufbereitet und automatisch aktualisiert – ideal für Teams, Stakeholder oder Agenturkunden. Ich zeige dir, wie du mit wenigen Klicks siehst, was wirklich wichtig ist: Conversion-Pfade, Kanalleistung oder Zielerreichung.</p>"
    }
   ],
   "cta": "Kostenlose Ersteinschätzung sichern!",
@@ -181,7 +185,7 @@
      "Einrichtung von GA4 & Google Tag Manager",
      "Events, Conversions & Data Layer Integration",
      "DSGVO-Konfiguration inkl. Consent Mode",
-     "Looker Studio Dashboard (Basis-Version)",
+     "Data Studio Dashboard (Basis-Version)",
      "Dokumentation & Übergabe-Call"
     ],
     "prefix": "ab €",
@@ -207,5 +211,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zur Web Analytics Beratung",
+  "items": [
+   {
+    "q": "Ist Google Analytics 4 DSGVO-konform?",
+    "a": "<p>Mit der richtigen Einrichtung lässt sich GA4 datenschutzkonform nutzen: Einwilligung über ein Consent-Banner, Consent Mode v2, passende Aufbewahrungsfristen und ein Auftragsverarbeitungsvertrag mit Google. Ich setze das technisch sauber um, die rechtliche Bewertung bleibt bei deiner Datenschutzberatung.</p>"
+   },
+   {
+    "q": "Basic oder Advanced Consent Mode – was ist der Unterschied?",
+    "a": "<p>Im Basic-Modus lädt Google erst nach der Einwilligung. Im Advanced-Modus gehen schon vorher cookielose Pings an Google, damit GA4 fehlende Daten modellieren kann. Advanced bringt mehr Daten, ist aber rechtlich umstrittener.</p>"
+   },
+   {
+    "q": "Lohnt sich Server-Side Tagging für mich?",
+    "a": "<p>Wenn du viel Werbung schaltest, einen Shop betreibst oder Wert auf schnelle Seiten und Datenkontrolle legst: meistens ja. Für kleine Websites mit wenig Traffic reicht oft ein sauberes Setup im Browser. Ein Server-Container kostet je nach Hoster und Traffic meist einen kleinen monatlichen Betrag.</p>"
+   },
+   {
+    "q": "Kannst du mein bestehendes Setup prüfen?",
+    "a": "<p>Ja, das ist oft der beste Start. Ich schaue mir GA4, den Tag Manager und dein Consent-Banner an und sage dir, welche Daten fehlen, doppelt sind oder ohne Einwilligung fließen.</p>"
+   }
+  ]
+ }
 }

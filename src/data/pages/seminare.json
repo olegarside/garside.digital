@@ -2,7 +2,7 @@
  "slug": "/seminare/",
  "pageId": "691",
  "meta": {
-  "title": "Online Marketing Schulungen & Seminare 🎓 Praxisnah & individuell für KMUs & Agenturen",
+  "title": "SEO & Analytics Seminare für Teams | Ole Garside",
   "description": "Lerne SEO & Google Analytics in praxisnahen Seminaren ✓ individuell auf dein Team zugeschnitten. Online Marketing Schulungen mit 15 Jahren Erfahrung. Jetzt Seminar anfragen!",
   "ogType": "article"
  },
@@ -130,7 +130,7 @@
    },
    {
     "title": "Dashboards & Datenanalyse",
-    "html": "<p>Zum Abschluss des Seminars geht es darum, Daten verständlich zu machen: Wir erstellen Dashboards in Looker Studio, nutzen explorative Analysen in GA4 und werfen einen Blick auf Machine-Learning-basierte Insights. Ziel ist es, Daten nicht nur zu sammeln, sondern sie in konkrete Handlungsempfehlungen zu übersetzen. Hilfreich sind hier die <a href=\"https://cloud.google.com/looker/docs/studio?hl=de\" rel=\"noopener\" target=\"_blank\">Looker Studio Dokumentation</a> sowie die <a href=\"https://support.google.com/analytics#topic=14090456\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 Hilfe</a>.</p>"
+    "html": "<p>Zum Abschluss des Seminars geht es darum, Daten verständlich zu machen: Wir erstellen Dashboards in Data Studio, nutzen explorative Analysen in GA4 und werfen einen Blick auf Machine-Learning-basierte Insights. Ziel ist es, Daten nicht nur zu sammeln, sondern sie in konkrete Handlungsempfehlungen zu übersetzen. Hilfreich sind hier die <a href=\"https://docs.cloud.google.com/data-studio/welcome?hl=de\" rel=\"noopener\" target=\"_blank\">Data Studio Dokumentation</a> sowie die <a href=\"https://support.google.com/analytics#topic=14090456\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 Hilfe</a>.</p>"
    }
   ],
   "cta": "Jetzt Seminar anfragen!",
@@ -211,5 +211,26 @@
   "eyebrow": "Rezensionen meiner Kunden",
   "heading": "Zufriedene Kunden seit 2020"
  },
- "mirror": true
+ "mirror": true,
+ "faq": {
+  "heading": "Fragen zu den Seminaren",
+  "items": [
+   {
+    "q": "Finden die Seminare online oder vor Ort statt?",
+    "a": "<p>Beides ist möglich. Online-Seminare laufen per Videocall mit geteiltem Bildschirm und Übungen. Workshops vor Ort sprechen wir individuell ab.</p>"
+   },
+   {
+    "q": "Für wen sind die Seminare gedacht?",
+    "a": "<p>Für Marketing-Teams, Agenturen, Selbstständige und alle, die SEO und Web Analytics selbst verstehen wollen. Ich passe das Niveau an euren Kenntnisstand an, von Grundlagen bis Profi-Themen.</p>"
+   },
+   {
+    "q": "Arbeiten wir mit unseren eigenen Daten?",
+    "a": "<p>Sehr gern. Am meisten lernst du an deiner eigenen Website und deinem eigenen Analytics-Konto. Wenn das nicht geht, nutze ich realistische Beispiele.</p>"
+   },
+   {
+    "q": "Bekommen wir Unterlagen?",
+    "a": "<p>Ja. Du bekommst die Folien, Checklisten und eine Zusammenfassung der wichtigsten Punkte. Für Rückfragen nach dem Seminar bin ich weiter für dich da.</p>"
+   }
+  ]
+ }
 }
