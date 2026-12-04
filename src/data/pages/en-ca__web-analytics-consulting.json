@@ -18,7 +18,7 @@
    "your checkout"
   ],
   "after": "doing?",
-  "text": "<p>Understand your visitors, fix broken tracking and get more out of your data, with hands-on analytics consulting tailored to your project.</p>",
+  "text": "<p>Get to know your visitors, fix broken tracking and get more out of your data, with hands-on analytics consulting that fits your project.</p>",
   "badges": [
    {
     "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
@@ -65,7 +65,7 @@
    },
    {
     "title": "Dashboards & reporting",
-    "text": "Custom Looker Studio reports, automated and easy to read",
+    "text": "Custom Data Studio reports, automated and easy to read",
     "href": null,
     "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
     "button": "Request a quote",
@@ -75,12 +75,12 @@
  },
  "industries": {
   "eyebrow": "Analytics projects across many industries",
-  "heading": "Where I have worked"
+  "heading": "Industries I’ve worked in"
  },
  "why": {
   "eyebrow": "Understand first, then spend",
   "heading": "Why professional analytics consulting pays off",
-  "text": "<p>Without clean tracking, your marketing flies blind. I help you get the full value out of your data: privacy-friendly, easy to understand and built around your goals.</p>",
+  "text": "<p>Without clean tracking, you’re flying blind. I help you get the full value out of your data in a way that respects privacy, is easy to understand and is built around your goals.</p>",
   "items": [
    {
     "title": "Tracking that actually works",
@@ -92,11 +92,11 @@
    },
    {
     "title": "Data you can actually read",
-    "text": "No endless spreadsheets: you get reports that help you decide, visual, compact and to the point."
+    "text": "No endless spreadsheets. You get visual, compact reports that help you make decisions."
    },
    {
     "title": "Support when you need it",
-    "text": "Project, audit or a quick fix: as a freelancer I am flexible to book and easy to reach, in Pacific Time."
+    "text": "Whether it’s a project, an audit or a quick fix, I’m easy to book and easy to reach, on Pacific Time."
    }
   ],
   "cta": "Tracking problems? Get in touch!",
@@ -109,27 +109,27 @@
   "items": [
    {
     "title": "Google Tag Manager setup & optimization",
-    "html": "<p>I set up Google Tag Manager so your tracking is modular, scalable and respects consent. That means custom triggers, variables and tags that fit your CMS or shop system, a clean data layer and <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode\" rel=\"noopener\" target=\"_blank\">Consent Mode v2</a> from day one. Events, scroll tracking or custom parameters: you get a tracking architecture your team can maintain.</p>"
+    "html": "<p>I set up Google Tag Manager so your tracking is modular, scalable and respects consent. That means custom triggers, variables and tags that fit your CMS or shop system, a clean data layer and <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode\" rel=\"noopener\" target=\"_blank\">Consent Mode v2</a> from day one. Whether it’s events, scroll tracking or custom parameters, you get a setup your team can actually maintain.</p>"
    },
    {
     "title": "Google Analytics 4 setup",
-    "html": "<p>From the first configuration to cleaning up an existing property: custom events, key events (conversions), channel groupings, internal traffic filters and the right integrations. The goal is a GA4 setup that matches your business goals, delivers reliable data and is clearly documented.</p>"
+    "html": "<p>From a brand-new property to cleaning up an existing one, I cover custom events, key events (conversions), channel groupings, internal traffic filters and the right integrations. The goal is a GA4 setup that matches your business goals, delivers reliable data and is clearly documented.</p>"
    },
    {
     "title": "Server-side tagging & first-party tracking",
-    "html": "<p>With a server-side Google Tag Manager container, data goes to your own subdomain first (for example data.yourdomain.ca) and you decide what is passed on to Google and other tools. That means fewer blocked hits, longer-lasting first-party cookies, less JavaScript in the browser and more control over personal data. I set up the tagging server (Stape, Google Cloud or your own hosting), the first-party domain, GA4 and the consent logic, and document everything.</p>"
+    "html": "<p>With a server-side Google Tag Manager container, data goes to your own subdomain first (for example data.yourdomain.ca) and you decide what’s passed on to Google and other tools. That means fewer blocked hits, longer-lasting first-party cookies, less JavaScript in the browser and more control over personal data. I set up the tagging server (Stape, Google Cloud or your own hosting), the first-party domain, GA4 and the consent logic, and document everything.</p>"
    },
    {
     "title": "E-commerce tracking with GA4",
-    "html": "<p>Running an online store? Then accurate e-commerce tracking is a must. I implement the GA4 e-commerce events, from product views and add-to-cart to checkout and purchase, tailored to your platform (Shopify, WooCommerce, Shopware and others). You get reliable data on products and funnels to improve your conversion rate.</p>"
+    "html": "<p>Running an online store? Then accurate e-commerce tracking is a must-have. I implement the GA4 e-commerce events, from product views and add-to-cart to checkout and purchase, tailored to your platform (Shopify, WooCommerce, Shopware and others). You get reliable data on products and funnels to improve your conversion rate.</p>"
    },
    {
     "title": "Cookie consent: PIPEDA, Law 25 and GDPR",
     "html": "<p>Canadian privacy law expects meaningful consent, and Quebec’s Law 25 requires that tracking which can identify or profile people is off by default. I integrate your consent banner (Usercentrics, OneTrust, Cookiebot or a lean custom banner) so tags only fire after opt-in, and connect it to <a href=\"https://developers.google.com/tag-platform/security/concepts/consent-mode\" rel=\"noopener\" target=\"_blank\">Google Consent Mode v2</a>. If you also have visitors from Europe, the same setup covers the GDPR. I handle the technical side; the legal assessment stays with your privacy advisor.</p>"
    },
    {
-    "title": "Dashboards with Looker Studio",
-    "html": "<p>Data only helps if people use it. I build dashboards in Looker Studio that answer your team’s actual questions, pull in GA4, Search Console and ad data, and update themselves. Clear, compact and easy to share.</p>"
+    "title": "Dashboards with Data Studio",
+    "html": "<p>Data only helps if people actually use it. I build dashboards in Data Studio (formerly Looker Studio) that answer your team’s actual questions, pull in GA4, Search Console and ad data, and update themselves. Clear, compact and easy to share.</p>"
    }
   ],
   "cta": "Book your tracking setup",
@@ -138,7 +138,7 @@
  "process": {
   "eyebrow": "A clear process",
   "heading": "How your tracking project works",
-  "text": "<p>Every website and every business is different, so my consulting is always tailored. I guide you step by step: from reviewing your current setup to the technical implementation to explaining your data in plain language. Whether it is a one-off project or ongoing support, you get a clear process and a single point of contact.</p>",
+  "text": "<p>Every business is different, so my work is always tailored to yours. I’ll walk you through each step, from reviewing your current setup to the technical implementation to explaining your data in plain language. Whether it’s a one-off project or ongoing support, you get a clear process and one point of contact.</p>",
   "image": "/img/illustrationen/beratung-handschlag.svg",
   "steps": [
    {
@@ -164,16 +164,16 @@
  "pricing": {
   "eyebrow": "No buzzwords, no fine print",
   "heading": "Rates for analytics consulting and tracking setups",
-  "text": "<p>You only pay for what you need: fair, flexible and no subscriptions. All prices in Canadian dollars, plus GST/PST.</p>",
+  "text": "<p>You only pay for what you need. Fair, flexible and no subscriptions. All prices in Canadian dollars, plus GST/PST.</p>",
   "plans": [
    {
     "name": "Analytics consulting",
     "features": [
-     "Help with any tracking question",
+     "Answers to any tracking question",
      "Audit of existing setups (GA4, GTM, consent)",
      "Fixing errors and data gaps",
      "Advice on tools and integrations",
-     "Flexible to book, also at short notice"
+     "Available on short notice"
     ],
     "prefix": "CA$",
     "price": "155",
@@ -185,7 +185,7 @@
      "GA4 and Google Tag Manager setup",
      "Events, key events and data layer",
      "Consent Mode v2 and banner integration",
-     "Looker Studio dashboard (basic)",
+     "Data Studio dashboard (basic)",
      "Documentation and handover call"
     ],
     "prefix": "from CA$",
@@ -210,8 +210,8 @@
  "contact": {
   "eyebrow": "Straightforward, personal, honest",
   "heading": "Ready for better data?",
-  "html": "<p>Need help setting up or fixing your tracking? GA4, Tag Manager, server-side tagging or consent management: I help you build analytics that are clean and built to last. And if you also need someone to keep an eye on <a href=\"/en-ca/seo-consulting/\">SEO</a>, you get that too. Tell me briefly what it is about and I will get back to you with an honest assessment.</p>",
-  "about": "<p>I am Ole, a freelance consultant focused on Google Analytics 4, server-side tagging and sustainable SEO. No buzzword bingo: whether as a sparring partner or an extension of your team, you get exactly the support your project needs.</p>",
+  "html": "<p>Need help setting up or fixing your tracking? From GA4 and Tag Manager to server-side tagging and consent management, I’ll help you build analytics that are clean and built to last. And if you also need someone to keep an eye on <a href=\"/en-ca/seo-consulting/\">SEO</a>, you get that too. Drop me a quick note about your project and I’ll get back to you with an honest assessment.</p>",
+  "about": "<p>I’m Ole, a freelance consultant focused on Google Analytics 4, server-side tagging and sustainable SEO. No buzzword bingo. Whether you need a sounding board or an extension of your team, you get exactly the support your project needs.</p>",
   "services": [
    "Analytics consulting",
    "GA4 & GTM setup",
@@ -233,7 +233,7 @@
     "a": "<p>In most cases, yes. PIPEDA requires meaningful consent for collecting personal information, and Quebec’s Law 25 requires that tracking which can identify, locate or profile visitors is off until they opt in. A consent banner with Google Consent Mode v2 is the safe default. I set this up technically; please have your privacy advisor confirm the legal side.</p>"
    },
    {
-    "q": "Basic or advanced Consent Mode: what is the difference?",
+    "q": "Basic or advanced Consent Mode: what’s the difference?",
     "a": "<p>In basic mode, Google tags only load after consent. In advanced mode, cookieless pings are sent to Google before consent so GA4 can model the missing data. Advanced gives you more data but is harder to justify under strict opt-in rules.</p>"
    },
    {
