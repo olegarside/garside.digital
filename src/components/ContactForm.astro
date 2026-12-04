@@ -1,6 +1,6 @@
 ---
 // Contact form. Class names mirror the old Elementor form on purpose: the GTM container
-// (form_view, form_start, generate_lead) listens to .elementor-form and .elementor-message-success.
+// (form_view, form_start) listens to .elementor-form; generate_lead is pushed to the dataLayer on success (src/scripts/form.ts).
 import { turnstileSitekey } from '../data/site';
 interface Props { services: string[]; name?: string; button?: string; page?: string }
 const { services, name = 'Kontakt', button = 'Anfrage senden', page = '' } = Astro.props;
@@ -11,20 +11,31 @@ const uid = Math.random().toString(36).slice(2, 8);
     <input type="hidden" name="form_name" value={name} />
     <input type="hidden" name="page" value={page} />
     <div class="hp" aria-hidden="true"><label>Firma <input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
-    <label class="sr-only" for={`n-${uid}`}>Name</label>
-    <input id={`n-${uid}`} type="text" name="name" placeholder="Name" autocomplete="name" required maxlength="200" />
-    <label class="sr-only" for={`e-${uid}`}>E-Mail</label>
-    <input id={`e-${uid}`} type="email" name="email" placeholder="Email" autocomplete="email" required maxlength="200" />
-    <label class="sr-only" for={`w-${uid}`}>Website</label>
-    <input id={`w-${uid}`} type="text" name="website" placeholder="Website" autocomplete="url" required maxlength="300" />
+    <div class="field">
+      <label for={`n-${uid}`}>Name <span class="req" aria-hidden="true">*</span></label>
+      <input id={`n-${uid}`} type="text" name="name" autocomplete="name" required maxlength="200" aria-describedby={`n-${uid}-err`} />
+      <p class="err" id={`n-${uid}-err`}></p>
+    </div>
+    <div class="field">
+      <label for={`e-${uid}`}>E-Mail <span class="req" aria-hidden="true">*</span></label>
+      <input id={`e-${uid}`} type="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" aria-describedby={`e-${uid}-err`} />
+      <p class="err" id={`e-${uid}-err`}></p>
+    </div>
+    <div class="field">
+      <label for={`w-${uid}`}>Website <span class="opt">(optional)</span></label>
+      <input id={`w-${uid}`} type="text" name="website" autocomplete="url" inputmode="url" maxlength="300" placeholder="beispiel.de" />
+    </div>
     <fieldset>
-      <legend class="sr-only">Services</legend>
+      <legend>Worum geht's?</legend>
       {services.map((s) => <label class="cb"><input type="checkbox" name="services" value={s} /> {s}</label>)}
     </fieldset>
-    <label class="sr-only" for={`m-${uid}`}>Nachricht</label>
-    <textarea id={`m-${uid}`} name="message" rows="4" placeholder="Wie kann ich dir helfen?" maxlength="5000"></textarea>
+    <div class="field">
+      <label for={`m-${uid}`}>Nachricht</label>
+      <textarea id={`m-${uid}`} name="message" rows="4" placeholder="Wie kann ich dir helfen?" maxlength="5000"></textarea>
+    </div>
     <div class="ts"></div>
     <button type="submit" class="btn white">{button}</button>
+    <p class="trust">Unverbindliche Anfrage · Antwort innerhalb von 1–2 Werktagen</p>
     <p class="note">Mit dem Absenden werden deine Angaben zur Bearbeitung der Anfrage verwendet. Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
     <div class="msg" role="status" aria-live="polite"></div>
   </form>
@@ -41,15 +52,24 @@ const uid = Math.random().toString(36).slice(2, 8);
   textarea { resize: vertical; min-height: 120px; }
   input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
   input:focus-visible, textarea:focus-visible { outline: 3px solid var(--white); outline-offset: 2px; }
-  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; }
+  .field { display: flex; flex-direction: column; gap: var(--space-2); }
+  .field > label, legend { color: var(--white); font-weight: 600; font-size: 1rem; padding: 0; }
+  .req, .opt { font-weight: 400; color: rgba(255, 255, 255, .85); }
+  .err { margin: 0; color: var(--white); font-size: var(--fs-small); font-weight: 600; }
+  .err:empty { display: none; }
+  .err::before { content: '⚠ '; }
+  fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+  legend { margin-bottom: var(--space-2); }
   .cb { color: var(--white); font-size: 1rem; display: flex; align-items: center; gap: var(--space-3); min-height: 36px; cursor: pointer; }
   .cb input { width: 18px; height: 18px; accent-color: var(--pink); flex: none; }
   .btn { align-self: flex-start; }
   .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .trust { color: var(--white); font-size: var(--fs-small); font-weight: 600; margin: calc(var(--space-2) * -1) 0 0; }
   .note { color: rgba(255, 255, 255, .85); font-size: var(--fs-small); line-height: 1.6; margin: 0; }
   .note a { color: var(--white); text-decoration: underline; }
   .ts:empty { display: none; }
   .msg:empty { display: none; }
+  .msg a { color: inherit; text-decoration: underline; }
   .msg { border-radius: 8px; padding: var(--space-3) var(--space-4); line-height: 1.6; background: var(--surface); }
   .msg:global(.elementor-message-success) { color: light-dark(#0a7a3d, #6fe3a0); }
   .msg:global(.elementor-message-danger) { color: light-dark(#b00020, #ff8a9a); }
