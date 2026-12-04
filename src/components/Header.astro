@@ -21,7 +21,7 @@ const path = Astro.url.pathname;
         <ul>
           {nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
         </ul>
-        <a href="/kontakt/" id="kontakt-button" class="btn small elementor-button pulse">Kostenlose Analyse</a>
+        <a href="/kontakt/" id="kontakt-button" class="btn small elementor-button">Kostenlose Analyse</a>
       </nav>
       <ThemeToggle />
     </div>

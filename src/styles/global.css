@@ -92,8 +92,12 @@
 }
 
 @layer base {
+  /* The canvas behind the page (Safari's overscroll and the area under its bottom toolbar) shows the footer
+     gradient instead of a plain strip; the page itself sits on --bg. */
+  html { background: var(--grad); }
   body {
     margin: 0;
+    min-height: 100vh;
     background: var(--bg);
     color: var(--text);
     font: 400 var(--fs-body)/var(--lh-body) var(--font-body);
@@ -131,6 +135,9 @@
   .split.reverse > :first-child { order: 2; }
   /* Card grids size themselves: as many columns as fit, no breakpoints needed. */
   .auto-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--min, 260px)), 1fr)); gap: var(--gap); }
+  /* Like .auto-grid, but a last row with fewer items is centred (3 cards on a tablet: 2 + 1 in the middle). */
+  .flex-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }
+  .flex-grid > * { flex: 1 1 min(100%, var(--min, 260px)); max-width: var(--max, 420px); }
   @media (max-width: 900px) {
     .split { grid-template-columns: 1fr; }
     .split.reverse > :first-child { order: 0; }
@@ -178,8 +185,6 @@
     .btn:hover { color: var(--white); background: var(--btn-bg-hover); transform: translateY(-2px); }
     .btn.white:hover, .btn.dark:hover { background: var(--btn-bg); color: var(--white); }
   }
-  .btn.pulse { animation: pulse 2.4s ease-in-out infinite; }
-  @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
 
   /* Wave separators between sections: one SVG path used as a mask, coloured via --wave. */
   .wave { position: absolute; left: 0; width: 100%; height: clamp(36px, 23px + 3.3vw, 70px); pointer-events: none; z-index: 1; background: var(--wave, var(--bg));
@@ -267,15 +272,17 @@
      adds the classes). Browsers with scroll-driven animations run them in CSS, tied to the scroll position;
      the others get the IntersectionObserver fallback (.in). */
   .anim { transition-delay: var(--d, 0ms); }
-  .anim.up { --from: translateY(50px); }
-  .anim.left { --from: translateX(-60px); }
-  .anim.right { --from: translateX(60px); }
-  @media (max-width: 900px) { .anim.left, .anim.right { --from: translateY(40px); } }
+  /* One motion for every entrance: 32px slide + fade; sideways only for the two columns of a split on wide screens. */
+  .anim.up { --from: translateY(32px); }
+  .anim.left { --from: translateX(-40px); }
+  .anim.right { --from: translateX(40px); }
+  @media (max-width: 900px) { .anim.left, .anim.right { --from: translateY(32px); } }
   @supports (animation-timeline: view()) {
-    .anim { animation: reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    .anim { animation: reveal linear backwards; animation-timeline: view(); animation-range: entry 0% entry 200px; }
+    /* Fixed 200px instead of a percentage: a tall text column would otherwise stay half transparent while being read. */
   }
   @supports not (animation-timeline: view()) {
-    .anim { opacity: 0; transform: var(--from); transition: opacity .7s ease, transform .9s cubic-bezier(.2, .7, .3, 1); }
+    .anim { opacity: 0; transform: var(--from); transition: opacity .6s ease, transform .6s cubic-bezier(.2, .7, .3, 1); }
     .anim.in { opacity: 1; transform: none; }
   }
   @keyframes reveal { from { opacity: 0; transform: var(--from); } }

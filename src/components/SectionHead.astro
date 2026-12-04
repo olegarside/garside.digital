@@ -5,6 +5,8 @@
 interface Props { eyebrow: string; heading: string; center?: boolean; pink?: boolean; href?: string | null; level?: 'h1' | 'h2'; white?: boolean }
 const { eyebrow, heading, center = false, pink = false, href, level = 'h2', white = false } = Astro.props;
 const E = level;
+// Keep a dash on the line of the word before it, so no line starts with "– ich freue mich …".
+const title = heading.replace(/ ([-–—]) /g, '\u00a0$1 ');
 ---
 <div class:list={['section-head', { center }]}>
   {pink ? (
@@ -15,7 +17,7 @@ const E = level;
   ) : (
     <E class="heading">
       <span class:list={['eyebrow', { white }]}>{href ? <a href={href}>{eyebrow}</a> : eyebrow}</span>{' '}
-      <span class="title" set:html={heading} />
+      <span class="title" set:html={title} />
     </E>
   )}
   <slot />

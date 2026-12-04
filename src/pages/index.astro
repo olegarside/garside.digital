@@ -79,7 +79,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
           <a href="https://de.ryte.com/lp/expert/" target="_blank" rel="noopener"><Img src="/img/2024/01/ryte-expert-badge-1.png" alt="Ryte Expert Badge" width={221} /></a>
           <a href="https://www.q-deutschland.de/" target="_blank" rel="noopener"><Img src="/img/2024/01/ServiceQualitaet-Deutschland.jpg" alt="ServiceQualität Deutschland" width={55} /></a>
         </div>
-        <p class="center"><a class="btn elementor-button" href="#kontakt">Angebot anfragen</a></p>
+        <p><a class="btn elementor-button" href="#kontakt">Angebot anfragen</a></p>
       </div>
     </div>
   </section>
@@ -188,7 +188,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
       <SectionHead eyebrow="Freiberufliche SEO & Analytics Beratung" heading="So viel kostet der Spaß" center>
         <p class="lead">Ich bin großer Fan von Transparenz. Deshalb findest du hier meine Preise. Du zahlst nur für das, was du brauchst. Keine versteckten Kosten oder Konditionen. Ich verkaufe ja keine Jamba Sparabos.</p>
       </SectionHead>
-      <div class="tables auto-grid">
+      <div class="tables flex-grid">
         {prices.map((p) => (
           <article class:list={['table', { featured: p.ribbon }]}>
             {p.ribbon && <span class="ribbon">{p.ribbon}</span>}
@@ -239,7 +239,9 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   /* Phones: the scene is a banner on top (rocket in the clouds), the headline follows on the page background. */
   @media (max-width: 767px) {
     .home-hero { min-height: 0; padding: 0; }
-    .rocket-wrap { order: -1; margin-top: 88px; }
+    /* Scene enlarged and anchored to the bottom, so the planet moves out from under the menu button. */
+    .home-hero :global(.scene) { width: 170%; left: -35%; top: calc(260px - 170vw * 1080 / 1920); } /* scene bottom = rocket bottom (120 + 140px) */
+    .rocket-wrap { order: -1; margin-top: 120px; }
     .rocket { height: 140px; }
     .home-hero .head { padding: 0 var(--gutter); margin: var(--space-6) 0 0; }
     .home-hero h1 { color: var(--text); font-size: var(--fs-h2); line-height: 1.3; }
@@ -248,12 +250,8 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .about .split { grid-template-columns: 5fr 7fr; }
   .portrait { position: relative; max-width: 470px; }
   .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
-  /* Experience badge: a plain circle with a CSS ripple. */
-  .badge { position: absolute; left: 2%; top: 8%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); animation: ripple 2.4s ease-out infinite; }
-  @keyframes ripple {
-    0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pink) 55%, transparent); }
-    45%, 100% { box-shadow: 0 0 0 34px color-mix(in srgb, var(--pink) 0%, transparent); }
-  }
+  /* Experience badge: a plain circle, no animation (calmer). */
+  .badge { position: absolute; left: 2%; top: 8%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); }
   /* Certificates carry their own backgrounds, so they read the same in light and dark mode. */
   .about .badges { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin: var(--space-6) 0 var(--space-7); }
   .about .badges > :global(*) { min-width: 0; }
@@ -262,7 +260,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .services { padding-top: var(--space-section-tight); }
   .grid4 { --min: 240px; }
   .svc { background: var(--light); border-radius: var(--radius); padding: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); color: var(--text); transition: transform .25s, box-shadow .25s; }
-  @media (hover: hover) { .svc:hover { color: var(--text); transform: translateY(-6px); box-shadow: var(--shadow); } }
+  @media (hover: hover) { .svc:hover { color: var(--text); transform: translateY(-4px); box-shadow: var(--shadow); } }
   .svc .mask-icon { --size: 50px; margin-bottom: var(--space-5); }
   .svc h3 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
 
@@ -270,7 +268,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .reporting .checks { margin-top: var(--space-6); }
 
   .sub-lg { font: 500 var(--fs-lead)/1.75 var(--font-body); color: var(--primary-text); }
-  .points { --min: 220px; gap: var(--space-6) var(--gap); margin-top: var(--space-6); }
+  .points { --min: 260px; gap: var(--space-6) var(--gap); margin-top: var(--space-6); }
   .points .mask-icon { --size: 56px; margin-bottom: var(--space-4); }
 
   .cta .title { color: var(--white); margin-bottom: var(--space-6); }
@@ -279,7 +277,8 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .c3 { left: 18%; top: 66%; }
 
   .prices { padding-block: var(--space-section-wave) calc(var(--space-section-wave) + 4rem); background: var(--rocket) right bottom / clamp(160px, 100px + 18vw, 380px) auto no-repeat, var(--light); }
-  .tables { --min: 260px; gap: var(--space-5); max-width: 1000px; margin: 0 auto; align-items: center; }
+  .tables { gap: var(--space-5); max-width: 1000px; margin: 0 auto; align-items: center; }
+  .tables { --max: 340px; }
   .table { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--radius); text-align: center; padding-bottom: var(--space-6); box-shadow: var(--shadow); }
   .table.featured { padding-bottom: var(--space-7); }
   .table header { background: var(--primary); color: var(--white); padding: var(--space-5) var(--space-5) var(--space-4); }
@@ -297,5 +296,16 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   @media (max-width: 900px) {
     .about .split { grid-template-columns: 1fr; }
     .portrait { margin: 0 auto; width: min(100%, 420px); }
+    /* The rocket artwork has a white cloud: it only fits beside the tables, not below them. */
+    .prices { background: var(--light); padding-bottom: var(--space-section-wave); }
+  }
+  @media (max-width: 767px) {
+    .about { padding-top: var(--space-6); }
+    /* Shapes move to the edges so they never sit behind the heading or the button. */
+    .cta .shape { --size: 52px; }
+    .cta .shape.dot { --size: 22px; }
+    .c1 { left: -14px; top: 22%; }
+    .c2 { right: -8px; top: 16%; }
+    .c3 { left: auto; right: 12%; top: auto; bottom: 22%; }
   }
 </style>

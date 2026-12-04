@@ -29,7 +29,12 @@ const { contact, page } = Astro.props;
   .me { display: grid; grid-template-columns: 215px 1fr; gap: var(--space-6); align-items: center; }
   .me :global(img) { width: 100%; aspect-ratio: 1; height: auto; border-radius: 50%; object-fit: cover; }
   @container (width < 560px) { .me { grid-template-columns: 120px 1fr; gap: var(--space-5); } }
-  @container (width < 380px) { .me { grid-template-columns: 1fr; } .me :global(picture) { width: 140px; } }
+  /* Narrow column: the text flows around a small round photo instead of leaving empty space beside it. */
+  @container (width < 380px) {
+    .me { display: block; }
+    .me :global(picture), .me > :global(img) { float: left; width: 104px; margin: 4px var(--space-4) var(--space-2) 0; shape-outside: circle(50%); shape-margin: 10px; }
+    .me::after { content: ''; display: block; clear: both; }
+  }
   .right { position: relative; }
   .lady { position: absolute; right: -95px; bottom: -10px; width: 110px; z-index: 3; }
   @media (max-width: 1366px) { .lady { display: none; } }

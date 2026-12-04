@@ -6,7 +6,7 @@ const { cards } = Astro.props;
 <section class="section cards-sec">
   <div class="wrap">
     <SectionHead eyebrow={cards.eyebrow} heading={cards.heading} center />
-    <div class="cards auto-grid">
+    <div class="cards flex-grid">
       {cards.items.map((c: any) => (
         <article class="card">
           <div class="icon" aria-hidden="true"><img src={c.icon} alt="" width="56" height="56" loading="lazy" /></div>

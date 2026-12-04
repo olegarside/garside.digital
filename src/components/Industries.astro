@@ -48,5 +48,7 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   .s2 { right: 3%; top: 120px; }
   .s3 { left: 10%; top: 62%; }
   @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - var(--gap)) / 2); } .industries :global(.shape) { display: none; } }
-  @media (max-width: 767px) { .track { grid-auto-columns: 100%; } .carousel { padding-inline: 44px; } }
+  @media (max-width: 767px) { .carousel { padding-inline: 44px; } }
+  /* Phones in portrait show one industry, phones in landscape keep two. */
+  @media (max-width: 559px) { .track { grid-auto-columns: 100%; } }
 </style>

@@ -31,8 +31,10 @@ const { eyebrow, heading } = Astro.props;
 </section>
 <style>
   .reviews { padding-top: var(--space-section-tight); }
+  /* The track reaches under the arrows with padding, so the card shadow fades out instead of being cut off;
+     the gap is wider than that padding, so the next card never peeks in. */
   .carousel { position: relative; padding-inline: 48px; }
-  .track { list-style: none; margin: 0; padding: var(--space-5) 4px var(--space-6); display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 2 * var(--gap)) / 3); column-gap: var(--gap); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .track { list-style: none; margin: 0 -40px; padding: var(--space-6) 40px 56px; scroll-padding-inline: 40px; display: grid; grid-auto-flow: column; --cg: max(var(--gap), 44px); grid-auto-columns: calc((100% - 2 * var(--cg)) / 3); column-gap: var(--cg); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
   .track::-webkit-scrollbar { display: none; }
   .track li { scroll-snap-align: start; display: flex; }
   figure { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-5); width: 100%; }
@@ -44,6 +46,7 @@ const { eyebrow, heading } = Astro.props;
   .prev, .next { top: calc(50% - 40px); color: var(--text); }
   .prev { left: 0; } .next { right: 0; }
   .prev :global(svg), .next :global(svg) { width: 12px; height: 20px; }
-  @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - var(--gap)) / 2); } }
-  @media (max-width: 767px) { .track { grid-auto-columns: 100%; } .carousel { padding-inline: 40px; } }
+  @media (max-width: 900px) { .track { grid-auto-columns: calc((100% - var(--cg)) / 2); } }
+  @media (max-width: 767px) { .carousel { padding-inline: 40px; } }
+  @media (max-width: 559px) { .track { grid-auto-columns: 100%; } }
 </style>
