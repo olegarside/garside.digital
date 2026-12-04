@@ -188,7 +188,7 @@
       "@type": "ContactPage",
       "@id": "https://garside.digital/kontakt/#webpage",
       "url": "https://garside.digital/kontakt/",
-      "name": "Kontakt - Garside.digital",
+      "name": "Kontakt & kostenlose Erstanalyse | Ole Garside",
       "datePublished": "2025-07-18T17:55:13+02:00",
       "dateModified": "2026-04-12T04:29:10+02:00",
       "isPartOf": {
@@ -962,31 +962,6 @@
       },
       "author": {
        "@id": "https://garside.digital/#person"
-      }
-     },
-     {
-      "@type": "FAQPage",
-      "mainEntity": [
-       {
-        "@type": "Question",
-        "name": "Warum ist Linkbuilding für SEO essenziell?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Backlinks gehören laut Google Search Central zu den zentralen Signalen für Vertrauen und Autorität. Jeder hochwertige Link zeigt Google, dass deine Inhalte relevant und empfehlenswert sind. Richtig eingesetzt, stärkt Linkbuilding also nicht nur dein Ranking, sondern auch deine Markenbekanntheit und Reichweite. Wichtig ist, auf natürliche, thematisch passende Links zu setzen – ohne gekaufte oder automatisierte Netzwerke, die langfristig schaden können. Ein strategischer Linkaufbau ist daher einer der wirkungsvollsten Hebel im SEO."
-        }
-       },
-       {
-        "@type": "Question",
-        "name": "Was macht einen guten von einem schlechten Backlink aus?",
-        "acceptedAnswer": {
-         "@type": "Answer",
-         "text": "Ein guter Link entsteht, weil dein Inhalt echten Mehrwert bietet und von relevanten Websites empfohlen wird. Faktoren wie Themenrelevanz, Autorität der verlinkenden Domain und Platzierung im redaktionellen Umfeld spielen dabei die Hauptrolle. Schlechte Links stammen häufig aus gekauften Netzwerken, irrelevanten Verzeichnissen oder Kommentarspams – und können laut Google’s Spam-Richtlinien sogar zu manuellen Maßnahmen führen. Qualität geht also immer vor Quantität."
-        }
-       }
-      ],
-      "@id": "https://garside.digital/seo-beratung/linkbuilding/#faq",
-      "isPartOf": {
-       "@id": "https://garside.digital/seo-beratung/linkbuilding/#webpage"
       }
      }
     ]

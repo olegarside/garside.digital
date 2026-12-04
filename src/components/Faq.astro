@@ -2,8 +2,13 @@
 import SectionHead from './SectionHead.astro';
 // FAQ block of a service page (field "faq" in src/data/pages/<slug>.json).
 // The same questions go into the page's JSON-LD as FAQPage (see ServicePage.astro).
-interface Props { faq: { eyebrow?: string; heading: string; items: { q: string; a: string }[] } }
-const { faq } = Astro.props;
+interface Props {
+  faq: { eyebrow?: string; heading: string; items: { q: string; a: string }[] };
+  /** ISO date of the page's last content change: shown below the questions ("Stand"), same as dateModified. */
+  updated?: string;
+}
+const { faq, updated } = Astro.props;
+const updatedText = updated && new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Berlin' });
 ---
 <section class="section faq" aria-label={faq.heading}>
   <div class="wrap narrow">
@@ -16,6 +21,7 @@ const { faq } = Astro.props;
         </details>
       ))}
     </div>
+    {updated && <p class="updated">Stand dieser Seite: <time datetime={updated}>{updatedText}</time></p>}
   </div>
 </section>
 <style>
@@ -29,5 +35,6 @@ const { faq } = Astro.props;
   details[open] summary::before { content: '–'; color: var(--text); }
   summary h3 { font-size: 1.0625rem; line-height: 1.3; }
   @media (hover: hover) { summary:hover h3 { color: var(--pink-text); } }
+  .updated { margin-top: var(--space-4); font-size: var(--fs-small); color: var(--muted); }
   .body { padding: var(--space-4) var(--space-5) var(--space-5); border-top: 1px solid var(--line); }
 </style>

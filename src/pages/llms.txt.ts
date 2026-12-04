@@ -40,6 +40,8 @@ export const GET: APIRoute = () => {
     `${person.name}: ${person.jobTitle ?? ''}. Arbeitet remote für Kunden in Deutschland, Österreich und der Schweiz, auf Deutsch und Englisch.`,
     person.knowsAbout ? `Schwerpunkte: ${person.knowsAbout.join(', ')}.` : '',
     '',
+    'Jede Seite gibt es auch als Markdown: an die URL `index.md` anhängen oder mit dem Header `Accept: text/markdown` abrufen.',
+    '',
     '## Leistungen',
     '',
     ...services.map(lines),

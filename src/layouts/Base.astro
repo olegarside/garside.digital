@@ -10,6 +10,7 @@ import schemaData from '../data/schema.json';
 import { gtmId, noindex, sgtmUrl, trackingOn } from '../data/site';
 import { consentMaxAgeDays, consentStorageKey, consentVersion } from '../data/consent';
 import ConsentManager from '../components/ConsentManager.astro';
+import { lastmod } from '../lib/lastmod.mjs';
 
 interface Props {
   title: string;
@@ -24,7 +25,15 @@ const { title, description, ogType = 'website', preload, schema: extraSchema = [
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
 const ogImage = new URL('/img/og-image.jpg', Astro.site).href;
-const pageSchema = (schemaData.pages as Record<string, object[]>)[path] ?? [];
+// dateModified of the page's WebPage node = last Git change of its content (see src/lib/lastmod.mjs).
+const modified = lastmod(path);
+const pageSchema = ((schemaData.pages as Record<string, any[]>)[path] ?? []).map((block) => {
+  if (!modified) return block;
+  const date = (n: any) => (n['@id'] === `${canonical}#webpage` ? { ...n, dateModified: modified } : n);
+  return block['@graph'] ? { ...block, '@graph': block['@graph'].map(date) } : date(block);
+});
+/** Markdown version of the page for AI agents (built by scripts/markdown.mjs, served on Accept: text/markdown). */
+const markdownHref = path === '/404/' ? null : `${path}index.md`;
 const schema = [schemaData.global, ...pageSchema, ...extraSchema];
 const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtmId}`;
 ---
@@ -53,6 +62,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    {markdownHref && <link rel="alternate" type="text/markdown" href={markdownHref} />}
     <link rel="preload" href={jostLatin} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin />
     {preload && <link rel="preload" href={preload} as="image" fetchpriority="high" />}
