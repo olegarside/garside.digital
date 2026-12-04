@@ -73,6 +73,8 @@
     --space-section: clamp(4rem, 2.7rem + 5.333vw, 7.5rem);                /* 64 → 120 */
     --space-section-wave: clamp(5.5rem, 3.893rem + 6.476vw, 9.75rem);      /* 88 → 156: sections with waves */
     --space-section-tight: clamp(2.5rem, 1.571rem + 3.81vw, 5rem);        /* 40 → 80 */
+    /* Desktop hero: a bit shorter than the screen, so the next section peeks in and invites scrolling. */
+    --hero-h: clamp(600px, 85svh, 940px);
 
     --wrap: 1200px;
     --gutter: clamp(1.25rem, 1.1rem + .6vw, 1.5rem);                        /* 20 → 24: side margin */
