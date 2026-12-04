@@ -42,7 +42,7 @@ document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
     slides.forEach((_, i) => {
       const b = document.createElement('button');
       b.type = 'button';
-      b.setAttribute('aria-label', `Zu Element ${i + 1}`);
+      b.setAttribute('aria-label', `${root.dataset.goto ?? 'Zu Element'} ${i + 1}`);
       b.addEventListener('click', () => track.scrollTo({ left: i * step(), behavior: 'smooth' }));
       dots.append(b);
     });

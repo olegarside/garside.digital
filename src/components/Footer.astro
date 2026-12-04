@@ -2,8 +2,13 @@
 import Logo from './Logo.astro';
 import Wave from './Wave.astro';
 import { icons } from './Icons';
-import { footerServices, site } from '../data/site';
+import { footerServices, footerServicesEn, site } from '../data/site';
+import { homeOf, langOf, ui } from '../i18n';
 import { bgUrl } from '../lib/images';
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
+const services = lang === 'en' ? footerServicesEn : footerServices;
+const en = lang === 'en';
 const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
 <footer class="site-footer" style={bg ? `--bg-art:url(${bg})` : undefined}>
@@ -11,32 +16,32 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   <div class="wrap">
     <div class="cols">
       <div>
-        <Logo />
-        <p class="about">Ich bin ein Web Analytics Experte und SEO Freelancer mit Fokus auf Transparenz, Genauigkeit und Verständlichkeit.</p>
+        <Logo href={homeOf(lang)} title={t.home} />
+        <p class="about">{t.footerAbout}</p>
         <div class="social">
-          <a href={`mailto:${site.email}`} aria-label="E-Mail" data-track="contact_click"><Fragment set:html={icons.envelope} /></a>
+          <a href={`mailto:${site.email}`} aria-label={t.email} data-track="contact_click"><Fragment set:html={icons.envelope} /></a>
           <a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Fragment set:html={icons.linkedin} /></a>
-          <a href={site.xing} target="_blank" rel="noopener" aria-label="Xing"><Fragment set:html={icons.xing} /></a>
+          {!en && <a href={site.xing} target="_blank" rel="noopener" aria-label="Xing"><Fragment set:html={icons.xing} /></a>}
         </div>
       </div>
       <div>
-        <p class="fh">Dienstleistungen</p>
+        <p class="fh">{t.footerServices}</p>
         <ul class="links">
-          {footerServices.map((s) => <li><a href={s.href}><Fragment set:html={icons.circleDot} />{s.label}</a></li>)}
+          {services.map((s) => <li><a href={s.href}><Fragment set:html={icons.circleDot} />{s.label}</a></li>)}
         </ul>
       </div>
       <div>
-        <p class="fh">Kontakt</p>
+        <p class="fh">{t.footerContact}</p>
         <p><a class="mail" href={`mailto:${site.email}`} data-track="contact_click"><Fragment set:html={icons.envelope} />{site.email}</a></p>
-        <a href="/kontakt/" class="btn elementor-button dark">Kostenlose Analyse</a>
+        <a href={en ? '/en-ca/contact/' : '/kontakt/'} class="btn elementor-button dark">{t.cta}</a>
       </div>
     </div>
     <div class="bottom">
       <span>©{new Date().getFullYear()} – Ole Garside</span>
-      <nav aria-label="Rechtliches">
-        <a href="/impressum/">Impressum</a>
-        <a href="/datenschutz/">Datenschutzerklärung</a>
-        <a href="#cookie-einstellungen" data-consent-open>Cookie-Einstellungen</a>
+      <nav aria-label={t.legalNav}>
+        <a href={en ? '/en-ca/legal-notice/' : '/impressum/'}>{t.imprint}</a>
+        <a href={en ? '/en-ca/privacy/' : '/datenschutz/'}>{t.privacy}</a>
+        <a href={t.cookieHash} data-consent-open>{t.cookies}</a>
       </nav>
     </div>
   </div>

@@ -3,28 +3,32 @@ import shared from '../data/shared.json';
 import Img from './Img.astro';
 import { icons } from './Icons';
 import SectionHead from './SectionHead.astro';
+import { langOf, ui } from '../i18n';
 interface Props { eyebrow: string; heading: string }
 const { eyebrow, heading } = Astro.props;
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
+// English pages show a faithful translation of each review, marked as such; the original stays in shared.json.
 ---
 <section class="section reviews">
   <div class="wrap">
     <SectionHead eyebrow={eyebrow} heading={heading} center />
-    <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label="Kundenstimmen">
-      <button class="prev" type="button" aria-label="Zurück"><Fragment set:html={icons.chevronLeft} /></button>
+    <div class="carousel" data-carousel role="region" aria-roledescription="carousel" aria-label={t.reviews} data-goto={t.goTo}>
+      <button class="prev" type="button" aria-label={t.prev}><Fragment set:html={icons.chevronLeft} /></button>
       <ul class="track">
-        {shared.testimonials.map((t) => (
+        {shared.testimonials.map((r) => (
           <li>
             <figure class="card">
-              <blockquote>{t.text}</blockquote>
+              <blockquote>{lang === 'en' ? r.en.text : r.text}{lang === 'en' && <small class="tr">{t.translated}</small>}</blockquote>
               <figcaption>
-                {t.img && <Img src={t.img} alt={t.name} width={64} sizes="64px" dpr={3} quality={80} />}
-                <span><strong>{t.name}</strong><small>{t.title}</small></span>
+                {r.img && <Img src={r.img} alt={r.name} width={64} sizes="64px" dpr={3} quality={80} />}
+                <span><strong>{r.name}</strong><small>{lang === 'en' ? r.en.title : r.title}</small></span>
               </figcaption>
             </figure>
           </li>
         ))}
       </ul>
-      <button class="next" type="button" aria-label="Weiter"><Fragment set:html={icons.chevronRight} /></button>
+      <button class="next" type="button" aria-label={t.next}><Fragment set:html={icons.chevronRight} /></button>
       <div class="dots"></div>
     </div>
   </div>
@@ -41,6 +45,7 @@ const { eyebrow, heading } = Astro.props;
   .track li { scroll-snap-align: start; display: flex; }
   figure { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-5); width: 100%; }
   blockquote { margin: 0; }
+  .tr { display: block; margin-top: var(--space-2); font-size: var(--fs-small); color: var(--muted); font-style: italic; }
   figcaption { display: flex; align-items: center; gap: var(--space-3); }
   /* The <picture> wrapper is the flex item: without flex: none it shrank next to long titles (oval photos). */
   figcaption :global(picture) { flex: none; width: 64px; height: 64px; }

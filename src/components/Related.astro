@@ -2,8 +2,10 @@
 import schemaData from '../data/schema.json';
 // "Passende Leistungen": contextual links between the service pages, built from the Service nodes in
 // src/data/schema.json (name, description). Gives visitors (and crawlers / AI answer engines) the topic structure in plain links.
+import { t as texts } from '../i18n';
 interface Props { slug: string }
 const { slug } = Astro.props;
+const t = texts(slug);
 const graph = (g: any): any[] => (Array.isArray(g) ? g : [g]).flatMap((x) => x['@graph'] ?? [x]);
 const services = Object.values(schemaData.pages as Record<string, any[]>).flatMap((a) => a.flatMap(graph)).filter((n) => n['@type'] === 'Service');
 // Parent page: its sub pages. Sub page: the parent first, then the sibling pages.
@@ -18,7 +20,7 @@ const related = (children.length ? children : [parent, ...siblings]).filter(Bool
 {related.length > 0 && (
   <nav class="section related" aria-labelledby="related-title">
     <div class="wrap">
-      <h2 id="related-title" class="h">Passende Leistungen</h2>
+      <h2 id="related-title" class="h">{t.related}</h2>
       <ul class="list auto-grid">
         {related.map((s: any) => (
           <li><a href={path(s.url)}><strong>{s.name}</strong><span>{s.description}</span></a></li>

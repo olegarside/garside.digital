@@ -73,7 +73,10 @@
     "publisher": {
      "@id": "https://garside.digital/#organization"
     },
-    "inLanguage": "de"
+    "inLanguage": [
+     "de",
+     "en-CA"
+    ]
    }
   ]
  },
@@ -1332,6 +1335,501 @@
       },
       "author": {
        "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "AboutPage",
+      "@id": "https://garside.digital/en-ca/#webpage",
+      "url": "https://garside.digital/en-ca/",
+      "name": "Freelance SEO & Web Analytics Consultant | Ole Garside",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "about": {
+       "@id": "https://garside.digital/#organization"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/web-analytics-consulting/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/web-analytics-consulting/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/web-analytics-consulting/",
+         "name": "Web Analytics Consulting"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/en-ca/web-analytics-consulting/#service",
+      "name": "Google Analytics & Server-Side Tagging Consulting",
+      "serviceType": "Web analytics consulting",
+      "description": "Setup, review and analysis of Google Analytics 4, Google Tag Manager, server-side tagging and Consent Mode, with Looker Studio dashboards. Reliable data and consent-ready tracking for PIPEDA and Quebec’s Law 25.",
+      "url": "https://garside.digital/en-ca/web-analytics-consulting/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Canada"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "Businesses, agencies and in-house teams"
+      },
+      "availableLanguage": [
+       "en",
+       "de"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (online)",
+       "serviceUrl": "https://garside.digital/en-ca/contact/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "Analytics consulting",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 155,
+         "priceCurrency": "CAD",
+         "unitCode": "HUR",
+         "unitText": "hour",
+         "valueAddedTaxIncluded": false
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "GA4 & GTM setup",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 2500,
+         "priceCurrency": "CAD",
+         "valueAddedTaxIncluded": false
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "Server-side tagging setup",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 3500,
+         "priceCurrency": "CAD",
+         "valueAddedTaxIncluded": false
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/en-ca/seo-consulting/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/en-ca/web-analytics-consulting/#webpage",
+      "url": "https://garside.digital/en-ca/web-analytics-consulting/",
+      "name": "Google Analytics & Server-Side Tagging Consulting",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/web-analytics-consulting/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/en-ca/web-analytics-consulting/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/seo-consulting/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/seo-consulting/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/seo-consulting/",
+         "name": "SEO Consulting"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/en-ca/seo-consulting/#service",
+      "name": "SEO Consulting",
+      "serviceType": "Search engine optimization",
+      "description": "Freelance SEO consulting: keyword research, content strategy, technical SEO and visibility in AI search such as Google’s AI Overviews and ChatGPT.",
+      "url": "https://garside.digital/en-ca/seo-consulting/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Canada"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "Businesses, agencies and in-house teams"
+      },
+      "availableLanguage": [
+       "en",
+       "de"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (online)",
+       "serviceUrl": "https://garside.digital/en-ca/contact/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "SEO consulting",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 155,
+         "priceCurrency": "CAD",
+         "unitCode": "HUR",
+         "unitText": "hour",
+         "valueAddedTaxIncluded": false
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "SEO audit",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 2500,
+         "priceCurrency": "CAD",
+         "valueAddedTaxIncluded": false
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/en-ca/seo-audits/#service"
+       },
+       {
+        "@id": "https://garside.digital/en-ca/web-analytics-consulting/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/en-ca/seo-consulting/#webpage",
+      "url": "https://garside.digital/en-ca/seo-consulting/",
+      "name": "SEO Consulting",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/seo-consulting/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/en-ca/seo-consulting/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/seo-audits/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/seo-audits/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/seo-audits/",
+         "name": "SEO Audits"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "Service",
+      "@id": "https://garside.digital/en-ca/seo-audits/#service",
+      "name": "SEO Audit",
+      "serviceType": "SEO audit",
+      "description": "Thorough SEO audit of your website: technical SEO, indexing, keywords, content, backlinks, competitors and AI visibility, with a prioritized action plan and a call to go through the results.",
+      "url": "https://garside.digital/en-ca/seo-audits/",
+      "provider": {
+       "@id": "https://garside.digital/#organization"
+      },
+      "areaServed": [
+       {
+        "@type": "Country",
+        "name": "Canada"
+       }
+      ],
+      "audience": {
+       "@type": "BusinessAudience",
+       "audienceType": "Businesses, agencies and in-house teams"
+      },
+      "availableLanguage": [
+       "en",
+       "de"
+      ],
+      "availableChannel": {
+       "@type": "ServiceChannel",
+       "name": "Remote (online)",
+       "serviceUrl": "https://garside.digital/en-ca/contact/"
+      },
+      "offers": [
+       {
+        "@type": "Offer",
+        "name": "SEO audit (one-time)",
+        "priceSpecification": {
+         "@type": "PriceSpecification",
+         "minPrice": 2500,
+         "priceCurrency": "CAD",
+         "valueAddedTaxIncluded": false
+        }
+       },
+       {
+        "@type": "Offer",
+        "name": "SEO analysis & consulting",
+        "priceSpecification": {
+         "@type": "UnitPriceSpecification",
+         "price": 155,
+         "priceCurrency": "CAD",
+         "unitCode": "HUR",
+         "unitText": "hour",
+         "valueAddedTaxIncluded": false
+        }
+       }
+      ],
+      "isRelatedTo": [
+       {
+        "@id": "https://garside.digital/en-ca/seo-consulting/#service"
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/en-ca/seo-audits/#webpage",
+      "url": "https://garside.digital/en-ca/seo-audits/",
+      "name": "SEO Audit",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/seo-audits/#breadcrumb"
+      },
+      "mainEntity": {
+       "@id": "https://garside.digital/en-ca/seo-audits/#service"
+      },
+      "author": {
+       "@id": "https://garside.digital/#person"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/contact/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/contact/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/contact/",
+         "name": "Contact"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "ContactPage",
+      "@id": "https://garside.digital/en-ca/contact/#webpage",
+      "url": "https://garside.digital/en-ca/contact/",
+      "name": "Contact & Free Assessment | Ole Garside",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/contact/#breadcrumb"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/privacy/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/privacy/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/privacy/",
+         "name": "Privacy Policy"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/en-ca/privacy/#webpage",
+      "url": "https://garside.digital/en-ca/privacy/",
+      "name": "Privacy Policy | Ole Garside",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/privacy/#breadcrumb"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/legal-notice/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/legal-notice/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/legal-notice/",
+         "name": "Legal Notice"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "WebPage",
+      "@id": "https://garside.digital/en-ca/legal-notice/#webpage",
+      "url": "https://garside.digital/en-ca/legal-notice/",
+      "name": "Legal Notice | Ole Garside",
+      "inLanguage": "en-CA",
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/legal-notice/#breadcrumb"
       }
      }
     ]

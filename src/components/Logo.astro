@@ -1,8 +1,8 @@
 ---
-interface Props { dark?: boolean }
-const { dark = false } = Astro.props;
+interface Props { dark?: boolean; href?: string; title?: string }
+const { dark = false, href = '/', title = 'Startseite' } = Astro.props;
 ---
-<a href="/" class:list={['logo', { dark }]} title="Startseite">
+<a href={href} class:list={['logo', { dark }]} title={title}>
   <img src="/img/2024/01/ole-gitzbrecht-logo_blue.svg" alt="" width="40" height="40" />
   <span class="o">Ole</span> <span class="g">Garside</span>
 </a>

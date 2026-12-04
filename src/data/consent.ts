@@ -103,3 +103,80 @@ export const categories: Category[] = [
     ],
   },
 ];
+
+// English (Canada) texts of the same categories and services: same ids, same settings, only the wording differs
+// (frame: PIPEDA and Quebec's Law 25, which also require opt-in for analytics). Draft, pending Ole's legal review.
+// A change of services still bumps `consentVersion` above; keep both lists in step.
+const googleEn = 'Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA (in the EU: Google Ireland Limited)';
+const cloudflareEn = 'Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA';
+const usTransfer = 'Data may be stored and processed in the United States, where it may be accessible to authorities under US law.';
+
+export const categoriesEn: Category[] = [
+  {
+    id: 'necessary',
+    label: 'Necessary',
+    required: true,
+    description: 'Technically required to run and secure this website. These services cannot be switched off.',
+    services: [
+      {
+        name: 'Consent storage',
+        provider: 'Ole Garside (operator of this website)',
+        purpose: 'Remembers your choice in the consent banner, so it does not appear on every page.',
+        data: 'Banner version, date of your choice, selected categories. No user ID.',
+        storage: 'localStorage “gd_consent”, 12 months or until the services change',
+        legal: 'Necessary for the website to work and to document your consent',
+        transfer: 'None. The data stays in your browser.',
+      },
+      {
+        name: 'Cloudflare (hosting and delivery)',
+        provider: cloudflareEn,
+        purpose: 'Delivers the website and protects it against attacks and overload.',
+        data: 'IP address, time, page requested, browser information (server log files).',
+        storage: 'No cookies set by this website. Log data according to Cloudflare’s retention periods.',
+        legal: 'Necessary to provide a secure, fast website',
+        transfer: usTransfer,
+        privacy: 'https://www.cloudflare.com/privacypolicy/',
+      },
+      {
+        name: 'Cloudflare Turnstile (contact form spam protection)',
+        provider: cloudflareEn,
+        purpose: 'Tells humans from bots, so the contact form does not receive spam. Only loads once you start using the form.',
+        data: 'IP address, browser and device properties, interaction signals.',
+        storage: 'No cookies for analytics or advertising.',
+        legal: 'Necessary to protect the contact form you are using',
+        transfer: usTransfer,
+        privacy: 'https://www.cloudflare.com/turnstile-privacy-policy/',
+      },
+    ],
+  },
+  {
+    id: 'statistics',
+    label: 'Statistics',
+    description:
+      'Helps me understand how the website is used (for example pages viewed, button clicks, inquiries sent), so I can improve content and services.',
+    services: [
+      {
+        name: 'Google Analytics 4',
+        provider: googleEn,
+        purpose: 'Measures and analyzes website use (page views, scroll depth, clicks, form interactions). No advertising, no personalization.',
+        data: 'Pseudonymous identifier, truncated or unstored IP address, pages viewed, interactions, device, browser, approximate location (country/region).',
+        storage: 'Cookies “_ga” and “_ga_C0K3GX9NRV” (2 years each), server cookie “FPID” (2 years)',
+        legal: 'Your express consent (opt-in), which you can withdraw at any time',
+        transfer:
+          'Data first passes through the operator’s own tagging server (data.garside.digital) and is then sent to Google. ' + usTransfer,
+        privacy: 'https://policies.google.com/privacy?hl=en-CA',
+      },
+      {
+        name: 'Google Tag Manager',
+        provider: googleEn,
+        purpose:
+          'Controls which measurements run. Loaded from the operator’s own server (data.garside.digital), sets no cookies itself and only starts Google Analytics after you consent.',
+        data: 'Technical connection data to the operator’s own server; nothing is sent to Google without consent.',
+        storage: 'No cookies',
+        legal: 'Your express consent, for the measurements it triggers',
+        transfer: 'See Google Analytics 4.',
+        privacy: 'https://policies.google.com/privacy?hl=en-CA',
+      },
+    ],
+  },
+];

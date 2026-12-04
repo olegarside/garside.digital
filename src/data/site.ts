@@ -36,3 +36,17 @@ export const footerServices = [
   { href: '/seminare/seo-schulungen/', label: 'SEO Schulungen' },
   { href: '/web-analytics-beratung/piwik-pro-beratung/', label: 'Piwik Pro Beratung' },
 ];
+
+/** English (Canada) site under /en-ca/: its own, smaller navigation (see src/i18n.ts). */
+export const navEn = [
+  { href: '/en-ca/web-analytics-consulting/', label: 'Web Analytics' },
+  { href: '/en-ca/seo-consulting/', label: 'SEO Consulting' },
+  { href: '/en-ca/seo-audits/', label: 'SEO Audits' },
+];
+
+export const footerServicesEn = [
+  { href: '/en-ca/web-analytics-consulting/', label: 'GA4 & Google Tag Manager' },
+  { href: '/en-ca/web-analytics-consulting/', label: 'Server-side tagging' },
+  { href: '/en-ca/seo-consulting/', label: 'SEO consulting' },
+  { href: '/en-ca/seo-audits/', label: 'SEO audits' },
+];

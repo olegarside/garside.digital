@@ -5,28 +5,81 @@
 // - TDDDG and DSGVO consent named separately (Rz. 41–42); nothing preselected, no consent by scrolling (Rz. 43–45)
 // - does not cover the page: content, Impressum and Datenschutz stay usable (Rz. 56)
 // - withdrawal as easy as consent: footer link "Cookie-Einstellungen" on every page (Rz. 61–62)
+// The English (Canada) pages show the same banner and settings in English (texts in src/data/consent.ts).
 // - stores only the decision, no user ID (Rz. 84)
 // Titles are <p>, not <h2>: the banner comes before <main>, and the page outline should start with the H1.
 // The banner is shown by CSS (html[data-consent=pending], set in Base.astro's head) and wired by src/scripts/consent.ts.
-import { categories } from '../data/consent';
+import { categories as categoriesDe, categoriesEn } from '../data/consent';
+import { langOf } from '../i18n';
+
+const en = langOf(Astro.url.pathname) === 'en';
+const categories = en ? categoriesEn : categoriesDe;
+const privacy = en ? '/en-ca/privacy/' : '/datenschutz/';
+const imprint = en ? '/en-ca/legal-notice/' : '/impressum/';
+const l = en
+  ? {
+      title: 'Your privacy, your choice',
+      settings: 'Cookie settings',
+      close: 'Close',
+      reject: 'Reject all',
+      accept: 'Accept all',
+      save: 'Save selection',
+      more: 'Settings',
+      always: '(always on)',
+      allow: 'allow',
+      show: (n: number) => `Show ${n} services`,
+      rows: ['Service', 'Provider', 'Purpose', 'Data', 'Storage', 'Legal basis', 'Data transfer', 'Privacy'],
+      providerPolicy: 'Provider’s privacy policy',
+    }
+  : {
+      title: 'Deine Privatsphäre, deine Entscheidung',
+      settings: 'Cookie-Einstellungen',
+      close: 'Schließen',
+      reject: 'Alle ablehnen',
+      accept: 'Alle akzeptieren',
+      save: 'Auswahl speichern',
+      more: 'Einstellungen',
+      always: '(immer aktiv)',
+      allow: 'erlauben',
+      show: (n: number) => `${n} Dienste anzeigen`,
+      rows: ['Dienst', 'Anbieter', 'Zweck', 'Daten', 'Speicherung', 'Rechtsgrundlage', 'Drittland', 'Datenschutz'],
+      providerPolicy: 'Datenschutzhinweise des Anbieters',
+    };
 ---
 <section class="cmp" id="cmp-banner" role="region" aria-labelledby="cmp-title">
   <div class="cmp-box">
-    <p id="cmp-title" class="cmp-h">Deine Privatsphäre, deine Entscheidung</p>
-    <p>
-      Ich möchte mit <strong>Google Analytics</strong> verstehen, wie diese Website genutzt wird, um sie zu verbessern. Mit
-      „Alle akzeptieren“ willigst du ein, dass dafür Cookies auf deinem Gerät gespeichert und ausgelesen werden
-      (§ 25 Abs. 1 TDDDG) und deine Nutzungsdaten verarbeitet werden (Art. 6 Abs. 1 lit. a DSGVO), auch durch Google in
-      den USA. Mit „Alle ablehnen“ werden nur technisch notwendige Dienste genutzt, die Website funktioniert genauso.
-    </p>
-    <p class="cmp-small">
-      Du kannst deine Auswahl jederzeit über „Cookie-Einstellungen“ im Footer ändern oder widerrufen; ein Widerruf gilt für die
-      Zukunft. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a> · <a href="/impressum/">Impressum</a>
-    </p>
+    <p id="cmp-title" class="cmp-h">{l.title}</p>
+    {en ? (
+      <>
+        <p>
+          I would like to use <strong>Google Analytics</strong> to understand how this website is used, so I can improve it.
+          If you choose “Accept all”, you consent to cookies being stored on and read from your device for this purpose and to
+          your usage data being processed, including by Google in the United States. If you choose “Reject all”, only
+          technically necessary services are used and the website works just the same.
+        </p>
+        <p class="cmp-small">
+          You can change or withdraw your choice at any time under “Cookie settings” in the footer. More in the
+          <a href={privacy}>privacy policy</a> · <a href={imprint}>legal notice</a>
+        </p>
+      </>
+    ) : (
+      <>
+        <p>
+          Ich möchte mit <strong>Google Analytics</strong> verstehen, wie diese Website genutzt wird, um sie zu verbessern. Mit
+          „Alle akzeptieren“ willigst du ein, dass dafür Cookies auf deinem Gerät gespeichert und ausgelesen werden
+          (§ 25 Abs. 1 TDDDG) und deine Nutzungsdaten verarbeitet werden (Art. 6 Abs. 1 lit. a DSGVO), auch durch Google in
+          den USA. Mit „Alle ablehnen“ werden nur technisch notwendige Dienste genutzt, die Website funktioniert genauso.
+        </p>
+        <p class="cmp-small">
+          Du kannst deine Auswahl jederzeit über „Cookie-Einstellungen“ im Footer ändern oder widerrufen; ein Widerruf gilt für die
+          Zukunft. Mehr in der <a href={privacy}>Datenschutzerklärung</a> · <a href={imprint}>Impressum</a>
+        </p>
+      </>
+    )}
     <div class="cmp-actions">
-      <button type="button" class="cmp-btn" data-consent="reject">Alle ablehnen</button>
-      <button type="button" class="cmp-btn" data-consent="accept">Alle akzeptieren</button>
-      <button type="button" class="cmp-link" data-consent-open>Einstellungen</button>
+      <button type="button" class="cmp-btn" data-consent="reject">{l.reject}</button>
+      <button type="button" class="cmp-btn" data-consent="accept">{l.accept}</button>
+      <button type="button" class="cmp-link" data-consent-open>{l.more}</button>
     </div>
   </div>
 </section>
@@ -34,12 +87,13 @@ import { categories } from '../data/consent';
 <dialog class="cmp-dialog" id="cmp-settings" aria-labelledby="cmp-settings-title">
   <form method="dialog" class="cmp-form">
     <div class="cmp-head">
-      <p id="cmp-settings-title" class="cmp-h">Cookie-Einstellungen</p>
-      <button type="submit" class="cmp-close" value="close" aria-label="Schließen">×</button>
+      <p id="cmp-settings-title" class="cmp-h">{l.settings}</p>
+      <button type="submit" class="cmp-close" value="close" aria-label={l.close}>×</button>
     </div>
     <p class="cmp-small">
-      Hier entscheidest du je Zweck. Nichts ist vorausgewählt. Änderungen gelten ab sofort; ein Widerruf wirkt für die Zukunft.
-      Details stehen auch in der <a href="/datenschutz/">Datenschutzerklärung</a>.
+      {en
+        ? <>Choose per purpose. Nothing is preselected. Changes apply right away; a withdrawal applies to the future. Details are also in the <a href={privacy}>privacy policy</a>.</>
+        : <>Hier entscheidest du je Zweck. Nichts ist vorausgewählt. Änderungen gelten ab sofort; ein Widerruf wirkt für die Zukunft. Details stehen auch in der <a href={privacy}>Datenschutzerklärung</a>.</>}
     </p>
     {categories.map((c) => (
       <fieldset class="cmp-cat">
@@ -48,32 +102,32 @@ import { categories } from '../data/consent';
           <span class="cmp-cat-title" aria-hidden="true">{c.label}</span>
           <label class="cmp-switch">
             <input type="checkbox" name={c.id} role="switch" checked={c.required} disabled={c.required} />
-            <span class="sr-only">{c.label} {c.required ? '(immer aktiv)' : 'erlauben'}</span>
+            <span class="sr-only">{c.label} {c.required ? l.always : l.allow}</span>
             <span class="cmp-track" aria-hidden="true"></span>
           </label>
         </div>
         <p class="cmp-small">{c.description}</p>
         <details class="cmp-details">
-          <summary>{c.services.length} Dienste anzeigen</summary>
+          <summary>{l.show(c.services.length)}</summary>
           {c.services.map((s) => (
             <dl class="cmp-service">
-              <dt>Dienst</dt><dd><strong>{s.name}</strong></dd>
-              <dt>Anbieter</dt><dd>{s.provider}</dd>
-              <dt>Zweck</dt><dd>{s.purpose}</dd>
-              <dt>Daten</dt><dd>{s.data}</dd>
-              <dt>Speicherung</dt><dd>{s.storage}</dd>
-              <dt>Rechtsgrundlage</dt><dd>{s.legal}</dd>
-              <dt>Drittland</dt><dd>{s.transfer}</dd>
-              {s.privacy && <><dt>Datenschutz</dt><dd><a href={s.privacy} target="_blank" rel="noopener">Datenschutzhinweise des Anbieters</a></dd></>}
+              <dt>{l.rows[0]}</dt><dd><strong>{s.name}</strong></dd>
+              <dt>{l.rows[1]}</dt><dd>{s.provider}</dd>
+              <dt>{l.rows[2]}</dt><dd>{s.purpose}</dd>
+              <dt>{l.rows[3]}</dt><dd>{s.data}</dd>
+              <dt>{l.rows[4]}</dt><dd>{s.storage}</dd>
+              <dt>{l.rows[5]}</dt><dd>{s.legal}</dd>
+              <dt>{l.rows[6]}</dt><dd>{s.transfer}</dd>
+              {s.privacy && <><dt>{l.rows[7]}</dt><dd><a href={s.privacy} target="_blank" rel="noopener">{l.providerPolicy}</a></dd></>}
             </dl>
           ))}
         </details>
       </fieldset>
     ))}
     <div class="cmp-actions">
-      <button type="button" class="cmp-btn" data-consent="reject">Alle ablehnen</button>
-      <button type="button" class="cmp-btn" data-consent="save">Auswahl speichern</button>
-      <button type="button" class="cmp-btn" data-consent="accept">Alle akzeptieren</button>
+      <button type="button" class="cmp-btn" data-consent="reject">{l.reject}</button>
+      <button type="button" class="cmp-btn" data-consent="save">{l.save}</button>
+      <button type="button" class="cmp-btn" data-consent="accept">{l.accept}</button>
     </div>
   </form>
 </dialog>

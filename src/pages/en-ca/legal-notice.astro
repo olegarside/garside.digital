@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import { site } from '../../data/site';
+---
+<Base title="Legal Notice | Ole Garside" description="Legal notice of Garside.digital – web analytics and SEO consulting by Ole Garside.">
+  <PageTitle title="Legal Notice" />
+  <section class="section">
+    <div class="wrap prose narrow">
+      <h2>Business information</h2>
+      <p>Ole Garside<br />Garside.digital – Web Analytics &amp; SEO Consulting<br />301-228 Nelson’s Crescent<br />New Westminster, BC V3L 0H9<br />Canada</p>
+      <h2>Contact</h2>
+      <p>Email: <a href={`mailto:${site.email}`}>{site.email}</a><br />Phone: +1 (672) 238-6925</p>
+      <h2>Tax information</h2>
+      <p>Business Number (Canada Revenue Agency): 743303976<br />GST/HST registration number: 743303976RT0001</p>
+      <p>The <a href="/impressum/" hreflang="de" lang="de">German legal notice (Impressum)</a> applies to the German pages of this website.</p>
+    </div>
+  </section>
+</Base>
+<style>.narrow { max-width: 900px; margin: 0 auto; }</style>

@@ -7,12 +7,14 @@ interface Props {
   /** ISO date of the page's last content change: shown below the questions ("Stand"), same as dateModified. */
   updated?: string;
 }
+import { t as texts } from '../i18n';
 const { faq, updated } = Astro.props;
-const updatedText = updated && new Date(updated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Berlin' });
+const t = texts(Astro.url.pathname);
+const updatedText = updated && new Date(updated).toLocaleDateString(t.dateLocale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: t.dateLocale === 'en-CA' ? 'America/Vancouver' : 'Europe/Berlin' });
 ---
 <section class="section faq" aria-label={faq.heading}>
   <div class="wrap narrow">
-    <SectionHead eyebrow={faq.eyebrow ?? 'Häufige Fragen'} heading={faq.heading} />
+    <SectionHead eyebrow={faq.eyebrow ?? t.faq} heading={faq.heading} />
     <div class="acc">
       {faq.items.map((i) => (
         <details name="faq">
@@ -21,7 +23,7 @@ const updatedText = updated && new Date(updated).toLocaleDateString('de-DE', { d
         </details>
       ))}
     </div>
-    {updated && <p class="updated">Stand dieser Seite: <time datetime={updated}>{updatedText}</time></p>}
+    {updated && <p class="updated">{t.updated} <time datetime={updated}>{updatedText}</time></p>}
   </div>
 </section>
 <style>

@@ -10,6 +10,8 @@ import schemaData from '../data/schema.json';
 import { gtmId, noindex, sgtmUrl, trackingOn } from '../data/site';
 import { consentMaxAgeDays, consentStorageKey, consentVersion } from '../data/consent';
 import ConsentManager from '../components/ConsentManager.astro';
+import LangHint from '../components/LangHint.astro';
+import { hreflang, htmlLang, langOf, ogLocale, ui } from '../i18n';
 import { lastmod } from '../lib/lastmod.mjs';
 
 interface Props {
@@ -23,6 +25,8 @@ interface Props {
 }
 const { title, description, ogType = 'website', preload, schema: extraSchema = [] } = Astro.props;
 const path = Astro.url.pathname;
+const lang = langOf(path);
+const alternates = hreflang(path);
 const canonical = new URL(path, Astro.site).href;
 const ogImage = new URL('/img/og-image.jpg', Astro.site).href;
 // dateModified of the page's WebPage node = last Git change of its content (see src/lib/lastmod.mjs).
@@ -38,13 +42,14 @@ const schema = [schemaData.global, ...pageSchema, ...extraSchema];
 const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtmId}`;
 ---
 <!doctype html>
-<html lang="de">
+<html lang={htmlLang[lang]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.path, Astro.site).href} />)}
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
     <meta name="theme-color" content="#0b0090" />
     <meta name="color-scheme" content="light dark" />
@@ -67,7 +72,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <link rel="preload" href={manropeLatin} as="font" type="font/woff2" crossorigin />
     {preload && <link rel="preload" href={preload} as="image" fetchpriority="high" />}
 
-    <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale" content={ogLocale[lang]} />
     <meta property="og:type" content={ogType} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -76,7 +81,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Ole Garside – Web Analytics & SEO Freelancer" />
+    <meta property="og:image:alt" content={lang === 'en' ? 'Ole Garside – freelance web analytics & SEO consultant' : 'Ole Garside – Web Analytics & SEO Freelancer'} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -117,13 +122,14 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     )}
   </head>
   <body>
-    <a class="skip" href="#main">Zum Inhalt springen</a>
+    <a class="skip" href="#main">{ui[lang].skip}</a>
     {trackingOn && <ConsentManager />}
     <Header />
     <main id="main">
       <slot />
     </main>
     <Footer />
+    {path !== '/404/' && <LangHint />}
     <script>
       import '../scripts/site';
     </script>

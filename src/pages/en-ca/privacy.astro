@@ -1,0 +1,150 @@
+---
+// Privacy policy for the English (Canada) pages, written along PIPEDA, British Columbia's PIPA and Quebec's Law 25.
+// DRAFT: Ole has to review it legally before it counts. Set `draft` to false once reviewed; the notice box disappears.
+// The list of cookies and services is generated from src/data/consent.ts, like on /datenschutz/.
+import Base from '../../layouts/Base.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import { categoriesEn, consentMaxAgeDays } from '../../data/consent';
+import { site, trackingOn } from '../../data/site';
+
+const draft = true;
+const updated = 'December 2026';
+---
+<Base title="Privacy Policy | Ole Garside" description="How Garside.digital handles personal information on its English (Canada) pages: what is collected, why, for how long, and your rights.">
+  <PageTitle title="Privacy Policy" />
+  <section class="section">
+    <div class="wrap prose narrow">
+      {draft && (
+        <p class="draft" role="note"><strong>Draft:</strong> this privacy policy is being reviewed and may change.</p>
+      )}
+      <p>Last updated: {updated}</p>
+
+      <h2>1. Who is responsible</h2>
+      <p>
+        This website is operated by Ole Garside, Garside.digital – Web Analytics &amp; SEO Consulting, 301-228 Nelson’s Crescent,
+        New Westminster, BC V3L 0H9, Canada. Ole Garside is also the person in charge of the protection of personal information
+        (privacy officer). You can reach him at <a href={`mailto:${site.email}`}>{site.email}</a> or +1 (672) 238-6925.
+      </p>
+      <p>
+        This policy explains how personal information is handled under Canada’s Personal Information Protection and Electronic
+        Documents Act (PIPEDA), British Columbia’s Personal Information Protection Act (PIPA) and, for visitors from Quebec, the
+        Act respecting the protection of personal information in the private sector (as amended by Law 25). Visitors from the
+        European Union find the information required by the GDPR in the <a href="/datenschutz/" hreflang="de" lang="de">German privacy policy (Datenschutzerklärung)</a>.
+      </p>
+
+      <h2>2. What I collect and why</h2>
+      <h3>Visiting the website</h3>
+      <p>
+        When you open a page, your browser sends technical data to the hosting provider Cloudflare: IP address, date and time,
+        page requested, referrer, browser and operating system. This is needed to deliver the website and protect it against
+        attacks and overload. These log files are not combined with other data.
+      </p>
+      <p>
+        To measure loading times, Cloudflare Web Analytics may run for visitors outside the EU. It uses no cookies and does not
+        recognize you across visits; it records the page, referrer, browser, device and loading times, and the data is only
+        evaluated in aggregate.
+      </p>
+      <h3>Contact form, email and phone</h3>
+      <p>
+        If you contact me, I use your name, email address and the optional details you provide (website, services you are
+        interested in, message) to answer your inquiry and for follow-up questions. The form is protected against spam by
+        Cloudflare Turnstile, which only loads once you start using the form and checks IP address, browser and device
+        properties and interaction signals. Form messages are delivered to me by email through Resend (Plus Five Five, Inc.,
+        San Francisco, USA), which stores them only for delivery and delivery logs.
+      </p>
+      <h3>Statistics (only with your consent)</h3>
+      <p>
+        With your express consent, I use Google Analytics 4 to understand how the website is used, for example which pages are
+        viewed, how far people scroll and whether inquiries are sent. This tracking is <strong>off by default</strong>. Measurement
+        data first goes to my own tagging server (data.garside.digital), which is hosted in Canada, and is then passed on to Google.
+        No advertising or personalization features are used.
+      </p>
+      <h3>Video calls</h3>
+      <p>
+        For calls with clients I use Zoom, Microsoft Teams or Google Meet, depending on what you prefer. The providers process
+        connection and meeting data according to their own privacy policies.
+      </p>
+
+      <h2>3. Cookies and consent</h2>
+      <p>
+        On your first visit you can accept or reject statistics. Your choice (banner version, date, selected categories) is stored
+        in your browser’s localStorage without a user ID and asked again after {Math.round(consentMaxAgeDays / 30)} months or when
+        the services change. It is not sent to me or anyone else. Your choice is passed to Google through Google Consent Mode v2;
+        without consent, no Google Analytics tags run and no data is sent to Google.
+      </p>
+      {trackingOn && (
+        <p>
+          <span data-consent-status>No choice made yet.</span>{' '}
+          <button type="button" class="btn small" data-consent-open>Change cookie settings</button>
+        </p>
+      )}
+      {categoriesEn.map((c) => (
+        <>
+          <h3>{c.label}</h3>
+          <p>{c.description}</p>
+          {c.services.map((s) => (
+            <>
+              <h4>{s.name}</h4>
+              <ul>
+                <li><strong>Provider:</strong> {s.provider}</li>
+                <li><strong>Purpose:</strong> {s.purpose}</li>
+                <li><strong>Data:</strong> {s.data}</li>
+                <li><strong>Storage:</strong> {s.storage}</li>
+                <li><strong>Basis:</strong> {s.legal}</li>
+                <li><strong>Data transfer:</strong> {s.transfer}</li>
+                {s.privacy && <li><a href={s.privacy} target="_blank" rel="noopener">Provider’s privacy policy</a></li>}
+              </ul>
+            </>
+          ))}
+        </>
+      ))}
+      <p>You can withdraw your consent at any time through “Cookie settings” in the footer of every page. Withdrawal applies to the future.</p>
+
+      <h2>4. Service providers and data outside Canada</h2>
+      <p>
+        I work with a small number of service providers: Cloudflare (hosting, spam protection), Resend (email delivery), Google
+        (analytics, only with consent; video calls), Zoom and Microsoft (video calls). Some of them store or process data in the
+        United States or other countries outside Canada and outside Quebec. There, your information is subject to local laws and
+        may be accessible to courts and authorities of those countries. Before using a provider, I assess whether it protects
+        personal information adequately, and I share only what is needed for the service.
+      </p>
+
+      <h2>5. How long I keep information</h2>
+      <p>
+        Inquiries are kept as long as needed to answer them and for follow-up questions, and deleted when no longer needed, unless
+        tax or accounting rules require longer retention (for example, client records connected to invoices). Analytics data is
+        kept in Google Analytics for at most 14 months. Your consent choice is kept for {Math.round(consentMaxAgeDays / 30)} months.
+      </p>
+
+      <h2>6. How your information is protected</h2>
+      <p>
+        The website is served only over an encrypted connection (TLS). Access to inquiries and analytics is limited to me and
+        protected by strong passwords and two-factor authentication. If a confidentiality incident creates a risk of serious
+        injury, I will notify you and the competent privacy regulator as required by law.
+      </p>
+
+      <h2>7. Your rights</h2>
+      <p>You can at any time:</p>
+      <ul>
+        <li>ask whether I hold personal information about you and get access to it,</li>
+        <li>have inaccurate or incomplete information corrected,</li>
+        <li>withdraw your consent, for example to statistics, with effect for the future,</li>
+        <li>ask for your information to be deleted when it is no longer needed,</li>
+        <li>in Quebec, ask for your information in a structured, commonly used technological format.</li>
+      </ul>
+      <p>
+        Just email <a href={`mailto:${site.email}`}>{site.email}</a>. I will answer within 30 days. If you are not satisfied with
+        my answer, you can complain to the <a href="https://www.priv.gc.ca/" target="_blank" rel="noopener">Office of the Privacy
+        Commissioner of Canada</a>, the <a href="https://www.oipc.bc.ca/" target="_blank" rel="noopener">Office of the Information
+        and Privacy Commissioner for British Columbia</a> or, in Quebec, the <a href="https://www.cai.gouv.qc.ca/" target="_blank" rel="noopener">Commission d’accès à l’information</a>.
+      </p>
+
+      <h2>8. Changes</h2>
+      <p>I update this policy when the website or the services used change. The date at the top shows the current version.</p>
+    </div>
+  </section>
+</Base>
+<style>
+  .narrow { max-width: 900px; margin: 0 auto; }
+  .draft { padding: var(--space-4) var(--space-5); border: 2px solid var(--pink-text); border-radius: var(--radius); }
+</style>
