@@ -66,7 +66,13 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   }
   @media (max-width: 900px) { .cols { grid-template-columns: 1fr; } }
   @media (max-width: 767px) {
-    .bottom { flex-direction: column-reverse; align-items: flex-start; }
+    /* Centred like the rest of the mobile page. */
+    .cols { text-align: center; }
+    .about { margin-inline: auto; }
+    .social { justify-content: center; }
+    .site-footer .btn.dark { display: flex; width: fit-content; margin-inline: auto; }
+    .bottom { flex-direction: column-reverse; align-items: center; text-align: center; }
+    .bottom nav { justify-content: center; }
     /* No separators on mobile: rows wrap unevenly, so plain 44px tap rows with a gap instead. */
     .bottom nav { gap: 0 var(--space-5); }
     .bottom nav a { border-left: 0; padding: 0; min-height: 44px; display: inline-flex; align-items: center; }

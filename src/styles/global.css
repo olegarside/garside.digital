@@ -265,6 +265,17 @@
             mask: radial-gradient(circle closest-side, transparent 40%, #000 46% 86%, transparent 100%); }
   .shape.tri { background: linear-gradient(90deg, var(--magenta), var(--cyan)); clip-path: polygon(0 0, 100% 0, 50% 100%); filter: blur(.5px); animation-delay: -2s; }
   .shape.dot { --size: 30px; border-radius: 50%; background: linear-gradient(180deg, var(--cyan), var(--violet)); box-shadow: 0 0 8px color-mix(in srgb, var(--violet) 60%, transparent); animation-delay: -4s; }
+
+  /* Phones: one centred axis. Headings, short intros, icon features, buttons and icons sit in the middle;
+     paragraphs longer than ~3 lines and check lists stay left-aligned, because ragged centred lines are slow to
+     read (common mobile guideline: centre short, left-align long). */
+  @media (max-width: 767px) {
+    .section-head, .title-pink, .subtitle, .sub-lg, .split h2.title, .lead { text-align: center; }
+    .points > *, .grid4 > *, .why-grid > * { text-align: center; }
+    .points .mask-icon, .grid4 .mask-icon { margin-inline: auto; }
+    main a.btn:not(.small) { display: flex; width: fit-content; margin-inline: auto; }
+    .checks { width: fit-content; max-width: 100%; margin-inline: auto; }
+  }
 }
 
 @layer utilities {
