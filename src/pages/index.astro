@@ -245,6 +245,8 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     .rocket { height: 140px; }
     .home-hero .head { padding: 0 var(--gutter); margin: var(--space-6) 0 0; }
     .home-hero h1 { color: var(--text); font-size: var(--fs-h2); line-height: 1.3; }
+    /* Centred under the rocket. The hidden sizer reserves the longest word, so the line never jumps while typing. */
+    .home-hero .head { text-align: center; }
   }
 
   .about .split { grid-template-columns: 5fr 7fr; }
