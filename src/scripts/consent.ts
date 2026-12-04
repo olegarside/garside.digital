@@ -42,7 +42,7 @@ function decide(statistics: boolean) {
   (document.getElementById('cmp-settings') as HTMLDialogElement | null)?.close();
 
   w.gtag('consent', 'update', { analytics_storage: statistics ? 'granted' : 'denied' });
-  w.dataLayer.push({ event: 'consent_update', consent_statistics: statistics ? 'granted' : 'denied', consent_version: consentVersion });
+  w.dataLayer.push({ event: 'consent_update', consent_analytics: statistics ? 'granted' : 'denied', consent_version: consentVersion });
   if (statistics) w.__gdGtmFallback?.();
   sync();
 
