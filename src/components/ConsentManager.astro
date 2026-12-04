@@ -49,6 +49,8 @@ const l = en
 <section class="cmp" id="cmp-banner" role="region" aria-labelledby="cmp-title">
   <div class="cmp-box">
     <p id="cmp-title" class="cmp-h">{l.title}</p>
+    {/* Filled by LangHint.astro when the visitor's browser language is the other one: one box instead of two. */}
+    <p class="cmp-lang" hidden></p>
     {en ? (
       <>
         <p>
@@ -58,7 +60,7 @@ const l = en
           technically necessary services are used and the website works just the same.
         </p>
         <p class="cmp-small">
-          You can change or withdraw your choice at any time under “Cookie settings” in the footer. More in the
+          You can change or withdraw your choice at any time under “Cookie settings” in the footer. More in the{' '}
           <a href={privacy}>privacy policy</a> · <a href={imprint}>legal notice</a>
         </p>
       </>
@@ -145,6 +147,8 @@ const l = en
   .cmp-h { font: 800 20px/1.3 var(--font-head); margin: 0 0 10px; color: var(--text); }
   .cmp p { margin: 0 0 10px; }
   .cmp-small { font-size: 13px; line-height: 1.6; }
+  .cmp-lang { margin: -4px 0 10px; font-size: 14px; font-weight: 600; }
+  .cmp-lang[hidden] { display: none; }
   .cmp a, .cmp-dialog a { color: var(--primary-text); text-decoration: underline; }
   .cmp-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
   /* Accept and reject share one style on purpose: same size, colour and position weight. */
