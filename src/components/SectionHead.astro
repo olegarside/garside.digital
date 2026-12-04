@@ -1,24 +1,25 @@
 ---
-// Section heading: the small pink eyebrow (keyword line, as on the old site) and the big title live in ONE
-// heading element, so both count for SEO and screen readers read them as one heading.
+// Section heading: the small pink eyebrow is a <p> above the heading, only the big title is the heading.
+// So the page outline reads like a table of contents ("So läuft eine SEO Analyse ab"), without a run-on
+// "keyword line + title". Keep titles self-explanatory and the eyebrow a short label or slogan.
 // `pink`: the old "big pink link + small subtitle" variant, where the pink line itself is the heading.
 interface Props { eyebrow: string; heading: string; center?: boolean; pink?: boolean; href?: string | null; level?: 'h1' | 'h2'; white?: boolean }
 const { eyebrow, heading, center = false, pink = false, href, level = 'h2', white = false } = Astro.props;
 const E = level;
 // Keep a dash on the line of the word before it, so no line starts with "– ich freue mich …".
-const title = heading.replace(/ ([-–—]) /g, '\u00a0$1 ');
+const nbsp = (s: string) => s.replace(/ ([-–—]) /g, ' $1 ');
 ---
 <div class:list={['section-head', { center }]}>
   {pink ? (
     <>
       <E class="title-pink">{href ? <a href={href}>{eyebrow}</a> : eyebrow}</E>
-      <p class="subtitle">{heading}</p>
+      <p class="subtitle">{nbsp(heading)}</p>
     </>
   ) : (
-    <E class="heading">
-      <span class:list={['eyebrow', { white }]}>{href ? <a href={href}>{eyebrow}</a> : eyebrow}</span>{' '}
-      <span class="title" set:html={title} />
-    </E>
+    <>
+      <p class:list={['eyebrow', { white }]}>{href ? <a href={href}>{eyebrow}</a> : eyebrow}</p>
+      <E class="title" set:html={nbsp(heading)} />
+    </>
   )}
   <slot />
 </div>

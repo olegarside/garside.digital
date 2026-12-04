@@ -44,8 +44,8 @@
   }
  },
  "cards": {
-  "eyebrow": "SEO Freelancer für KMUs & Agenturen",
-  "heading": "Mehr Sichtbarkeit. Mehr Klicks. Mehr Kunden.",
+  "eyebrow": "Mehr Sichtbarkeit, mehr Klicks, mehr Kund:innen",
+  "heading": "SEO Beratung für KMUs und Agenturen",
   "items": [
    {
     "title": "SEO Audit & technische Analyse",
@@ -74,12 +74,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "SEO Freelancer Erfahrung aus verschiedenen Branchen",
+  "eyebrow": "SEO Erfahrung aus vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum ein SEO Freelancer die beste Wahl für dich ist",
-  "heading": "Kompetenz. Flexibilität. Ehrliche Beratung – ohne Umwege.",
+  "eyebrow": "Kompetent, flexibel, ehrlich",
+  "heading": "Warum ein SEO Freelancer zu dir passt",
   "text": "<p>Mehr Sichtbarkeit bedeutet mehr Umsatz – aber nur mit der richtigen Strategie. Als SEO Freelancer biete ich dir Expertise aus 15 Jahren Erfahrung, ohne starre Strukturen oder unnötige Overhead-Kosten. Persönlich, flexibel und mit klarem Fokus auf Ergebnisse.</p>",
   "items": [
    {
@@ -136,8 +136,8 @@
   "image": "/img/2025/09/SEO-Website-Launching.svg"
  },
  "process": {
-  "eyebrow": "So läuft die Zusammenarbeit mit deinem SEO Freelancer",
-  "heading": "Strukturiert, transparent und ohne Umwege: So starten wir dein SEO-Projekt.",
+  "eyebrow": "Strukturiert, transparent, ohne Umwege",
+  "heading": "So startet dein SEO-Projekt",
   "text": "<p>Eine erfolgreiche SEO-Strategie lebt von einem klaren Ablauf und ehrlicher Kommunikation. Im ersten Schritt schauen wir uns gemeinsam deine Website und Ziele an. Danach folgt eine detaillierte Analyse, in der technische, inhaltliche und strukturelle Schwachstellen sichtbar werden. Auf Basis dieser Ergebnisse erstelle ich einen konkreten Maßnahmenplan, den dein Team oder deine Agentur umsetzen kann. Ich selbst nehme keine technischen Änderungen vor, sondern unterstütze deine Entwickler:innen und Content-Manager:innen mit klaren Briefings.</p>",
   "image": "/img/2025/09/technical-seo-audit.svg",
   "steps": [
@@ -162,8 +162,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für SEO Beratung & SEO Audit",
-  "heading": "Transparente Preise – klar, fair und ohne versteckte Kosten.",
+  "eyebrow": "Klar, fair, ohne versteckte Kosten",
+  "heading": "Preise für SEO Beratung und SEO Audit",
   "text": "<p>Du zahlst nur für das, was dein Projekt wirklich braucht – flexibel, nachvollziehbar und ohne unnötige Pakete.</p>",
   "plans": [
    {
@@ -195,8 +195,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für bessere Rankings?",
-  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage.",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit für bessere Rankings?",
   "html": "<p>Du suchst Unterstützung bei SEO – sei es mit einer klaren Strategie, einem Audit oder einfach einem frischen Blick von außen? Vielleicht brauchst du auch Hilfe bei <a href=\"/web-analytics-beratung/\">Web Analytics</a>, um deine Daten richtig zu verstehen. Erzähl mir kurz von deinem Projekt und ich melde mich mit ersten Einschätzungen bei dir.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in SEO und Web Analytics. Meine Zusammenarbeit ist direkt, transparent und ohne Marketing-Blabla. Du bekommst genau die Unterstützung, die du brauchst – ob als Ergänzung für dein Team oder für ein klar umrissenes Projekt.</p>",
   "services": [
@@ -208,8 +208,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "faq": {
   "heading": "Fragen zur SEO Beratung",

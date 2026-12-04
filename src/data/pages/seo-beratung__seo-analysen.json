@@ -44,8 +44,8 @@
   }
  },
  "cards": {
-  "eyebrow": "SEO Analysen im Überblick: Keyword-Analyse, SEO Audit & Content-Analyse",
-  "heading": "Crawlen. Prüfen. Optimieren.",
+  "eyebrow": "Crawlen, prüfen, optimieren",
+  "heading": "Keyword-Analyse, SEO Audit und Content-Analyse",
   "items": [
    {
     "title": "Keyword-Analyse",
@@ -74,12 +74,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "SEO Audit Erfahrung aus verschiedenen Branchen",
+  "eyebrow": "SEO Audits aus vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum du mit einem Freelancer die beste SEO Analyse bekommst",
-  "heading": "Erfahrung. Präzision. Flexibilität – für Ergebnisse, die zählen",
+  "eyebrow": "Erfahrung, Präzision, Flexibilität",
+  "heading": "Warum deine SEO Analyse bei mir gut aufgehoben ist",
   "text": "<p>Ein guter SEO Audit braucht mehr als Tools und Checklisten. Sie braucht Erfahrung, die zwischen Symptomen und Ursachen unterscheiden kann.<br/>Ich verbinde über 15 Jahre SEO-Praxis mit einem offenen, flexiblen Ansatz – ohne Agentur-Overhead, aber mit dem Blick fürs Wesentliche: Ergebnisse, die wirklich etwas bewegen.</p>",
   "items": [
    {
@@ -103,8 +103,8 @@
   "image": "/img/2025/09/VNU_M722_15.svg"
  },
  "services": {
-  "eyebrow": "Arten & Inhalte einer professionellen SEO Analyse",
-  "heading": "Technik, Content, Backlinks – alles, was deine Sichtbarkeit bestimmt",
+  "eyebrow": "Technik, Content, Backlinks",
+  "heading": "Das steckt in einer professionellen SEO Analyse",
   "text": "<p>Eine fundierte SEO Analyse beleuchtet alle Bereiche deiner Website – für datenbasierte Entscheidungen und langfristig bessere Rankings.</p>",
   "items": [
    {
@@ -136,8 +136,8 @@
   "image": "/img/2025/09/SEO-Website-Launching.svg"
  },
  "process": {
-  "eyebrow": "Ablauf einer SEO Analyse – transparent & strukturiert",
-  "heading": "Von der ersten Einschätzung bis zum Maßnahmenplan – alles klar nachvollziehbar.",
+  "eyebrow": "Transparent und strukturiert",
+  "heading": "So läuft eine SEO Analyse ab",
   "text": "<p>Eine erfolgreiche SEO Analyse braucht klare Schritte und offene Kommunikation.<br/>Im Erstgespräch besprechen wir deine Ziele, bisherigen Maßnahmen und die technische Basis deiner Website. Danach folgt ein detaillierter Audit, bei dem ich technische, inhaltliche und strukturelle Faktoren bewerte.<br/>Auf Grundlage dieser Ergebnisse erhältst du einen priorisierten Maßnahmenplan – inklusive klarer Briefings für dein Entwickler- oder Content-Team.<br/>Ich selbst nehme keine Änderungen am Code oder CMS vor, sondern begleite die Umsetzung beratend.</p>",
   "image": "/img/2025/09/technical-seo-audit.svg",
   "steps": [
@@ -162,8 +162,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für SEO Analysen & SEO Audits",
-  "heading": "Klare Leistungen. Faire Preise. Volle Transparenz.",
+  "eyebrow": "Klare Leistungen, faire Preise",
+  "heading": "Preise für SEO Analysen und SEO Audits",
   "text": "<p>Du zahlst nur für tatsächliche Leistungen – flexibel, nachvollziehbar und ohne pauschale Paketpreise.</p>",
   "plans": [
    {
@@ -196,8 +196,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für eine fundierte SEO Analyse?",
-  "heading": "Ehrlich, transparent, lösungsorientiert – ich freue mich auf deine Anfrage.",
+  "eyebrow": "Ehrlich, transparent, lösungsorientiert",
+  "heading": "Bereit für eine fundierte SEO Analyse?",
   "html": "<p>Du willst wissen, was dein Ranking bremst? Ich finde technische Fehler, Content-Lücken und versteckte Potenziale – klar dokumentiert und priorisiert.<br/>Auch bei allgemeiner <a href=\"/seo-beratung/\">SEO Beratung</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics</a> unterstütze ich dich gern.<br/>Schreib mir kurz zu deinem Projekt, und ich melde mich mit einer ersten Einschätzung.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in SEO &amp; Web Analytics. Ich arbeite direkt, transparent und ohne Marketing-Blabla. Ob Audit, Beratung oder Tracking – du bekommst genau die Unterstützung, die du brauchst.</p>",
   "services": [
@@ -209,8 +209,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "faq": {
   "heading": "Fragen zur SEO Analyse",

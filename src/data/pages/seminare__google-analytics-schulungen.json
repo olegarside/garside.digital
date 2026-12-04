@@ -45,8 +45,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Google Analytics Schulung – Tracking, GA4 & Dashboards für Teams",
-  "heading": "Praxisnah. Verständlich. Direkt anwendbar.",
+  "eyebrow": "Praxisnah, verständlich, direkt anwendbar",
+  "heading": "Google Analytics Schulung zu Tracking, GA4 und Dashboards",
   "items": [
    {
     "title": "Tracking-Setup & Tag Manager",
@@ -75,12 +75,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Google Analytics Schulung mit Branchenkenntnis",
-  "heading": "Projekte quer durch alle Bereiche"
+  "eyebrow": "Projekte quer durch alle Bereiche",
+  "heading": "Hier habe ich mein Wissen schon weitergegeben"
  },
  "why": {
-  "eyebrow": "Warum eine individuelle Google Analytics Schulung die beste Wahl ist",
-  "heading": "Erfahrung, Praxis und Verständnis statt Standard-Seminar",
+  "eyebrow": "Erfahrung und Praxis statt Standard-Seminar",
+  "heading": "Warum sich eine individuelle Google Analytics Schulung lohnt",
   "text": "<p>Jede Schulung sollte so individuell sein wie die Daten, mit denen du arbeitest. Mit über 15 Jahren Erfahrung in <a href=\"/seo-beratung/\">SEO</a>, <a href=\"/web-analytics-beratung/\">Web Analytics und Datenstrategie</a> vermittle ich Wissen, das direkt anwendbar ist. Ohne starre Module, ohne Agenturprozesse – dafür mit echtem Praxisbezug und persönlicher Betreuung.</p>",
   "items": [
    {
@@ -104,8 +104,8 @@
   "image": "/img/2025/09/online-marketing-seminar.svg"
  },
  "services": {
-  "eyebrow": "Google Analytics Schulungen: Inhalte & Themen im Überblick",
-  "heading": "So lernst du, Daten wirklich zu verstehen",
+  "eyebrow": "Inhalte und Themen im Überblick",
+  "heading": "So lernst du, deine Daten wirklich zu verstehen",
   "text": "<p>Von Tracking-Setup bis Reporting: praxisnahes Wissen für dein Team.</p>",
   "items": [
    {
@@ -137,8 +137,8 @@
   "image": "/img/2025/09/technical-seo-audit.svg"
  },
  "process": {
-  "eyebrow": "So läuft dein Google Analytics Seminar ab",
-  "heading": "Klarer Ablauf, praxisnahes Lernen und greifbare Ergebnisse",
+  "eyebrow": "Klarer Ablauf, greifbare Ergebnisse",
+  "heading": "So läuft dein Google Analytics Seminar ab",
   "text": "<p>Damit du das Maximum aus deiner Google Analytics Schulung mitnimmst, läuft jedes Seminar nach einem klaren und transparenten Ablauf. Im ersten Gespräch legen wir gemeinsam die Ziele und den Wissensstand fest. Darauf aufbauend folgt die Schulung – individuell, praxisorientiert und mit deinen echten Daten. Anschließend erhältst du eine Zusammenfassung, weiterführende Materialien und Tipps, um das Gelernte direkt im Alltag umzusetzen. So bleibt das Wissen nicht in Folien, sondern wird zum echten Mehrwert.</p>",
   "image": "/img/2025/09/online-marketing-schulung.svg",
   "steps": [
@@ -163,8 +163,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Google Analytics Schulungen & Seminare",
-  "heading": "Transparente Kosten, praxisnahe Inhalte und individuelle Vorbereitung",
+  "eyebrow": "Transparente Kosten, individuelle Vorbereitung",
+  "heading": "Preise für Google Analytics Schulungen",
   "text": "<p>Du erhältst ein passendes Angebot mit Vorbereitung, Praxisübungen und Nachbetreuung – klar kalkuliert und ohne versteckte Kosten.</p>",
   "plans": [
    {
@@ -195,8 +195,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit, Google Analytics wirklich zu verstehen?",
-  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit, Google Analytics wirklich zu verstehen?",
   "html": "<p>Du möchtest lernen, wie du Google Analytics richtig einsetzt oder suchst ein Seminar für dein Team?</p><p>Ob Grundlagen, GA4-Einrichtung oder Reporting mit Data Studio – ich gestalte die Schulung individuell nach deinen Zielen. Wenn du stattdessen Unterstützung bei <a href=\"/seo-beratung/\">SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics Beratung</a> brauchst, helfe ich dir natürlich auch dort weiter.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Web Analytics und SEO. Meine Schulungen und Beratungen sind praxisnah, klar strukturiert und ohne unnötiges Marketing-Gerede. Du bekommst genau die Unterstützung, die du brauchst – egal ob für dein Team, ein spezielles Projekt oder zur langfristigen Optimierung deiner Datenstrategie.</p>",
   "services": [
@@ -208,8 +208,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "mirror": true,
  "faq": {

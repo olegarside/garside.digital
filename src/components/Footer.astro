@@ -20,13 +20,13 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
         </div>
       </div>
       <div>
-        <h2 class="fh">Dienstleistungen</h2>
+        <p class="fh">Dienstleistungen</p>
         <ul class="links">
           {footerServices.map((s) => <li><a href={s.href}><Fragment set:html={icons.circleDot} />{s.label}</a></li>)}
         </ul>
       </div>
       <div>
-        <h2 class="fh">Kontakt</h2>
+        <p class="fh">Kontakt</p>
         <p><a class="mail" href={`mailto:${site.email}`} data-track="contact_click"><Fragment set:html={icons.envelope} />{site.email}</a></p>
         <a href="/kontakt/" class="btn elementor-button dark">Kostenlose Analyse</a>
       </div>
@@ -49,7 +49,8 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   .social { display: flex; gap: var(--space-3); }
   .social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--white); color: var(--primary); }
   .social :global(svg) { width: 17px; height: 17px; }
-  .fh { color: var(--white); font-size: var(--fs-h3); margin: var(--space-2) 0 var(--space-4); }
+  /* Column labels, not headings: the footer is the same on every page and stays out of the outline. */
+  .fh { color: var(--white); font: 800 var(--fs-h3)/var(--lh-head) var(--font-head); margin: var(--space-2) 0 var(--space-4); }
   .links { list-style: none; margin: 0; padding: 0; }
   .links a { display: inline-flex; align-items: center; gap: var(--space-3); min-height: 44px; color: var(--white); font: 500 1.0625rem/1.3 var(--font-head); }
   .links :global(svg) { width: 12px; height: 12px; flex: none; }

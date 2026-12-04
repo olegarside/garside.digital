@@ -41,8 +41,8 @@ const prices = [
   { name: 'Schulungen', sub: 'für Einzel-Coachings oder Inhouse-Teams', price: '950', period: 'ab einmalig', features: ['Individuelle Inhalte', 'Praxisnah & verständlich', 'Unterlagen inklusive'], button: 'Jetzt buchen' },
 ];
 const contact = {
-  eyebrow: 'Bereit, loszulegen?',
-  heading: 'Unkompliziert, persönlich, ehrlich - ich freue mich auf deine Anfrage',
+  eyebrow: 'Unkompliziert, persönlich, ehrlich',
+  heading: 'Bereit, loszulegen?',
   html: '<p>Du hast ein Projekt, bei dem dir jemand mit Web Analytics Know-how oder SEO-Erfahrung den Rücken freihalten soll? Oder brauchst du einfach mal einen zweiten Blick auf dein Tracking-Setup? Dann schreibe mir kurz etwas über dein Projekt und ich melde mich mit meinen ersten Einschätzungen bei dir!</p>',
   about: '<p>Ich bin Ole, Freelancer mit Fokus auf Google Analytics 4 und nachhaltigem SEO. Ich arbeite direkt, transparent und ohne irgendwelchen schlauen Worten. Das heißt: Du bekommst genau die Unterstützung, die du brauchst, ob als verlängerter Arm deines Teams oder für ein klar abgegrenztes Projekt.</p>',
   services: ['Web Analytics Beratung', 'SEO Beratung', 'Schulungen'],
@@ -58,7 +58,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <section class="home-hero">
     <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager themed />
     <div class="head">
-      <h1><span class="eyebrow">SEO & Web Analytics Freelancer</span> Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true" data-text="optimieren"></span></span></h1>
+      <h1><span class="eyebrow">SEO & Web Analytics Freelancer<span class="sr-only">:</span></span> Deinen Website Traffic <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(words)}>{words[1]}</span><span class="sizer" aria-hidden="true" data-text="optimieren"></span></span></h1>
     </div>
     <div class="rocket-wrap" data-mouse-track="0.3"><img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" /></div>
   </section>
@@ -71,7 +71,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
         <Img src="/img/ole/ole-garside-raum.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" quality={85} />
       </div>
       <div>
-        <SectionHead eyebrow="Web Analyst Experte & SEO Freelancer" heading="Moin, ich bin Ole Garside" />
+        <SectionHead eyebrow="Web Analytics Experte & SEO Freelancer" heading="Moin, ich bin Ole Garside" />
         <p>Seitdem mein Vater Ende der 90er das 56k Modem in das Internet einwählte und der Computer laut PIIIIIEEEEEP CRWWWW machte, war ich verzaubert. Das Internet gibt uns nicht nur großartige Möglichkeiten für die Verbreitung von Tik-Tok Videos und Memes, sondern auch um innovative Produkte gezielt zu vertreiben und deren Erfolg gezielt zu messen.</p>
         <p>In den letzten Jahren habe ich mich auf die Implementierung von umfassenden Website <a href="/web-analytics-beratung/">Trackings auf Basis von Google Analytics 4</a> spezialisiert.<br />Um das Paket abzurunden, bin ich zusätzlich <a href="/seo-beratung/">in allen Bereichen der Suchmaschinen-Optimierung</a> aktiv, um nicht nur die Potentiale zu identifizieren, sondern unterstütze auch bei der Umsetzung.</p>
         <div class="badges">
@@ -87,7 +87,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <!-- Services grid -->
   <section class="section services">
     <div class="wrap">
-      <SectionHead eyebrow="Meine Freelance Dienstleistungen" heading="Optimiere deinen Traffic" center>
+      <SectionHead eyebrow="Meine Freelance Leistungen" heading="Wobei ich dir helfen kann" center>
         <p class="lead">Ich helfe dir, deinen Website-Traffic richtig zu erfassen, zu verstehen und ihn mit Hilfe von Suchmaschinenoptimierung zu steigern.</p>
       </SectionHead>
       <div class="grid4 auto-grid">
@@ -102,7 +102,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     </div>
   </section>
 
-  <Industries eyebrow="Freelancer Erfahrung aus verschiedenen Branchen" heading="Hier habe ich schon mitgewirkt" />
+  <Industries eyebrow="Erfahrung aus vielen Branchen" heading="Hier habe ich schon mitgewirkt" />
 
   <!-- Google Analytics -->
   <section class="section">
@@ -120,7 +120,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     <Wave position="top" />
     <div class="wrap split">
       <div>
-        <SectionHead eyebrow="Website Reporting: Zahlen, die dir wirklich helfen" heading="Mach deine Daten zum Erfolgsfaktor!" href="/web-analytics-beratung/" white />
+        <SectionHead eyebrow="Mach deine Daten zum Erfolgsfaktor" heading="Website Reporting: Zahlen, die dir wirklich helfen" href="/web-analytics-beratung/" white />
         <p>Zahlen sollen dir helfen, nicht verwirren. Ich erstelle individuelle Website-Reports, die genau auf deine Ziele abgestimmt sind. Ob Klicks, Conversions oder Umsatz – du bekommst Antworten, die wirklich zählen. Mit klaren Dashboards behältst du jederzeit den Überblick und sparst Zeit.</p>
         <ul class="checks bold">
           <li>Klarheit: Verständliche Dashboards statt Datenchaos</li>
@@ -159,7 +159,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     <span class="shape tri c2" aria-hidden="true"></span>
     <span class="shape dot c3" aria-hidden="true"></span>
     <div class="wrap center">
-      <h2 class="title">Wie gut ist deine Website?</h2>
+      <p class="title">Wie gut ist deine Website?</p>
       <a class="btn elementor-button" href="#kontakt">Kostenloser SEO Check</a>
     </div>
     <Wave position="bottom" />
@@ -169,7 +169,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <section class="section">
     <div class="wrap split">
       <div>
-        <SectionHead eyebrow="Schulungen: Wissen aufbauen, das wirkt" heading="Google Analytics 4 & SEO praxisnah erklärt - für Teams und Einzelpersonen" pink href="/seminare/" />
+        <SectionHead eyebrow="Schulungen: Wissen aufbauen, das wirkt" heading="Google Analytics 4 & SEO praxisnah erklärt – für Teams und Einzelpersonen" pink href="/seminare/" />
         <p>Du willst endlich verstehen, was wirklich hinter deinen Zahlen steckt – oder dein SEO-Wissen strategisch vertiefen? In meinen Schulungen vermittle ich dir oder deinem Team das nötige Know-how, um datenbasierte Entscheidungen selbstbewusst zu treffen. Ob Einführung in Google Analytics 4, technische Einblicke ins Tracking, maßgeschneiderte SEO-Strategien oder Dashboards in Data Studio – die Inhalte richte ich individuell nach deinem Kenntnisstand und deinen Zielen aus. Klar, verständlich und direkt anwendbar im Alltag.</p>
         <div class="points auto-grid">
           {trainingPoints.map((p) => (
@@ -185,7 +185,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <section class="section light prices" style={`--rocket:url(${rocketBg})`}>
     <Wave position="top" />
     <div class="wrap">
-      <SectionHead eyebrow="Freiberufliche SEO & Analytics Beratung" heading="So viel kostet der Spaß" center>
+      <SectionHead eyebrow="Preise für SEO & Analytics Beratung" heading="So viel kostet der Spaß" center>
         <p class="lead">Ich bin großer Fan von Transparenz. Deshalb findest du hier meine Preise. Du zahlst nur für das, was du brauchst. Keine versteckten Kosten oder Konditionen. Ich verkaufe ja keine Jamba Sparabos.</p>
       </SectionHead>
       <div class="tables flex-grid">
@@ -204,7 +204,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   </section>
 
   <Contact contact={contact} page="/" />
-  <Testimonials eyebrow="Rezensionen meiner Kunden" heading="Zufriedene Kunden seit 2020" />
+  <Testimonials eyebrow="Rezensionen" heading="Zufriedene Kund:innen seit 2020" />
 </Base>
 
 <style>

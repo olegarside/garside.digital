@@ -46,8 +46,8 @@
   }
  },
  "cards": {
-  "eyebrow": "SEO Seminare mit Fokus auf das, was zählt",
-  "heading": "Verstehen, anwenden, besser ranken",
+  "eyebrow": "Verstehen, anwenden, besser ranken",
+  "heading": "SEO Seminare mit Fokus auf das, was zählt",
   "items": [
    {
     "title": "Keyword-Analyse & Suchintention",
@@ -76,12 +76,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "SEO Schulungen mit Branchen­erfahrung",
+  "eyebrow": "SEO Schulungen in vielen Branchen",
   "heading": "Hier habe ich mein Wissen schon weitergegeben"
  },
  "why": {
-  "eyebrow": "SEO Schulungen vom erfahrenen Freelancer",
-  "heading": "Erfahrung. Praxis. Persönlicher Austausch.",
+  "eyebrow": "Erfahrung, Praxis, persönlicher Austausch",
+  "heading": "Warum du SEO bei mir lernen solltest",
   "text": "<p>SEO lernt man nicht aus Büchern – sondern durch Projekte, Fehler und Erfahrung. Ich arbeite seit über 15 Jahren im SEO-Bereich, leite Workshops für Teams und bringe Wissen mit, das direkt aus der Praxis stammt. Keine leeren Theorien, sondern Training, das wirklich weiterhilft.</p>",
   "items": [
    {
@@ -105,7 +105,7 @@
   "image": "/img/2025/09/online-marketing-seminar.svg"
  },
  "services": {
-  "eyebrow": "SEO Seminare: Inhalte im Überblick",
+  "eyebrow": "Inhalte im Überblick",
   "heading": "Das erwartet dich in meinem SEO Training",
   "text": "<p>Von Grundlagen bis zur Umsetzung – praxisnah, aktuell und verständlich.</p>",
   "items": [
@@ -138,8 +138,8 @@
   "image": "/img/2025/09/technical-seo-audit.svg"
  },
  "process": {
-  "eyebrow": "Ablauf deiner SEO Schulung",
-  "heading": "Einfach, strukturiert und auf dein Team zugeschnitten",
+  "eyebrow": "Einfach und strukturiert",
+  "heading": "So läuft deine SEO Schulung ab",
   "text": "<p>Eine gute Schulung lebt von Klarheit und Praxisnähe. Im kostenlosen Erstgespräch besprechen wir, welche SEO-Themen für dich oder dein Team wirklich relevant sind. Danach folgt die eigentliche Schulung – live vor Ort oder online, mit echten Beispielen und praxisnahen Übungen. Zum Abschluss erhältst du alle Unterlagen, Checklisten und Empfehlungen, damit du das Gelernte direkt umsetzen kannst.</p>",
   "image": "/img/2025/09/online-marketing-schulung.svg",
   "steps": [
@@ -164,8 +164,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für SEO Schulungen & Seminare",
-  "heading": "Faire Konditionen – klar, transparent und ohne versteckte Kosten",
+  "eyebrow": "Klar, transparent, ohne versteckte Kosten",
+  "heading": "Preise für SEO Schulungen und Seminare",
   "text": "<p>Alle Preise beinhalten Vorbereitung, Schulungsunterlagen und Nachbetreuung – du zahlst nur für echte Leistung.</p>",
   "plans": [
    {
@@ -197,8 +197,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit, SEO selbst in die Hand zu nehmen?",
-  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit, SEO selbst in die Hand zu nehmen?",
   "html": "<p>Du möchtest SEO verstehen und selbst sicher anwenden? Dann ist eine individuelle Schulung der richtige Einstieg. Ich zeige dir, wie du Keywords analysierst, Inhalte optimierst und Daten auswertest – praxisnah und ohne Fachchinesisch. Wenn du lieber gezielte Unterstützung in der <a href=\"/seo-beratung/\">SEO Beratung</a> oder im <a href=\"/web-analytics-beratung/\">Analytics-Bereich</a> suchst, helfe ich dir natürlich auch dort weiter. Schreib mir kurz, was du vorhast, und ich melde mich mit einem Vorschlag.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in SEO und Web Analytics. Ich biete Schulungen, Beratung und Unterstützung genau dort, wo du sie brauchst – direkt, transparent und immer mit Fokus auf Ergebnisse. Ob als Workshop für dein Team oder als individuelle SEO Beratung: Du bekommst Wissen, das funktioniert.</p>",
   "services": [
@@ -210,8 +210,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "mirror": true,
  "faq": {

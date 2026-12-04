@@ -44,8 +44,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Google Analytics Freelancer",
-  "heading": "Daten verstehen. Tracking optimieren. Entscheidungen treffen.",
+  "eyebrow": "Daten verstehen, Tracking optimieren",
+  "heading": "So helfe ich dir als Google Analytics Freelancer",
   "items": [
    {
     "title": "Tracking Setups & Optimierung",
@@ -74,12 +74,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Google Analytics Erfahrung aus verschiedenen Branchen",
+  "eyebrow": "Web Analytics in vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum du auf professionelle Web Analytics Beratung setzen solltest",
-  "heading": "Versteh deine Nutzer:innen, bevor du dein Budget verbrennst!",
+  "eyebrow": "Erst verstehen, dann Budget ausgeben",
+  "heading": "Warum sich professionelle Web Analytics Beratung lohnt",
   "text": "<p>Ohne sauberes Tracking bleibt Online-Marketing oft blind. Ich helfe dir, das volle Potenzial deiner Daten auszuschöpfen – datenschutzkonform, verständlich und auf deine Ziele ausgerichtet.</p>",
   "items": [
    {
@@ -103,8 +103,8 @@
   "image": "/img/illustrationen/team-praesentation.svg"
  },
  "services": {
-  "eyebrow": "Web Analytics Leistungen",
-  "heading": "Technisch sauber. Datenschutzkonform. Passend für dein Setup.",
+  "eyebrow": "Technisch sauber und datenschutzkonform",
+  "heading": "Meine Web Analytics Leistungen",
   "text": "<p>So unterstütze ich dich bei der Einrichtung und Optimierung deines Trackings – von GA4 bis Data Studio!</p>",
   "items": [
    {
@@ -136,8 +136,8 @@
   "image": "/img/illustrationen/zielgruppe-zielscheibe.svg"
  },
  "process": {
-  "eyebrow": "Google Analytics Freelancer",
-  "heading": "Ein klarer Prozess - für sauberes Tracking und verständliche Daten.",
+  "eyebrow": "Ein klarer Prozess",
+  "heading": "So läuft dein Tracking-Projekt ab",
   "text": "<p>Jede Website und jedes Unternehmen ist anders – darum ist meine Beratung immer individuell. Ich begleite dich Schritt für Schritt: von der Analyse deines aktuellen Setups über die technische Umsetzung bis hin zur verständlichen Erklärung deiner Daten. Egal ob punktuelles Projekt oder langfristige Unterstützung: du bekommst einen klaren Prozess und persönliche Betreuung vom zertifizierten Analytics Freelancer.</p>",
   "image": "/img/illustrationen/beratung-handschlag.svg",
   "steps": [
@@ -162,8 +162,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Google Analytics Beratung & Tracking Setup",
-  "heading": "Transparente Preise – ohne Buzzwords oder Kleingedrucktes.",
+  "eyebrow": "Ohne Buzzwords oder Kleingedrucktes",
+  "heading": "Preise für Google Analytics Beratung und Tracking Setup",
   "text": "<p>Du zahlst nur für das, was du brauchst – fair, flexibel und ohne Abo-Fallen.</p>",
   "plans": [
    {
@@ -195,8 +195,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für bessere Daten?",
-  "heading": "Unkompliziert, persönlich, ehrlich: ich freue mich auf deine Anfrage",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit für bessere Daten?",
   "html": "<p>Du brauchst Unterstützung beim Setup oder der Optimierung deines Web Trackings? Ob GA4, Tag Manager oder Consent Management: ich helfe dir dabei, dein Analytics sauber und nachhaltig aufzusetzen. Und wenn du zusätzlich jemanden brauchst, der bei SEO den Überblick behält, bekommst du das direkt mit dazu. Schreib mir kurz, worum’s geht – ich melde mich mit einer ehrlichen Einschätzung.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit Fokus auf Google Analytics 4, Tracking-Optimierung und nachhaltigem SEO. Ich arbeite direkt, transparent und ohne Buzzword-Bingo. Ob als externer Sparringspartner oder als verlängerter Arm deines Teams: Du bekommst genau die Unterstützung, die dein Projekt gerade braucht!</p>",
   "services": [
@@ -208,8 +208,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "mirror": true,
  "faq": {
