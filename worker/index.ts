@@ -132,6 +132,58 @@ async function handleContact(req: Request, env: Env): Promise<Response> {
   return json({ ok: true });
 }
 
+/** A page URL (no file extension). Files like /img/x.svg or /index.md go straight to the asset store. */
+const isPagePath = (path: string) => !/\.[a-z0-9]+$/i.test(path);
+
+/** q-value of a media type in an Accept header (0 if absent). Wildcards are ignored on purpose. */
+function quality(accept: string, type: string): number {
+  for (const part of accept.toLowerCase().split(',')) {
+    const [t, ...params] = part.trim().split(';');
+    if (t.trim() !== type) continue;
+    const q = params.map((p) => p.trim()).find((p) => p.startsWith('q='));
+    return q ? Number(q.slice(2)) || 0 : 1;
+  }
+  return 0;
+}
+
+/** Rough token count for "x-markdown-tokens" (same header as Cloudflare's Markdown for Agents): ~4 characters per token. */
+const tokens = (text: string) => Math.ceil(text.length / 4);
+
+/**
+ * Pages: one permanent redirect to the trailing-slash URL (the asset store would answer with a 307),
+ * Markdown for agents that ask for it (Accept: text/markdown, preferred over HTML), otherwise the HTML.
+ * Both variants live at the same URL, so every page response says "Vary: Accept" for caches.
+ */
+async function servePage(req: Request, url: URL, env: Env): Promise<Response> {
+  if (!url.pathname.endsWith('/')) {
+    url.pathname += '/';
+    return Response.redirect(url.toString(), 301);
+  }
+  const accept = req.headers.get('Accept') ?? '';
+  const md = quality(accept, 'text/markdown');
+  if (md > 0 && md >= quality(accept, 'text/html')) {
+    const res = await env.ASSETS.fetch(new Request(new URL(`${url.pathname}index.md`, url), { method: 'GET' }));
+    if (res.ok) {
+      const text = await res.text();
+      return new Response(req.method === 'HEAD' ? null : text, {
+        headers: {
+          'content-type': 'text/markdown; charset=utf-8',
+          vary: 'Accept',
+          'cache-control': 'public, max-age=0, must-revalidate',
+          link: `<${url.origin}${url.pathname}>; rel="canonical"`,
+          'content-signal': 'search=yes, ai-input=yes, ai-train=yes',
+          'x-markdown-tokens': String(tokens(text)),
+          'x-content-type-options': 'nosniff',
+        },
+      });
+    }
+  }
+  const res = await env.ASSETS.fetch(req);
+  const out = new Response(res.body, res);
+  out.headers.append('Vary', 'Accept');
+  return out;
+}
+
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -143,6 +195,7 @@ export default {
       return handleContact(req, env);
     }
     if (url.pathname.startsWith('/api/')) return json({ ok: false, error: 'not found' }, 404);
+    if ((req.method === 'GET' || req.method === 'HEAD') && isPagePath(url.pathname)) return servePage(req, url, env);
     return env.ASSETS.fetch(req);
   },
 } satisfies ExportedHandler<Env>;

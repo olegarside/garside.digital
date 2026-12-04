@@ -28,6 +28,12 @@ const lines = [
   `  Content-Security-Policy-Report-Only: ${csp}`,
   ...(noindex ? ['  X-Robots-Tag: noindex, nofollow'] : []),
   '',
+  // Markdown copies of the pages (scripts/markdown.mjs) are for AI agents, not for the search index:
+  // the HTML URL is the one to rank. Agents get them via "Accept: text/markdown" on the normal URL.
+  '/*.md',
+  '  X-Robots-Tag: noindex',
+  '  Content-Type: text/markdown; charset=utf-8',
+  '',
   '/_astro/*',
   '  Cache-Control: public, max-age=31536000, immutable',
   '',

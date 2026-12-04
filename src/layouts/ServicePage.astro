@@ -11,11 +11,13 @@ import Contact from '../components/Contact.astro';
 import Testimonials from '../components/Testimonials.astro';
 import Faq from '../components/Faq.astro';
 import Related from '../components/Related.astro';
+import { lastmod } from '../lib/lastmod.mjs';
 
 // One template for all nine service pages (SEO, Web Analytics, Seminare and their sub pages);
 // the content of each page lives in src/data/pages/<slug>.json.
 interface Props { page: any }
 const { page } = Astro.props;
+const updated = lastmod(page.slug);
 const strip = (h: string) => h.replace(/<[^>]+>/g, '');
 const faqSchema = page.faq ? [{
   '@context': 'https://schema.org', '@type': 'FAQPage',
@@ -31,7 +33,7 @@ const faqSchema = page.faq ? [{
   <ServiceList services={page.services} flip={page.mirror} />
   <Process process={page.process} flip={page.mirror} />
   <Pricing pricing={page.pricing} />
-  {page.faq && <Faq faq={page.faq} />}
+  {page.faq && <Faq faq={page.faq} updated={updated} />}
   <Related slug={page.slug} />
   <Contact contact={page.contact} page={page.slug} />
   <Testimonials eyebrow={page.testimonials.eyebrow} heading={page.testimonials.heading} />

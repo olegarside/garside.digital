@@ -13,8 +13,9 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "force-trailing-slash",
-    // Only /api/* reaches the Worker code first; everything else is served straight from the asset store.
-    "run_worker_first": ["/api/*"]
+    // The Worker runs first for /api/* (contact form) and for pages (Markdown for agents on "Accept: text/markdown",
+    // 301 to the trailing-slash URL). Files (CSS, JS, images, fonts, .md, .txt, .xml) go straight to the asset store.
+    "run_worker_first": ["/*", "!/_astro/*", "!/img/*", "!/anim/*", "!/*.*"]
   },
   "vars": {
     "CONTACT_TO": "ole@garside.digital",
