@@ -156,7 +156,8 @@ const data = JSON.parse(fs.readFileSync(inFile, 'utf8'));
     .replace(/^<svg (?![^>]*xmlns:xlink)/, '<svg xmlns:xlink="http://www.w3.org/1999/xlink" ')
     .replace(/ preserveAspectRatio="xMidYMid meet"/, '');
   if (!svg.includes('xmlns="http://www.w3.org/2000/svg"')) svg = svg.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ');
-  const style = cssFile ? `<style>${fs.readFileSync(cssFile, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').trim()}</style>` : '';
+  // The CSS can target "#dark:target ~ *" (see design/lottie/hero-scene.dark.css): the empty #dark group is its anchor.
+  const style = cssFile ? `<style>${fs.readFileSync(cssFile, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s+/g, ' ').trim()}</style><g id="dark"></g>` : '';
   if (style) svg = svg.replace(/^(<svg[^>]*>)/, `$1${style}`);
   fs.writeFileSync(outFile, svg);
   console.log(path.basename(outFile), 'frames', frames, 'fps', fr, 'animations', animCount, 'bytes', svg.length);
