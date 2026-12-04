@@ -42,6 +42,8 @@ const { eyebrow, heading } = Astro.props;
   figure { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-5); width: 100%; }
   blockquote { margin: 0; }
   figcaption { display: flex; align-items: center; gap: var(--space-3); }
+  /* The <picture> wrapper is the flex item: without flex: none it shrank next to long titles (oval photos). */
+  figcaption :global(picture) { flex: none; width: 64px; height: 64px; }
   figcaption :global(img) { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; }
   figcaption strong { display: block; color: var(--pink-text); font: 700 1rem/1.3 var(--font-head); }
   figcaption small { font-size: var(--fs-small); line-height: 1.4; color: var(--muted); }
