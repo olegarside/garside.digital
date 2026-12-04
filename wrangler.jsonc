@@ -20,5 +20,15 @@
   "vars": {
     "CONTACT_TO": "ole@garside.digital",
     "CONTACT_FROM": "Kontaktformular garside.digital <kontakt@garside.digital>"
+  },
+  // Worker Previews (PR builds, `npx wrangler preview`) inherit nothing from the top level, so this block is required.
+  // Same recipient/sender as production. Secrets (RESEND_API_KEY, TURNSTILE_SECRET) are NOT inherited either:
+  // without them the contact form in a Preview answers 502 reason=not_configured and sends no mail.
+  // To test the form in Previews: `npx wrangler preview base-config secret put RESEND_API_KEY` (applies to new Previews).
+  "previews": {
+    "vars": {
+      "CONTACT_TO": "ole@garside.digital",
+      "CONTACT_FROM": "Kontaktformular garside.digital <kontakt@garside.digital>"
+    }
   }
 }
