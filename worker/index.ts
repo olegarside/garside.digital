@@ -74,10 +74,10 @@ async function sendMail(env: Env, m: { replyTo: string; replyName: string; subje
       headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ from: env.CONTACT_FROM, to: [env.CONTACT_TO], reply_to: `${m.replyName} <${m.replyTo}>`, subject: m.subject, text: m.text }),
     });
-    if (!res.ok) throw new Error(`resend ${res.status}: ${await res.text()}`);
+    if (!res.ok) throw Object.assign(new Error(`resend ${res.status}: ${await res.text()}`), { reason: `resend_${res.status}` });
     return;
   }
-  throw new Error('no mail backend configured (EMAIL binding or RESEND_API_KEY)');
+  throw Object.assign(new Error('no mail backend configured (EMAIL binding or RESEND_API_KEY)'), { reason: 'not_configured' });
 }
 
 async function handleContact(req: Request, env: Env): Promise<Response> {
@@ -124,7 +124,10 @@ async function handleContact(req: Request, env: Env): Promise<Response> {
     await sendMail(env, { replyTo: email, replyName: name, subject: `Neue Anfrage von ${name} (${formName})`, text });
   } catch (e) {
     console.error('contact form mail failed', e);
-    return json({ ok: false, error: 'mail' }, 502);
+    // The reason is a short code only (no provider message, no secrets), so a failed test can be diagnosed
+    // from the browser's network tab: not_configured, resend_401 (bad key), resend_403/422 (domain not verified)…
+    const reason = (e as { reason?: string })?.reason ?? 'send_failed';
+    return json({ ok: false, error: 'mail', reason }, 502);
   }
   return json({ ok: true });
 }
