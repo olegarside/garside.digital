@@ -301,6 +301,9 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   }
   @media (max-width: 767px) {
     .about { padding-top: var(--space-6); }
+    /* Smaller portrait on phones, so the intro text starts within the first screen. */
+    .portrait { width: min(72%, 280px); }
+    .badge { width: 96px; left: -6%; top: 0; font-size: .8125rem; }
     /* Shapes move to the edges so they never sit behind the heading or the button. */
     .cta .shape { --size: 52px; }
     .cta .shape.dot { --size: 22px; }
