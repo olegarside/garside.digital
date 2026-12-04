@@ -44,18 +44,30 @@ export function initForms() {
       msg.className = 'msg elementor-message ' + (ok ? 'elementor-message-success' : 'elementor-message-danger');
       msg.textContent = text;
     };
+    const fail = (lead: string) => {
+      msg.className = 'msg elementor-message elementor-message-danger';
+      msg.textContent = lead + ' ';
+      const a = document.createElement('a');
+      a.href = 'mailto:ole@garside.digital';
+      a.textContent = 'ole@garside.digital';
+      msg.append('Schreib mir gern direkt an ', a, '.');
+    };
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       msg.className = 'msg';
       msg.textContent = '';
-      let first: HTMLElement | null = null;
+      let first: HTMLInputElement | null = null;
       form.querySelectorAll<HTMLInputElement>('input[required]').forEach((i) => {
-        const bad = !i.value.trim() || (i.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(i.value.trim()));
-        i.setAttribute('aria-invalid', String(bad));
-        if (bad && !first) first = i;
+        const v = i.value.trim();
+        const text = !v ? (i.type === 'email' ? 'Bitte gib deine E-Mail-Adresse an.' : 'Bitte gib deinen Namen an.')
+          : i.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? 'Diese E-Mail-Adresse sieht unvollständig aus.' : '';
+        i.setAttribute('aria-invalid', String(!!text));
+        const err = document.getElementById(`${i.id}-err`);
+        if (err) err.textContent = text;
+        if (text && !first) first = i;
       });
-      if (first) { (first as HTMLElement).focus(); show('Bitte fülle Name, E-Mail und Website aus.', false); return; }
+      if (first) { (first as HTMLInputElement).focus(); return; }
       btn.disabled = true;
       const label = btn.textContent;
       btn.textContent = 'Wird gesendet …';
@@ -63,16 +75,19 @@ export function initForms() {
         const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
         const data = await res.json().catch(() => ({}));
         if (!res.ok || !data.ok) throw new Error(data.error || 'Fehler');
+        const services = Array.from(form.querySelectorAll<HTMLInputElement>('input[name=services]:checked')).map((i) => i.value);
+        (window as unknown as { dataLayer?: object[] }).dataLayer?.push({
+          event: 'generate_lead',
+          form_name: form.getAttribute('name') || 'Kontakt',
+          form_services: services.join(', ') || 'keine Auswahl',
+        });
         form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input:not([type=hidden]):not([type=checkbox]), textarea').forEach((i) => (i.value = ''));
         form.querySelectorAll<HTMLInputElement>('input[type=checkbox]').forEach((i) => (i.checked = false));
-        show('Danke für deine Nachricht! Ich melde mich in Kürze bei dir.', true);
+        show('Danke für deine Nachricht! Ich melde mich innerhalb von 1–2 Werktagen bei dir.', true);
       } catch (err) {
-        show(
-          (err as Error).message === 'turnstile'
-            ? 'Die Sicherheitsprüfung ist fehlgeschlagen. Bitte lade die Seite neu und versuche es noch einmal.'
-            : 'Das hat leider nicht geklappt. Bitte versuche es erneut oder schreib mir direkt an ole@garside.digital.',
-          false,
-        );
+        fail((err as Error).message === 'turnstile'
+          ? 'Die Sicherheitsprüfung ist fehlgeschlagen. Bitte lade die Seite neu und versuche es noch einmal.'
+          : 'Das hat leider nicht geklappt. Bitte versuche es erneut.');
       } finally {
         btn.disabled = false;
         btn.textContent = label;

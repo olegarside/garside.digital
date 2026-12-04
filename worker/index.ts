@@ -97,7 +97,7 @@ async function handleContact(req: Request, env: Env): Promise<Response> {
   const services = form.getAll('services').map((s) => oneLine(clean(s, 100))).filter(Boolean).slice(0, 10);
   const page = oneLine(clean(form.get('page'), 200));
   const formName = oneLine(clean(form.get('form_name'), 100)) || 'Kontakt';
-  if (!name || !emailRe.test(email) || !website) return json({ ok: false, error: 'validation' }, 422);
+  if (!name || !emailRe.test(email)) return json({ ok: false, error: 'validation' }, 422);
 
   if (env.TURNSTILE_SECRET) {
     const token = clean(form.get('cf-turnstile-response'), 4096);
@@ -113,7 +113,7 @@ async function handleContact(req: Request, env: Env): Promise<Response> {
     '',
     `Name: ${name}`,
     `E-Mail: ${email}`,
-    `Website: ${website}`,
+    `Website: ${website || '–'}`,
     `Services: ${services.length ? services.join(', ') : '–'}`,
     '',
     'Nachricht:',
