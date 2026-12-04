@@ -44,8 +44,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Piwik PRO Beratung & Implementierung",
-  "heading": "Datenschutz bewahren. Daten verstehen. Erfolg messen.",
+  "eyebrow": "Datenschutz bewahren, Daten verstehen",
+  "heading": "Piwik PRO Beratung und Implementierung",
   "items": [
    {
     "title": "Datenschutz & EU-Hosting",
@@ -74,12 +74,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Piwik PRO & Web-Analytics Erfahrung in vielen Branchen",
+  "eyebrow": "Web Analytics in vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum ein Piwik PRO Freelancer die bessere Wahl ist",
-  "heading": "Erfahrung. Unabhängigkeit. Datenschutz im Fokus.",
+  "eyebrow": "Erfahrung, Unabhängigkeit, Datenschutz",
+  "heading": "Warum ein Piwik PRO Freelancer zu dir passt",
   "text": "<p>Ob Migration von GA4, neues Tracking-Setup oder datenschutzkonforme Analyse – als unabhängiger Freelancer helfe ich dir, Piwik PRO optimal einzurichten und zu verstehen.<br/>Du profitierst von über 15 Jahren Analytics- und SEO-Erfahrung, direkter Kommunikation und flexibler Abrechnung – ganz ohne Agenturumwege.</p>",
   "items": [
    {
@@ -103,8 +103,8 @@
   "image": "/img/illustrationen/team-praesentation.svg"
  },
  "services": {
-  "eyebrow": "Piwik PRO Features & Beratung im Überblick",
-  "heading": "So unterstütze ich dich beim Einsatz von Piwik PRO",
+  "eyebrow": "Features und Beratung im Überblick",
+  "heading": "So unterstütze ich dich bei Piwik PRO",
   "text": "<p>Von Setup bis Reporting: So holst du mit Piwik PRO das Maximum aus deinen Daten heraus. DSGVO-konform, technisch sauber und perfekt auf deine SEO- und Marketingziele abgestimmt.</p>",
   "items": [
    {
@@ -132,8 +132,8 @@
   "image": "/img/illustrationen/zielgruppe-zielscheibe.svg"
  },
  "process": {
-  "eyebrow": "So läuft die Zusammenarbeit bei deiner Piwik PRO Beratung",
-  "heading": "Klarer Prozess. Verständliche Ergebnisse. Datenschutz im Fokus.",
+  "eyebrow": "Klarer Prozess, verständliche Ergebnisse",
+  "heading": "So läuft deine Piwik PRO Beratung ab",
   "text": "<p>Ein gutes Analytics-Setup entsteht nicht zufällig, sondern durch klare Abstimmung und sauberes Vorgehen. Im ersten Schritt analysieren wir deine Ziele, dein aktuelles Tracking und mögliche Datenlücken. Anschließend richte ich Piwik PRO so ein, dass du verlässliche, DSGVO-konforme Daten erhältst – inklusive Schulung für dein Team. Nach Abschluss erhältst du eine Dokumentation, Dashboards und Empfehlungen für die Weiterentwicklung deiner Analysen.</p>",
   "image": "/img/illustrationen/beratung-handschlag.svg",
   "steps": [
@@ -158,8 +158,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Piwik PRO Beratung & Setup",
-  "heading": "Klare Preise – transparent, fair und ohne Agenturumwege.",
+  "eyebrow": "Transparent, fair, ohne Agenturumwege",
+  "heading": "Preise für Piwik PRO Beratung und Setup",
   "text": "<p>Du zahlst nur für echte Leistung – individuell, flexibel und genau nach deinem Bedarf.</p>",
   "plans": [
    {
@@ -191,8 +191,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für sauberes Tracking?",
-  "heading": "Ehrlich, direkt, persönlich – ich freue mich auf deine Anfrage.",
+  "eyebrow": "Ehrlich, direkt, persönlich",
+  "heading": "Bereit für sauberes Tracking?",
   "html": "<p>Du möchtest dein Piwik PRO Setup professionell aufbauen oder bestehendes Tracking verbessern? Ich helfe dir bei der technischen Einrichtung, Datenschutz-Konfiguration und Auswertung deiner Daten – klar, transparent und ohne Agenturumwege. Und wenn du zusätzlich <a href=\"/seo-beratung/\">Unterstützung in SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics 4</a> brauchst, profitierst du von über 15 Jahren Erfahrung in beiden Welten.<br/>Erzähl mir kurz von deinem Projekt – ich melde mich mit einer ehrlichen Einschätzung und konkreten nächsten Schritten.</p>",
   "about": "<p>Ich bin Ole – Freelancer mit Fokus auf Piwik PRO, Google Analytics 4 und nachhaltigem SEO. Ich arbeite transparent, praxisnah und ohne Marketing-Floskeln. Ob als externer Sparringspartner oder als Teil deines Teams: Du bekommst genau die Unterstützung, die dein Web-Tracking und deine Sichtbarkeit wirklich voranbringen.</p>",
   "services": [
@@ -204,8 +204,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "mirror": true,
  "faq": {

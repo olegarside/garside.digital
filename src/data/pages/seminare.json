@@ -49,8 +49,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Online Marketing Seminare im Überblick",
-  "heading": "Finde das Seminar, das zu dir und deinem Team passt",
+  "eyebrow": "Für dich und dein Team",
+  "heading": "Meine Online Marketing Seminare im Überblick",
   "items": [
    {
     "title": "SEO Schulungen",
@@ -79,12 +79,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Online Marketing Schulungen für verschiedene Branchen",
-  "heading": "Vom E-Commerce bis zur Pharma – praxisnahes Wissen für dein Team"
+  "eyebrow": "Vom E-Commerce bis zur Pharma",
+  "heading": "Hier habe ich mein Wissen schon weitergegeben"
  },
  "why": {
-  "eyebrow": "Warum du auf meine Online Marketing Schulungen setzen solltest",
-  "heading": "Lerne von einem Experten, der seit über 15 Jahren mitten im Online Marketing steht",
+  "eyebrow": "Seit über 15 Jahren mitten im Online Marketing",
+  "heading": "Warum sich meine Online Marketing Schulungen lohnen",
   "text": "<p>SEO, Analytics &amp; Online Marketing sind komplex – aber mit der richtigen Schulung werden sie verständlich und direkt umsetzbar. Ich bringe Erfahrung aus Agenturen, Inhouse-Teams und über 15 Jahren Praxis mit, um dir und deinem Team genau das Wissen zu vermitteln, das ihr für eure Projekte braucht.</p>",
   "items": [
    {
@@ -108,8 +108,8 @@
   "image": "/img/2025/09/online-marketing-seminar.svg"
  },
  "services": {
-  "eyebrow": "Schulungsinhalte für Online Marketing Seminare",
-  "heading": "Das lernst du in meinen Seminaren: praxisnah & direkt umsetzbar",
+  "eyebrow": "Praxisnah und direkt umsetzbar",
+  "heading": "Das lernst du in meinen Seminaren",
   "text": "<p>Meine Online Marketing Schulungen verbinden SEO &amp; Analytics Grundlagen mit Praxisübungen, die du und dein Team sofort anwenden kann.</p>",
   "items": [
    {
@@ -137,8 +137,8 @@
   "image": "/img/2025/09/technical-seo-audit.svg"
  },
  "process": {
-  "eyebrow": "Ablauf deiner Online Marketing Schulung",
-  "heading": "So funktioniert unsere Zusammenarbeit: klar, transparent und unkompliziert",
+  "eyebrow": "Klar, transparent, unkompliziert",
+  "heading": "So läuft deine Online Marketing Schulung ab",
   "text": "<p>Damit du genau weißt, was dich erwartet, habe ich den Ablauf meiner Seminare klar strukturiert. Wir starten mit einem kurzen Erstgespräch, in dem wir deine Ziele und Wünsche festlegen. Anschließend folgt der eigentliche Schulungstermin – online oder vor Ort – bei dem wir praxisnah an deinen Themen arbeiten. Zum Abschluss erhältst du die Präsentation, eine Nachbesprechung sowie die Möglichkeit, offene Fragen zu klären.</p>",
   "image": "/img/2025/09/online-marketing-schulung.svg",
   "steps": [
@@ -163,8 +163,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Online Marketing Seminare & Schulungen",
-  "heading": "Transparente Kosten: auf dein Team und deine Ziele zugeschnitten",
+  "eyebrow": "Auf dein Team zugeschnitten",
+  "heading": "Preise für Online Marketing Seminare",
   "text": "<p>Du erhältst ein faires Angebot, das Vor- und Nachbereitung bereits einschließt – ohne versteckte Zusatzkosten.</p>",
   "plans": [
    {
@@ -195,8 +195,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für dein Online Marketing Seminar?",
-  "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit für dein Online Marketing Seminar?",
   "html": "<p>Du suchst eine Schulung, die mehr kann als nur Folien zeigen? In meinen Seminaren zu SEO und Google Analytics lernst du praxisnah, wie du dein Online Marketing wirklich verstehst – und sofort umsetzen kannst. Schreib mir kurz, welche Themen dir wichtig sind, und ich melde mich mit einem passenden Vorschlag.</p>",
   "about": "<p>Ich bin Ole, seit über 15 Jahren im Online Marketing unterwegs, als Freelancer, Dozent und Berater. Ob als Seminarleiter für dein Team oder als Unterstützung bei SEO- und Analytics-Projekten: Ich arbeite direkt, transparent und ohne Buzzwords. So bekommst du genau die Hilfe, die du brauchst.</p>",
   "services": [
@@ -208,8 +208,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "mirror": true,
  "faq": {

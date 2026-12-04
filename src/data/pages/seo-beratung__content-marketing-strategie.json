@@ -42,8 +42,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Content Marketing Strategie mit Plan und Struktur",
-  "heading": "Von der Idee zur messbaren Content-Strategie",
+  "eyebrow": "Von der Idee zur messbaren Strategie",
+  "heading": "Content Marketing mit Plan und Struktur",
   "items": [
    {
     "title": "Keyword-Analyse & Suchintention",
@@ -72,12 +72,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Content Marketing Erfahrung aus verschiedenen Branchen",
+  "eyebrow": "Content Marketing in vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum ein Content Marketing Freelancer die richtige Wahl ist",
-  "heading": "Strategisch. Erfahren. Persönlich – Content mit Substanz statt Füllstoff.",
+  "eyebrow": "Content mit Substanz statt Füllstoff",
+  "heading": "Warum ein Content Marketing Freelancer zu dir passt",
   "text": "<p>Gute SEO Texte sind kein Zufall. Sie entstehen durch Erfahrung, Strategie und ein tiefes Verständnis für Zielgruppen und Daten.<br/>Als <a href=\"/seo-beratung/\">SEO Freelancer</a> vereine ich redaktionelles Gespür mit analytischem Know-how – für Inhalte, die messbar wirken und langfristig performen.</p>",
   "items": [
    {
@@ -101,8 +101,8 @@
   "image": "/img/2025/09/VNU_M722_15.svg"
  },
  "services": {
-  "eyebrow": "Content Marketing Strategien, die wirklich wirken",
-  "heading": "Von der Analyse bis zum letzten Absatz: Content mit Plan, Struktur und Wirkung",
+  "eyebrow": "Von der Analyse bis zum letzten Absatz",
+  "heading": "Content Marketing Strategien, die wirklich wirken",
   "text": "<p>Ich entwickle datenbasierte Content Strategien, die kreative Ideen mit klaren SEO-Zielen verbinden – nachhaltig und messbar.</p>",
   "items": [
    {
@@ -134,8 +134,8 @@
   "image": "/img/2025/09/SEO-Website-Launching.svg"
  },
  "process": {
-  "eyebrow": "Ablauf deiner Content Marketing Zusammenarbeit",
-  "heading": "Klare Prozesse, offene Kommunikation und Inhalte, die Ergebnisse liefern.",
+  "eyebrow": "Klare Prozesse, offene Kommunikation",
+  "heading": "So arbeiten wir im Content Marketing zusammen",
   "text": "<p>Jede erfolgreiche Content-Strategie beginnt mit einem präzisen Verständnis deiner Ziele und deines bestehenden Contents. Gemeinsam definieren wir, wo du stehst, welche Themen funktionieren – und wo Potenzial schlummert. Anschließend folgt ein tiefgehendes Content- und Keyword-Audit mit Fokus auf Struktur, Relevanz und Nutzerintention. Daraus entsteht ein klar priorisierter Maßnahmenplan, den dein Team eigenständig oder mit meiner Unterstützung umsetzt. Ich liefere fundierte Briefings der SEO Texte für Redaktionen und Entwickler:innen – keine leeren Phrasen, sondern konkrete Handlungsempfehlungen.</p>",
   "image": "/img/2025/09/technical-seo-audit.svg",
   "steps": [
@@ -160,8 +160,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Content Marketing Beratung & Content Audits",
-  "heading": "Klar, fair und nachvollziehbar – du zahlst nur für echten Mehrwert.",
+  "eyebrow": "Klar, fair und nachvollziehbar",
+  "heading": "Preise für Content Beratung und Content Audits",
   "text": "<p>Individuell kalkuliert, transparent abgerechnet – ohne Pauschalen, Agenturaufschläge oder versteckte Zusatzkosten.</p>",
   "plans": [
    {
@@ -193,8 +193,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für bessere Inhalte?",
-  "heading": "Unkompliziert, persönlich, ehrlich: Ich freue mich auf deine Anfrage!",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit für bessere Inhalte?",
   "html": "<p>Du suchst Unterstützung bei deiner Content Strategie – sei es mit einer fundierten Analyse, einem klaren Themenplan oder einfach einem ehrlichen Blick von außen? Vielleicht möchtest du auch wissen, wie deine Inhalte in Verbindung mit SEO und Google Analytics performen. Erzähl mir kurz von deinem Projekt, und ich melde mich mit einer ersten Einschätzung und möglichen nächsten Schritten.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Content Marketing, SEO und <a href=\"/web-analytics-beratung/\">Web Analytics</a>. Ich arbeite direkt, transparent und ohne leere Versprechen – mit Strategien, die zu dir und deinem Team passen. Ob du einen Content-Audit, SEO-Texte oder Unterstützung bei der Auswertung deiner Daten brauchst: Ich helfe dir, die richtigen Entscheidungen zu treffen – klar, fundiert und praxisnah.</p>",
   "services": [
@@ -206,8 +206,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "faq": {
   "heading": "Fragen zur Content Strategie",

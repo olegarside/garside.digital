@@ -44,8 +44,8 @@
   }
  },
  "cards": {
-  "eyebrow": "Linkbuilding Agentur für nachhaltige Offpage Optimierung",
-  "heading": "Mehr Autorität. Mehr Vertrauen. Bessere Rankings.",
+  "eyebrow": "Mehr Autorität, mehr Vertrauen, bessere Rankings",
+  "heading": "Linkbuilding für nachhaltige Offpage Optimierung",
   "items": [
    {
     "title": "Backlink Audit & Profilanalyse",
@@ -74,12 +74,12 @@
   ]
  },
  "industries": {
-  "eyebrow": "Linkbuilding Erfahrung aus verschiedenen Branchen",
+  "eyebrow": "Linkbuilding in vielen Branchen",
   "heading": "Hier habe ich schon mitgewirkt"
  },
  "why": {
-  "eyebrow": "Warum ein Linkbuilding Freelancer für dich die richtige Wahl ist",
-  "heading": "Erfahrung trifft Strategie – ganz ohne Agenturaufwand.",
+  "eyebrow": "Erfahrung trifft Strategie",
+  "heading": "Warum ein Linkbuilding Freelancer zu dir passt",
   "text": "<p>Hochwertiger Linkaufbau braucht Fingerspitzengefühl, Erfahrung und echtes SEO-Verständnis.<br/>Als unabhängiger <a href=\"/seo-beratung/\">SEO Freelancer</a> kombiniere ich strategische Offpage-Beratung mit der Flexibilität, die interne Teams oder Agenturen oft nicht bieten können – effizient, ehrlich und individuell auf dein Projekt abgestimmt.</p>",
   "items": [
    {
@@ -103,8 +103,8 @@
   "image": "/img/2025/09/VNU_M722_15.svg"
  },
  "services": {
-  "eyebrow": "Alles, was du über Linkbuilding wissen musst",
-  "heading": "So funktioniert nachhaltiger Linkaufbau in der Praxis",
+  "eyebrow": "Linkaufbau in der Praxis",
+  "heading": "Alles, was du über Linkbuilding wissen musst",
   "text": "<p>Die wichtigsten Grundlagen, Strategien und Fallstricke beim Linkbuilding – kompakt erklärt und mit Praxisbezug.</p>",
   "items": [
    {
@@ -136,8 +136,8 @@
   "image": "/img/2025/09/SEO-Website-Launching.svg"
  },
  "process": {
-  "eyebrow": "So läuft die Zusammenarbeit im Linkbuilding ab",
-  "heading": "Strukturiert, transparent und mit klarer Strategie – für nachhaltigen Linkaufbau, der wirkt.",
+  "eyebrow": "Strukturiert, transparent, nachhaltig",
+  "heading": "So läuft die Zusammenarbeit im Linkbuilding ab",
   "text": "<p>Erfolgreiches Linkbuilding basiert auf Analyse, Vertrauen und einer sauberen Vorgehensweise. Im ersten Schritt geht es darum, dein aktuelles Backlinkprofil und deine Wettbewerbslandschaft zu verstehen. Danach entwickle ich eine individuelle Linkstrategie, die zu deinen Zielen, Themen und Ressourcen passt. Anschließend erfolgt der gezielte, nachhaltige Aufbau hochwertiger Backlinks – mit Fokus auf Qualität, Relevanz und messbare Ergebnisse. Jeder Schritt ist nachvollziehbar dokumentiert, damit du jederzeit den Überblick behältst.</p>",
   "image": "/img/2025/09/technical-seo-audit.svg",
   "steps": [
@@ -162,8 +162,8 @@
   ]
  },
  "pricing": {
-  "eyebrow": "Preise für Linkbuilding Beratung & nachhaltigen Linkaufbau",
-  "heading": "Nachhaltiges Linkbuilding braucht Qualität, nicht Quantität.",
+  "eyebrow": "Qualität statt Quantität",
+  "heading": "Preise für Linkbuilding Beratung und Linkaufbau",
   "text": "<p>Statt anonyme Paketpreise erhältst du individuelle Strategien und geprüfte Quellen, die deine Autorität bei Google wirklich stärken!</p>",
   "plans": [
    {
@@ -195,8 +195,8 @@
   ]
  },
  "contact": {
-  "eyebrow": "Bereit für mehr Autorität & Sichtbarkeit?",
-  "heading": "Unkompliziert, persönlich, ehrlich: Ich freue mich auf deine Anfrage!",
+  "eyebrow": "Unkompliziert, persönlich, ehrlich",
+  "heading": "Bereit für mehr Autorität und Sichtbarkeit?",
   "html": "<p>Du möchtest dein Backlinkprofil stärken oder suchst Unterstützung beim Aufbau einer nachhaltigen Offpage-Strategie? Ich helfe dir, passende Linkquellen zu finden, Kooperationen aufzubauen und die Qualität deiner bestehenden Backlinks einzuschätzen.<br/>Gerne unterstütze ich dich auch in der allgemeinen <a href=\"/seo-beratung/\">SEO-Beratung</a> oder bei der <a href=\"/web-analytics-beratung/\">Web-Analytics-Optimierung</a> – für ein Gesamtbild, das wirklich funktioniert. Erzähl mir kurz von deinem Projekt, und ich melde mich mit einer ersten Einschätzung bei dir.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Linkbuilding, SEO und Web Analytics.<br/>Meine Arbeitsweise ist direkt, transparent und ohne Marketing-Floskeln. Du erhältst individuelle Unterstützung – ob für ein spezifisches Linkbuilding-Projekt, als Ergänzung für dein Team oder für eine umfassende SEO-Strategie.</p>",
   "services": [
@@ -208,8 +208,8 @@
   "button": "Anfrage senden"
  },
  "testimonials": {
-  "eyebrow": "Rezensionen meiner Kunden",
-  "heading": "Zufriedene Kunden seit 2020"
+  "eyebrow": "Rezensionen",
+  "heading": "Zufriedene Kund:innen seit 2020"
  },
  "faq": {
   "heading": "Fragen zum Linkbuilding",
