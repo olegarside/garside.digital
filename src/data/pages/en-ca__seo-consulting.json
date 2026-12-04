@@ -17,7 +17,7 @@
    "visibility"
   ],
   "after": "",
-  "text": "<p>Hi! I help you get your website found: no fluff, just experience and a plan that actually fits your business.</p>",
+  "text": "<p>Hi! I help businesses get found online. No fluff, just experience and a plan that fits your business.</p>",
   "badges": [
    {
     "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
@@ -74,24 +74,24 @@
  },
  "industries": {
   "eyebrow": "Experience across many industries",
-  "heading": "Where I have worked"
+  "heading": "Industries I’ve worked in"
  },
  "why": {
   "eyebrow": "Skilled, flexible, honest",
   "heading": "Why a freelance SEO consultant is a good fit",
-  "text": "<p>More visibility means more revenue, but only with the right strategy. As a freelancer I bring more than 15 years of SEO experience, without rigid structures or agency overhead. Personal, flexible and focused on results.</p>",
+  "text": "<p>More visibility means more revenue, but only with the right strategy. As a freelancer I bring more than 15 years of SEO experience, without rigid structures or agency overhead. It’s personal, flexible and focused on results.</p>",
   "items": [
    {
     "title": "15+ years of SEO experience",
-    "text": "From head of SEO to global content lead: I bring know-how from countless projects in e-commerce, B2B, travel and pharma."
+    "text": "From head of SEO to global content lead, I’ve worked on countless projects in e-commerce, B2B, travel and pharma."
    },
    {
     "title": "Freelancing since 2020, billed fairly",
     "text": "You decide the scope. I bill by the minute, transparently and without hidden costs."
    },
    {
-    "title": "Broad industry and tool know-how",
-    "text": "Shopify, WordPress, Webflow or headless: I know the quirks of different systems and how SEO works best on each."
+    "title": "Broad industry and platform experience",
+    "text": "Shopify, WordPress, Webflow or headless, I know the quirks of different systems and how SEO works best on each."
    },
    {
     "title": "A direct line, not an agency",
@@ -104,7 +104,7 @@
  "services": {
   "eyebrow": "SEO services at a glance",
   "heading": "How I support you as an SEO consultant",
-  "text": "<p>From keyword strategy to technical SEO: I help in every area that moves your rankings forward.</p>",
+  "text": "<p>From keyword strategy to technical SEO, I help with everything that moves your rankings forward.</p>",
   "items": [
    {
     "title": "Keyword research & market analysis",
@@ -112,7 +112,7 @@
    },
    {
     "title": "Content strategy, briefs & optimization",
-    "html": "<p>Content has to do more than place keywords. I develop strategies that serve your readers and convince search engines, with clear briefs for your writers covering topics, formats and structure. For existing content, a content audit shows which pages to improve, merge or retire. The goal: content that gets read, shared and preferred by Google, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content#eat\" rel=\"noopener\" target=\"_blank\">E-E-A-T</a>.</p>"
+    "html": "<p>Good content has to do more than hit keywords. I develop strategies that serve your readers and convince search engines, with clear briefs for your writers covering topics, formats and structure. For existing content, a content audit shows which pages to improve, merge or retire. The goal: content that gets read, shared and preferred by Google, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content#eat\" rel=\"noopener\" target=\"_blank\">E-E-A-T</a>.</p>"
    },
    {
     "title": "Technical SEO & crawls",
@@ -124,7 +124,7 @@
    },
    {
     "title": "Visibility in AI search: AI Overviews, AI Mode & ChatGPT",
-    "html": "<p>More and more searches end in an AI answer. I check whether your site appears as a source in Google’s AI features and ChatGPT, whether AI crawlers are allowed to read it, and how much traffic already comes from AI search. Then we improve what matters, following <a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\" target=\"_blank\">Google’s guidance on AI features</a> rather than tools that promise “AI rankings”.</p>"
+    "html": "<p>More and more searches end in an AI answer. I check whether your site appears as a source in Google’s AI features and ChatGPT, whether AI crawlers are allowed to read it, and how much traffic already comes from AI search. Then we focus on what actually makes a difference, following <a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\" target=\"_blank\">Google’s guidance on AI features</a> rather than tools that promise “AI rankings”.</p>"
    },
    {
     "title": "Off-page SEO & digital PR",
@@ -172,7 +172,7 @@
      "Analysis of rankings, keywords and competitors",
      "Advice on content and internal linking",
      "Technical SEO checks on request",
-     "Flexible to book, also at short notice"
+     "Available on short notice"
     ],
     "prefix": "CA$",
     "price": "155",
@@ -196,8 +196,8 @@
  "contact": {
   "eyebrow": "Straightforward, personal, honest",
   "heading": "Ready for better rankings?",
-  "html": "<p>Looking for SEO support, whether a clear strategy, an audit or simply a fresh pair of eyes? Maybe you also need help with <a href=\"/en-ca/web-analytics-consulting/\">web analytics</a> to make sense of your data. Tell me a bit about your project and I will get back to you with a first assessment.</p>",
-  "about": "<p>I am Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. I work directly, transparently and without marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
+  "html": "<p>Looking for SEO support? Whether you need a clear strategy, an audit or just a fresh pair of eyes, I’m happy to help. Maybe you also need help with <a href=\"/en-ca/web-analytics-consulting/\">web analytics</a> to make sense of your data. Tell me a bit about your project and I’ll get back to you with my first thoughts.</p>",
+  "about": "<p>I’m Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. You’ll work with me directly, with no marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
   "services": [
    "Keywords & content",
    "Technical SEO",
@@ -216,7 +216,7 @@
   "items": [
    {
     "q": "How long does SEO take to work?",
-    "a": "<p>Fixing technical errors often shows results within a few weeks. New content and links usually take three to six months to have a noticeable effect on rankings. I will tell you up front where you can get results fastest.</p>"
+    "a": "<p>Fixing technical errors often shows results within a few weeks. New content and links usually take three to six months to have a noticeable effect on rankings. I’ll tell you up front where you can get results fastest.</p>"
    },
    {
     "q": "Do I need an agency or is a freelancer enough?",
@@ -224,11 +224,11 @@
    },
    {
     "q": "Won’t AI search make SEO obsolete?",
-    "a": "<p>No. AI Overviews, AI Mode and ChatGPT draw on content that is easy to find, easy to understand and trustworthy. That is exactly what SEO is about. What changes: it is no longer just about clicks, but also about being cited as a source.</p>"
+    "a": "<p>No. AI Overviews, AI Mode and ChatGPT draw on content that’s easy to find, easy to understand and trustworthy. That’s exactly what SEO is about. What changes: it’s no longer just about clicks, but also about being cited as a source.</p>"
    },
    {
     "q": "Do you work with clients across Canada?",
-    "a": "<p>Yes. I work remotely with agencies and businesses across Canada, on Pacific Time, in English. Most of my clients so far are in Germany, Austria and Switzerland, so I am also a good fit if you target European markets.</p>"
+    "a": "<p>Yes. I work remotely with agencies and businesses across Canada, on Pacific Time. I’ve also worked with many clients in Germany, Austria and Switzerland, so I’m a good fit if you’re targeting European markets too.</p>"
    }
   ]
  }

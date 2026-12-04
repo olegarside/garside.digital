@@ -19,8 +19,8 @@ const tx = en
   ? {
       direct: 'Feel free to email me directly at ', name: 'Please enter your name.', email: 'Please enter your email address.',
       emailBad: 'This email address looks incomplete.', sending: 'Sending …', fallback: 'no selection',
-      ok: 'Thanks for your message! I will get back to you within 1–2 business days.',
-      turnstile: 'The security check failed. Please reload the page and try again.', failed: 'Sorry, that did not work. Please try again.',
+      ok: 'Thanks for your message! I’ll get back to you within 1–2 business days.',
+      turnstile: 'The security check failed. Please reload the page and try again.', failed: 'Sorry, that didn’t work. Please try again.',
     }
   : {
       direct: 'Schreib mir gern direkt an ', name: 'Bitte gib deinen Namen an.', email: 'Bitte gib deine E-Mail-Adresse an.',

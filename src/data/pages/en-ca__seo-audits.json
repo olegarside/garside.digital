@@ -17,7 +17,7 @@
    "opportunities"
   ],
   "after": "",
-  "text": "<p>Hi! I uncover what is holding your rankings back, with an honest, thorough SEO audit that shows more than just numbers.</p>",
+  "text": "<p>Hi! I’ll find out what’s holding your rankings back, with an honest, thorough SEO audit that goes beyond the numbers.</p>",
   "badges": [
    {
     "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
@@ -74,20 +74,20 @@
  },
  "industries": {
   "eyebrow": "SEO audits across many industries",
-  "heading": "Where I have worked"
+  "heading": "Industries I’ve worked in"
  },
  "why": {
   "eyebrow": "Experience, precision, flexibility",
   "heading": "Why your SEO audit is in good hands with me",
-  "text": "<p>A good SEO audit takes more than tools and checklists. It takes experience to tell symptoms from causes. I combine more than 15 years of SEO practice with an open, flexible approach: no agency overhead, just a focus on results that actually move the needle.</p>",
+  "text": "<p>A good SEO audit takes more than tools and checklists. It takes experience to tell symptoms from causes. I combine more than 15 years of hands-on SEO with an open, flexible approach. No agency overhead, just a focus on results that move the needle.</p>",
   "items": [
    {
     "title": "15+ years of experience, from in-house to head of SEO",
-    "text": "Years in leading roles: head of SEO, global content lead and consultant for e-commerce, B2B, travel and pharma companies."
+    "text": "Years in senior roles as head of SEO, global content lead and consultant for e-commerce, B2B, travel and pharma companies."
    },
    {
     "title": "Freelancing since 2020, billed fairly",
-    "text": "Billed by the minute: you only pay for work that is actually done, with no flat fees or hidden items."
+    "text": "Billed by the minute, so you only pay for work that’s actually done. No flat fees, no hidden costs."
    },
    {
     "title": "Broad industry and platform know-how",
@@ -95,7 +95,7 @@
    },
    {
     "title": "Personal advice, direct line",
-    "text": "No project management maze. You talk to me directly: fast, honest and solution-oriented."
+    "text": "No project management maze. You talk to me directly, and I keep things quick, honest and practical."
    }
   ],
   "cta": "Send me your website and I’ll take a look!",
@@ -112,7 +112,7 @@
    },
    {
     "title": "Content and keyword analysis: measuring relevance",
-    "html": "<p>This is about content, search intent and potential. I analyze which topics are really searched for, how your pages perform and where opportunities are left on the table. Search Console, Semrush or Ahrefs show which keywords to strengthen, consolidate or target. The result is an editorial plan with clear priorities, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Google’s helpful content guidance</a>.</p>"
+    "html": "<p>Here we look at content, search intent and potential. I analyze which topics are really searched for, how your pages perform and where opportunities are left on the table. Search Console, Semrush or Ahrefs show which keywords to strengthen, consolidate or target. The result is an editorial plan with clear priorities, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Google’s helpful content guidance</a>.</p>"
    },
    {
     "title": "Backlink and off-page analysis: building trust",
@@ -120,7 +120,7 @@
    },
    {
     "title": "Competitor and market analysis: spotting opportunities",
-    "html": "<p>An audit does not stop at your own website. I compare technical and content metrics of your competitors to see their strengths and weaknesses. From keyword gaps to link trends, this shows where your effort pays off most.</p>"
+    "html": "<p>An audit doesn’t stop at your own website. I compare technical and content metrics of your competitors to see their strengths and weaknesses. From keyword gaps to link trends, this shows where your effort pays off most.</p>"
    },
    {
     "title": "AI visibility: are you cited in AI answers?",
@@ -128,7 +128,7 @@
    },
    {
     "title": "Report & roadmap: clear to-dos, not a data dump",
-    "html": "<p>At the end you get a structured report with concrete recommendations. Every finding goes into a roadmap that ranks measures by effort and impact. Whether you implement them yourself or with me: clear next steps, measurable progress and full transparency.</p>"
+    "html": "<p>At the end you get a structured report with concrete recommendations. Every finding goes into a roadmap that ranks measures by effort and impact. Whether you implement them yourself or with me, you get clear next steps, measurable progress and full transparency.</p>"
    }
   ],
   "cta": "Book a detailed SEO audit",
@@ -194,10 +194,10 @@
   ]
  },
  "contact": {
-  "eyebrow": "Honest, transparent, solution-oriented",
+  "eyebrow": "Honest, transparent, practical",
   "heading": "Ready for a thorough SEO audit?",
-  "html": "<p>Want to know what is holding your rankings back? I find technical errors, content gaps and hidden potential, clearly documented and prioritized. I am also happy to help with general <a href=\"/en-ca/seo-consulting/\">SEO consulting</a> or <a href=\"/en-ca/web-analytics-consulting/\">Google Analytics</a>. Tell me a bit about your project and I will get back to you with a first assessment.</p>",
-  "about": "<p>I am Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. I work directly, transparently and without marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
+  "html": "<p>Want to know what’s holding your rankings back? I’ll find technical errors, content gaps and hidden potential, clearly documented and prioritized. I’m also happy to help with general <a href=\"/en-ca/seo-consulting/\">SEO consulting</a> or <a href=\"/en-ca/web-analytics-consulting/\">Google Analytics</a>. Tell me a bit about your project and I’ll get back to you with my first thoughts.</p>",
+  "about": "<p>I’m Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. You’ll work with me directly, with no marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
   "services": [
    "SEO audit",
    "Keywords & content",
@@ -216,7 +216,7 @@
   "items": [
    {
     "q": "What do I get from an SEO audit?",
-    "a": "<p>A prioritized list of actions instead of an 80-page tool export. Each point explains why it matters, how much effort it takes and who can implement it. Plus a call where we go through the results together.</p>"
+    "a": "<p>A prioritized to-do list instead of an 80-page tool export. Each point explains why it matters, how much effort it takes and who can implement it. Plus a call where we go through the results together.</p>"
    },
    {
     "q": "How long does an SEO audit take?",
@@ -224,7 +224,7 @@
    },
    {
     "q": "What access do you need?",
-    "a": "<p>Ideally read access to Google Search Console and your analytics tool. CMS access is not required, but helps when checking templates and redirects.</p>"
+    "a": "<p>Ideally, read access to Google Search Console and your analytics tool. CMS access isn’t required, but helps when checking templates and redirects.</p>"
    },
    {
     "q": "Do you also check visibility in AI search?",
