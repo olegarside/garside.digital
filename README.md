@@ -76,7 +76,7 @@ DSK-Orientierungshilfe Digitale Dienste (v1.2, 11/2024) and Google Consent Mode 
   identical styling, nothing preselected, the page stays usable. A settings dialog lists every service.
 - **Consent Mode**: an inline script in `Base.astro` sets the default (everything denied) before GTM loads and sends
   the `update` right away for returning visitors. On every decision `src/scripts/consent.ts` sends
-  `gtag('consent','update', …)` and pushes `{event: 'consent_update', consent_statistics, consent_version}`.
+  `gtag('consent','update', …)` and pushes `{event: 'consent_update', consent_analytics, consent_version}`.
 - **Storage**: only `{v, ts, statistics}` in localStorage `gd_consent`, no user ID, nothing sent to a server.
 - **Withdrawal**: footer link `#cookie-einstellungen` (also works as a deep link) opens the settings. Withdrawing
   deletes the `_ga*` cookies and reloads the page.
