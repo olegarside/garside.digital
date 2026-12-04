@@ -36,10 +36,55 @@ const path = Astro.url.pathname;
     b.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
     n?.classList.toggle('open', open);
   });
+
+  // Sticky header: it sits over the hero as before (position: fixed at the same spot, so nothing moves on
+  // load). Once the page scrolls, it slides up (transform only, no layout shift) so that just a ~60px strip
+  // of the bar with a solid background stays visible. On phones it hides while scrolling down and comes
+  // back on any scroll up.
+  const h = document.querySelector<HTMLElement>('.site-header');
+  const bar = h?.querySelector<HTMLElement>('.bar');
+  if (h && bar) {
+    const phone = matchMedia('(max-width: 767px)');
+    const measure = () => {
+      const bh = bar.offsetHeight;
+      const vis = Math.min(60, bh);
+      const trim = (bh - vis) / 2;
+      h.style.setProperty('--hdr-shift', `${-(bar.offsetTop + trim)}px`);
+      h.style.setProperty('--hdr-trim', `${trim}px`);
+      h.style.setProperty('--hdr-vis', `${vis}px`);
+    };
+    let lastY = scrollY;
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const y = Math.max(0, scrollY);
+      h.classList.toggle('is-stuck', y > 8);
+      // Hide only on phones, only after the hero top, never while the menu is open or focus is inside.
+      const down = y > lastY + 4;
+      const up = y < lastY - 4;
+      if (!phone.matches || y < 120 || n?.classList.contains('open') || h.contains(document.activeElement)) h.classList.remove('is-hidden');
+      else if (down) h.classList.add('is-hidden');
+      else if (up) h.classList.remove('is-hidden');
+      if (down || up) lastY = y;
+    };
+    measure();
+    update();
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('resize', () => { measure(); update(); });
+    document.fonts?.ready.then(measure);
+    h.addEventListener('focusin', () => h.classList.remove('is-hidden'));
+  }
 </script>
 <style>
   /* Matches the Elementor header: 1280px wide, topbar with a light rule. */
-  .site-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); padding-top: clamp(.75rem, .5rem + 1vw, 1.25rem); }
+  /* Fixed at the very spot the old absolute header had, so the hero does not move. Scrolled (.is-stuck) it
+     slides up via transform (no layout shift) and a solid strip of --hdr-vis (~60px) shows behind the bar. */
+  .site-header { position: fixed; top: 0; left: 0; right: 0; z-index: 50; color: var(--white); padding-top: clamp(.75rem, .5rem + 1vw, 1.25rem); transition: transform .3s ease; }
+  .site-header::before { content: ''; position: absolute; z-index: -1; left: 0; right: 0; top: calc(-1 * var(--hdr-shift, 0px)); height: var(--hdr-vis, 60px); background: var(--grad-night); box-shadow: 0 6px 20px rgba(0, 0, 0, .18); opacity: 0; transition: opacity .3s ease; pointer-events: none; }
+  .site-header.is-stuck { transform: translateY(var(--hdr-shift, 0px)); }
+  .site-header.is-stuck::before { opacity: 1; }
+  .site-header.is-stuck .topbar { visibility: hidden; transition: visibility 0s .3s; }
+  .site-header.is-hidden { transform: translateY(-100%); }
   .site-header > .wrap { max-width: calc(1280px + 2 * var(--gutter)); }
   .topbar { display: flex; justify-content: flex-end; align-items: center; gap: var(--space-5); min-height: 43px; padding-bottom: var(--space-1); font: 500 .9375rem/1.6 var(--font-body); border-bottom: 1px solid rgba(215, 225, 244, .35); }
   .topbar a { color: var(--white); display: inline-flex; align-items: center; gap: var(--space-2); min-height: 32px; }
@@ -63,6 +108,8 @@ const path = Astro.url.pathname;
     /* Tablet: burger + CTA stay visible, the links drop down. */
     nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; gap: 0; background: var(--deep); border: 1px solid rgba(255, 255, 255, .12); padding: var(--space-2) var(--gutter) var(--space-4); border-radius: var(--radius); box-shadow: 0 20px 40px rgba(0, 0, 0, .25); }
     nav.open ul { display: flex; }
+    /* Stuck, the bar's lower edge is trimmed: let the dropdown start right below the visible strip. */
+    .site-header.is-stuck nav ul { top: calc(100% - var(--hdr-trim, 0px)); }
     nav ul a { display: block; padding: var(--space-3) 0; border-bottom: 1px solid rgba(255, 255, 255, .15); }
     nav ul li:last-child a { border-bottom: 0; }
   }

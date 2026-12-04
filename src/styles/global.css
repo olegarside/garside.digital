@@ -85,7 +85,7 @@
 
 @layer reset {
   *, *::before, *::after { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 20px; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 80px; } /* sticky header (~60px) + air */
   img, svg, video { max-width: 100%; height: auto; display: block; }
   p { margin: 0 0 1em; }
   p:last-child { margin-bottom: 0; }
