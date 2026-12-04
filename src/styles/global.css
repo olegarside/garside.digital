@@ -40,7 +40,7 @@
 
     /* Buttons: white on #c93d60 = 4.9:1 (WCAG AA for normal text) */
     --btn-bg: #c93d60;
-    --btn-bg-hover: var(--primary);
+    --btn-bg-hover: #a82f4f; /* darker shade of --btn-bg: hover stays in the pink family */
     --btn-shadow: 0 10px 20px rgba(201, 61, 96, .3);
     --btn-h: 3rem;        /* 48px */
     --btn-h-sm: 2.5rem;   /* 40px */
@@ -104,7 +104,7 @@
     overflow-x: clip;
   }
   a { color: var(--pink-text); text-decoration: none; transition: color .2s; }
-  @media (hover: hover) { a:hover { color: var(--primary-text); } }
+  @media (hover: hover) { a:hover { color: var(--pink-text); } }
   h1, h2, h3, h4, .h { font-family: var(--font-head); font-weight: 800; line-height: var(--lh-head); margin: 0; color: var(--text); text-wrap: balance; }
   p, li, blockquote { text-wrap: pretty; }
   :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
