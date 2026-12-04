@@ -1,0 +1,288 @@
+---
+// Home page layout, shared by the German home (src/pages/index.astro) and the English (Canada) home
+// (src/pages/en-ca/index.astro). Each page passes its own content; the training block is optional.
+import Base from '../layouts/Base.astro';
+import SectionHead from './SectionHead.astro';
+import Img from './Img.astro';
+import Anim from './Anim.astro';
+import Wave from './Wave.astro';
+import Industries from './Industries.astro';
+import Contact from './Contact.astro';
+import Testimonials from './Testimonials.astro';
+import { icons } from './Icons';
+import { bgUrl } from '../lib/images';
+
+interface Props { c: any }
+const { c } = Astro.props;
+const longest = [...c.hero.words].sort((a: string, b: string) => b.length - a.length)[0];
+const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
+const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 800);
+---
+<Base title={c.meta.title} description={c.meta.description}>
+  <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
+       On desktops the hero is --hero-h tall (85% of the screen), the scene sits on its bottom edge. -->
+  <section class="home-hero">
+    <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager themed />
+    <div class="head">
+      <h1><span class="eyebrow">{c.hero.eyebrow}<span class="sr-only">:</span></span> {c.hero.before} <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(c.hero.words)}>{c.hero.words[1]}</span><span class="sizer" aria-hidden="true" data-text={longest}></span></span></h1>
+    </div>
+    <div class="rocket-wrap" data-mouse-track="0.3"><img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" /></div>
+  </section>
+
+  <!-- About -->
+  <section class="section about">
+    <div class="wrap split">
+      <div class="portrait">
+        <p class="badge" set:html={c.about.badge} />
+        <Img src="/img/ole/ole-garside-raum.jpg" alt="Ole Garside" width={470} class="photo" loading="eager" fetchpriority="high" quality={85} />
+      </div>
+      <div>
+        <SectionHead eyebrow={c.about.eyebrow} heading={c.about.heading} />
+        <Fragment set:html={c.about.html} />
+        <div class="badges">
+          <Img src="/img/2024/01/Google-Analytics-Individual-Qualification.png" alt="Google Analytics Individual Qualification" width={271} />
+          <a href="https://de.ryte.com/lp/expert/" target="_blank" rel="noopener"><Img src="/img/2024/01/ryte-expert-badge-1.png" alt="Ryte Expert Badge" width={221} /></a>
+          <a href="https://www.q-deutschland.de/" target="_blank" rel="noopener"><Img src="/img/2024/01/ServiceQualitaet-Deutschland.jpg" alt="ServiceQualität Deutschland" width={55} /></a>
+        </div>
+        <p><a class="btn elementor-button" href="#kontakt">{c.about.cta}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services grid -->
+  <section class="section services">
+    <div class="wrap">
+      <SectionHead eyebrow={c.services.eyebrow} heading={c.services.heading} center>
+        <p class="lead">{c.services.lead}</p>
+      </SectionHead>
+      <div class="grid4 auto-grid">
+        {c.services.items.map((s: any) => (
+          <a class="svc" href={s.href}>
+            <span class="mask-icon grad" style={`--icon:url(${s.icon})`} aria-hidden="true"></span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <Industries eyebrow={c.industries.eyebrow} heading={c.industries.heading} />
+
+  <!-- Google Analytics -->
+  <section class="section">
+    <div class="wrap split">
+      <div><Img src="/img/illustrationen/analytics-lupe.svg" alt="" width={560} /></div>
+      <div>
+        <SectionHead eyebrow={c.analytics.eyebrow} heading={c.analytics.heading} pink href={c.analytics.href} />
+        <Fragment set:html={c.analytics.html} />
+      </div>
+    </div>
+  </section>
+
+  <!-- Reporting -->
+  <section class="section dark night vertical reporting" style={`--bg-art:url(${darkBg})`}>
+    <Wave position="top" />
+    <div class="wrap split">
+      <div>
+        <SectionHead eyebrow={c.reporting.eyebrow} heading={c.reporting.heading} href={c.reporting.href} white />
+        <p>{c.reporting.text}</p>
+        <ul class="checks bold">
+          {c.reporting.points.map((p: string) => <li>{p}</li>)}
+        </ul>
+        <a class="btn white elementor-button" href="#kontakt">{c.reporting.cta}</a>
+      </div>
+      <div><Img src="/img/2024/01/seo-admin-dashboard-ui-kit-min.png" alt="" width={500} /></div>
+    </div>
+    <Wave position="bottom" flip />
+  </section>
+
+  <!-- SEO -->
+  <section class="section">
+    <div class="wrap split">
+      <div><Img src="/img/illustrationen/zielgruppe-zielscheibe.svg" alt="" width={560} /></div>
+      <div>
+        <h2 class="title"><a href={c.seo.href}>{c.seo.heading}</a></h2>
+        <p class="subtitle sub-lg">{c.seo.sub}</p>
+        <div class="points auto-grid">
+          {c.seo.points.map((p: any) => (
+            <div><span class="mask-icon magenta" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p>{p.text}</p></div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA band -->
+  <section class="section dark night cta" style={`--bg-art:url(${darkBg})`}>
+    <Wave position="top" />
+    <span class="shape ring c1" aria-hidden="true"></span>
+    <span class="shape tri c2" aria-hidden="true"></span>
+    <span class="shape dot c3" aria-hidden="true"></span>
+    <div class="wrap center">
+      <p class="title">{c.cta.title}</p>
+      <a class="btn elementor-button" href="#kontakt">{c.cta.button}</a>
+    </div>
+    <Wave position="bottom" />
+  </section>
+
+  {c.training && (
+    /* Trainings (German site only) */
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <SectionHead eyebrow={c.training.eyebrow} heading={c.training.heading} pink href={c.training.href} />
+          <p>{c.training.text}</p>
+          <div class="points auto-grid">
+            {c.training.points.map((p: any) => (
+              <div><span class="mask-icon pink" style={`--icon:url(${p.icon})`} aria-hidden="true"></span><p><strong>{p.b}</strong> {p.t}</p></div>
+            ))}
+          </div>
+        </div>
+        <div><Img src="/img/illustrationen/analytics-arbeitsplatz.svg" alt="" width={560} /></div>
+      </div>
+    </section>
+  )}
+
+  <!-- Prices -->
+  <section class="section light prices" style={`--rocket:url(${rocketBg})`}>
+    <Wave position="top" />
+    <div class="wrap">
+      <SectionHead eyebrow={c.prices.eyebrow} heading={c.prices.heading} center>
+        <p class="lead">{c.prices.lead}</p>
+      </SectionHead>
+      <div class="tables flex-grid">
+        {c.prices.items.map((p: any) => (
+          <article class:list={['table', { featured: p.ribbon }]}>
+            {p.ribbon && <span class="ribbon">{p.ribbon}</span>}
+            <header><h3>{p.name}</h3><p>{p.sub}</p></header>
+            <div class="price"><sup>{c.prices.currency}</sup>{p.price}<small>{p.period}</small></div>
+            <ul>{p.features.map((f: string) => <li><Fragment set:html={icons.circleCheck} />{f}</li>)}</ul>
+            <a class="btn elementor-button" href="#kontakt">{p.button}</a>
+          </article>
+        ))}
+      </div>
+      {c.prices.note && <p class="tax-note">{c.prices.note}</p>}
+    </div>
+    <Wave position="bottom" />
+  </section>
+
+  <Contact contact={c.contact} page={Astro.url.pathname} />
+  <Testimonials eyebrow={c.testimonials.eyebrow} heading={c.testimonials.heading} />
+</Base>
+
+<style>
+  /* Hero: the animated scene fills the width; headline and rocket sit on top. */
+  .home-hero { position: relative; z-index: 0; padding-top: 300px; display: flex; flex-direction: column; overflow: hidden; }
+  .home-hero :global(.scene) { position: absolute; top: 0; left: 0; z-index: -1; width: 100%; background: linear-gradient(180deg, var(--plum) 0%, var(--deep) 62%, var(--bg) 100%); }
+  .home-hero .head { padding-left: 25%; }
+  .home-hero h1 { color: var(--white); font-size: var(--fs-display); line-height: 1.5; margin-bottom: 100px; }
+  .home-hero h1 .typed { color: var(--pink); }
+  .home-hero h1 .eyebrow { color: var(--pink); }
+  /* Follows the mouse like Elementor's "Mouse Track" effect (src/scripts/site.ts sets --mx/--my). */
+  .rocket-wrap { align-self: center; transform: translate(var(--mx, 0px), var(--my, 0px)); transition: transform .4s ease-out; }
+  .rocket { display: block; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
+  @keyframes rocket-in { from { opacity: 0; transform: translateY(60px); } }
+  @keyframes rocket-float { 50% { transform: translateY(-10px); } }
+  /* Desktop: hero a bit shorter than the screen, so the next section peeks in. The scene is anchored to the bottom
+     (clouds always meet the next section, the sky is cropped at the top) and covers the hero at any aspect ratio.
+     The rocket takes the height left under the headline. */
+  @media (min-width: 1025px) {
+    .home-hero { height: var(--hero-h); padding-top: calc(var(--hero-h) * .3); }
+    .home-hero :global(.scene) { top: auto; bottom: 0; left: 50%; translate: -50% 0; width: max(100%, var(--hero-h) * 16 / 9); }
+    .home-hero h1 { margin-bottom: calc(var(--hero-h) * .08); }
+    .rocket-wrap { flex: 1 1 0; min-height: 0; }
+    .rocket { height: 100%; }
+    /* The white (dark: night) cloud band already gives air above the next section, so it starts tighter
+       and its heading shows at the bottom of the screen. */
+    .home-hero + .section { padding-top: var(--space-section-tight); }
+  }
+  @media (min-width: 2400px) { .home-hero .head { padding-left: 30%; } }
+  @media (max-width: 1366px) { .home-hero .head { padding-left: 10%; } }
+  @media (max-width: 1024px) {
+    .home-hero { min-height: 50vh; padding-top: 240px; }
+    .home-hero .head { padding-left: 20%; }
+    .home-hero h1 { margin-bottom: 0; }
+    .rocket { height: 200px; }
+  }
+  @media (max-width: 880px) { .home-hero { padding-top: 190px; } }
+  /* Phones: the scene is a banner on top (rocket in the clouds), the headline follows on the page background. */
+  @media (max-width: 767px) {
+    .home-hero { min-height: 0; padding: 0; }
+    /* Scene enlarged and anchored to the bottom, so the planet moves out from under the menu button. */
+    .home-hero :global(.scene) { width: 170%; left: -35%; top: calc(260px - 170vw * 1080 / 1920); } /* scene bottom = rocket bottom (120 + 140px) */
+    .rocket-wrap { order: -1; margin-top: 120px; }
+    .rocket { height: 140px; }
+    .home-hero .head { padding: 0 var(--gutter); margin: var(--space-6) 0 0; }
+    .home-hero h1 { color: var(--text); font-size: var(--fs-h2); line-height: 1.3; }
+    .home-hero h1 .eyebrow { color: var(--pink-text); }
+    /* Centred under the rocket. The hidden sizer reserves the longest word, so the line never jumps while typing. */
+    .home-hero .head { text-align: center; }
+  }
+
+  .about .split { grid-template-columns: 5fr 7fr; }
+  .portrait { position: relative; max-width: 470px; }
+  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+  /* Experience badge: a plain circle, no animation (calmer). */
+  .badge { position: absolute; left: 2%; top: 8%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); }
+  /* Certificates carry their own backgrounds, so they read the same in light and dark mode. */
+  .about .badges { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); margin: var(--space-6) 0 var(--space-7); }
+  .about .badges > :global(*) { min-width: 0; }
+  .about .badges :global(img) { height: auto; max-height: 75px; width: auto; max-width: 100%; }
+
+  .services { padding-top: var(--space-section-tight); }
+  .grid4 { --min: 240px; }
+  .svc { background: var(--light); border-radius: var(--radius); padding: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); color: var(--text); transition: transform .25s, box-shadow .25s; }
+  @media (hover: hover) { .svc:hover { color: var(--text); transform: translateY(-4px); box-shadow: var(--shadow); } }
+  .svc .mask-icon { --size: 50px; margin-bottom: var(--space-5); }
+  .svc h3 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
+
+  .reporting, .cta { padding-block: var(--space-section-wave); }
+  .reporting .checks { margin-top: var(--space-6); }
+
+  .sub-lg { font: 500 var(--fs-lead)/1.75 var(--font-body); color: var(--primary-text); }
+  .points { --min: 260px; gap: var(--space-6) var(--gap); margin-top: var(--space-6); }
+  .points .mask-icon { --size: 56px; margin-bottom: var(--space-4); }
+
+  .cta .title { color: var(--white); margin-bottom: var(--space-6); }
+  .c1 { left: 10%; top: 40%; }
+  .c2 { right: 9%; top: 30%; }
+  .c3 { left: 18%; top: 66%; }
+
+  .prices { padding-block: var(--space-section-wave) calc(var(--space-section-wave) + 4rem); background: var(--rocket) right bottom / clamp(160px, 100px + 18vw, 380px) auto no-repeat, var(--light); }
+  .tables { gap: var(--space-5); max-width: 1000px; margin: 0 auto; align-items: center; }
+  .tables { --max: 340px; }
+  .table { position: relative; overflow: hidden; background: var(--surface); border-radius: var(--radius); text-align: center; padding-bottom: var(--space-6); box-shadow: var(--shadow); }
+  .table.featured { padding-bottom: var(--space-7); }
+  .table header { background: var(--primary); color: var(--white); padding: var(--space-5) var(--space-5) var(--space-4); }
+  .table h3 { color: var(--white); font-size: var(--fs-h3); margin-bottom: var(--space-1); }
+  .table header p { font-size: var(--fs-small); line-height: 1.5; }
+  .price { font: 800 clamp(3rem, 2.6rem + 1.6vw, 4rem)/1 var(--font-head); color: var(--pink); padding: var(--space-7) 0 var(--space-2); }
+  .price sup { font-size: 1.5rem; vertical-align: super; }
+  .tax-note { text-align: center; font-size: var(--fs-small); margin: var(--space-6) 0 0; }
+  .price small { display: block; font: 400 .9375rem/1.6 var(--font-body); color: var(--text); margin-top: var(--space-2); }
+  .table ul { list-style: none; margin: var(--space-5) clamp(1.25rem, .8rem + 1.8vw, 2.5rem) var(--space-6); padding: 0; text-align: left; font-size: .9375rem; }
+  .table li { display: flex; gap: var(--space-3); align-items: center; padding: var(--space-2) 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
+  .table li:last-child { border-bottom: 0; }
+  .table li :global(svg) { width: 16px; height: 16px; flex: none; }
+  .ribbon { position: absolute; top: 18px; right: -38px; transform: rotate(45deg); background: var(--btn-bg); color: var(--white); font: 700 .8125rem/1 var(--font-head); letter-spacing: .04em; padding: 7px 40px; text-transform: uppercase; }
+
+  @media (max-width: 900px) {
+    .about .split { grid-template-columns: 1fr; }
+    .portrait { margin: 0 auto; width: min(100%, 420px); }
+    /* The rocket artwork has a white cloud: it only fits beside the tables, not below them. */
+    .prices { background: var(--light); padding-bottom: var(--space-section-wave); }
+  }
+  @media (max-width: 767px) {
+    .about { padding-top: var(--space-6); }
+    /* Smaller portrait on phones, so the intro text starts within the first screen. */
+    .portrait { width: min(72%, 280px); }
+    .badge { width: 96px; left: -6%; top: 0; font-size: .8125rem; }
+    /* Shapes move to the edges so they never sit behind the heading or the button. */
+    .cta .shape { --size: 52px; }
+    .cta .shape.dot { --size: 22px; }
+    .c1 { left: -14px; top: 22%; }
+    .c2 { right: -8px; top: 16%; }
+    .c3 { left: auto; right: 12%; top: auto; bottom: 22%; }
+  }
+</style>

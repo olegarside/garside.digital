@@ -14,9 +14,12 @@ const td = new TurndownService({ headingStyle: 'atx', bulletListMarker: '-', cod
 td.remove(['script', 'style', 'svg', 'noscript', 'form', 'button', 'iframe', 'template', 'picture', 'img']);
 td.addRule('ariaHidden', { filter: (n) => n.getAttribute?.('aria-hidden') === 'true', replacement: () => '' });
 // The contact block is a form: replace it with a plain pointer to the contact page.
+let lang = 'de';
 td.addRule('contact', {
   filter: (n) => n.nodeName === 'SECTION' && n.getAttribute('id') === 'kontakt',
-  replacement: () => `\n\n## Kontakt\n\nAnfragen über das Formular auf ${site}/kontakt/ oder per E-Mail an ole@garside.digital.\n\n`,
+  replacement: () => lang === 'en-CA'
+    ? `\n\n## Contact\n\nSend an inquiry through the form at ${site}/en-ca/contact/ or email ole@garside.digital.\n\n`
+    : `\n\n## Kontakt\n\nAnfragen über das Formular auf ${site}/kontakt/ oder per E-Mail an ole@garside.digital.\n\n`,
 });
 // Links: absolute URLs, so the Markdown works outside the site too. In-page anchors become plain text.
 td.addRule('links', {
@@ -57,6 +60,7 @@ for (const file of pages(dist)) {
   const path = `/${relative(dist, file).replace(/index\.html$/, '')}`;
   if (path === '/404/') continue;
   const html = readFileSync(file, 'utf8');
+  lang = html.match(/<html lang="([^"]+)"/)?.[1] ?? 'de';
   const main = html.match(/<main[^>]*>([\s\S]*)<\/main>/)?.[1];
   if (!main) continue;
   const title = meta(html, /<title>([^<]*)<\/title>/);
@@ -70,7 +74,7 @@ for (const file of pages(dist)) {
     `url: ${site}${path}`,
     ...(modified ? [`last_modified: ${modified}`] : []),
     'author: Ole Garside',
-    'language: de',
+    `language: ${lang}`,
     '---',
   ].join('\n');
   writeFileSync(file.replace(/index\.html$/, 'index.md'), `${front}\n\n${body}\n`);

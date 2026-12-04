@@ -2,26 +2,34 @@
 import Logo from './Logo.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import { icons } from './Icons';
-import { nav, site } from '../data/site';
+import { nav, navEn, site } from '../data/site';
+import { counterpart, homeOf, langOf, ui } from '../i18n';
 const path = Astro.url.pathname;
+const lang = langOf(path);
+const t = ui[lang];
+const items = lang === 'en' ? navEn : nav;
+// The language switch only exists on the English pages: German visitors never see an "EN" in the menu.
+const toGerman = lang === 'en' ? counterpart(path) ?? '/' : null;
 ---
 <header class="site-header">
   <div class="wrap">
     <div class="topbar">
       <a href={`mailto:${site.email}`} class="mail" data-track="contact_click"><Fragment set:html={icons.envelope} />{site.email}</a>
       <a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Fragment set:html={icons.linkedin} /></a>
-      <a href={site.xing} target="_blank" rel="noopener" aria-label="Xing"><Fragment set:html={icons.xing} /></a>
+      {lang === 'de' && <a href={site.xing} target="_blank" rel="noopener" aria-label="Xing"><Fragment set:html={icons.xing} /></a>}
+      {toGerman && <a href={toGerman} hreflang="de" lang="de" class="lang-switch" data-lang-switch="de">Deutsch</a>}
     </div>
     <div class="bar">
-      <Logo />
-      <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menü öffnen">
+      <Logo href={homeOf(lang)} title={t.home} />
+      <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label={t.menuOpen} data-open={t.menuOpen} data-close={t.menuClose}>
         <span></span><span></span><span></span>
       </button>
-      <nav id="main-nav" aria-label="Hauptmenü">
+      <nav id="main-nav" aria-label={t.mainNav}>
         <ul>
-          {nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+          {items.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+          {toGerman && <li class="lang-item"><a href={toGerman} hreflang="de" lang="de" data-lang-switch="de">Deutsch</a></li>}
         </ul>
-        <a href="/kontakt/" id="kontakt-button" class="btn small elementor-button">Kostenlose Analyse</a>
+        <a href={lang === 'en' ? '/en-ca/contact/' : '/kontakt/'} id="kontakt-button" class="btn small elementor-button">{t.cta}</a>
       </nav>
       <ThemeToggle />
     </div>
@@ -33,7 +41,7 @@ const path = Astro.url.pathname;
   b?.addEventListener('click', () => {
     const open = b.getAttribute('aria-expanded') !== 'true';
     b.setAttribute('aria-expanded', String(open));
-    b.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+    b.setAttribute('aria-label', (open ? b.dataset.close : b.dataset.open) ?? '');
     n?.classList.toggle('open', open);
   });
 
@@ -102,6 +110,7 @@ const path = Astro.url.pathname;
   .burger[aria-expanded='true'] span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
   .burger[aria-expanded='true'] span:nth-child(2) { opacity: 0; }
   .burger[aria-expanded='true'] span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  .lang-item { display: none; }
   @media (max-width: 1024px) {
     .bar { position: relative; gap: var(--space-2); }
     .burger { display: block; }
@@ -115,6 +124,7 @@ const path = Astro.url.pathname;
   }
   @media (max-width: 767px) {
     .topbar { display: none; }
+    .lang-item { display: list-item; }
     .bar { min-height: 56px; }
     .bar :global(.logo) { font-size: 24px; }
     .bar :global(.logo img) { width: 40px; height: 40px; }

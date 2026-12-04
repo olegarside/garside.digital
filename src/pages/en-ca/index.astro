@@ -1,0 +1,94 @@
+---
+// English (Canada) home page. Layout and styles: src/components/Home.astro (shared with the German home).
+// Own audience: agencies and businesses in Canada. Prices in CAD, plus GST/PST.
+import Home from '../../components/Home.astro';
+
+const contact = {
+  eyebrow: 'Straightforward, personal, honest',
+  heading: 'Ready to get started?',
+  html: '<p>Need someone with analytics know-how or SEO experience to back up your team on a project? Or just a second pair of eyes on your tracking setup? Tell me a bit about your project and I will get back to you with a first assessment.</p>',
+  about: '<p>I am Ole, a freelance consultant focused on Google Analytics 4, server-side tagging and sustainable SEO. I work directly, transparently and without buzzwords. You get exactly the support you need, whether as an extension of your team or for a clearly defined project.</p>',
+  services: ['Web analytics & tracking', 'Server-side tagging', 'SEO consulting', 'SEO audit'],
+  formName: 'Contact (en-CA)',
+  button: 'Send inquiry',
+};
+
+const c = {
+  meta: {
+    title: 'Freelance SEO & Web Analytics Consultant | Ole Garside',
+    description:
+      'Freelance web analytics and SEO consultant: GA4, Google Tag Manager, server-side tagging and technical SEO for agencies and businesses in Canada. Prices in CAD.',
+  },
+  hero: {
+    eyebrow: 'Freelance SEO & Web Analytics Consultant',
+    before: 'Let’s',
+    words: ['track', 'understand', 'report on', 'grow', 'optimize'].map((w) => `${w} your traffic`),
+  },
+  about: {
+    badge: '15+ years<br />of experience',
+    eyebrow: 'Web analytics specialist & SEO consultant',
+    heading: 'Hi, I’m Ole Garside',
+    html: '<p>I have been hooked on the internet ever since my dad dialled in our 56k modem in the late 90s and the computer screeched PIIIIIEEEEEP CRWWWW. Today the web is not just for memes and cat videos: it is where products get sold, and where you can measure exactly what works.</p><p>Over the last few years I have specialized in <a href="/en-ca/web-analytics-consulting/">tracking setups built on Google Analytics 4, Google Tag Manager and server-side tagging</a>. To round things off, I work across <a href="/en-ca/seo-consulting/">all areas of search engine optimization</a>: I don’t just find the opportunities, I also help your team put them into practice.</p>',
+    cta: 'Request a quote',
+  },
+  services: {
+    eyebrow: 'What I do',
+    heading: 'How I can help you',
+    lead: 'I help you measure your website traffic properly, understand it, and grow it with search engine optimization.',
+    items: [
+      { title: 'Web Analytics Setup', text: 'Privacy-friendly tracking that shows what your website really achieves.', href: '/en-ca/web-analytics-consulting/', icon: '/img/2025/07/website-program-svgrepo-com.svg' },
+      { title: 'Server-Side Tagging', text: 'First-party data collection that is more accurate and easier to control.', href: '/en-ca/web-analytics-consulting/', icon: '/img/2025/07/financial-report-svgrepo-com.svg' },
+      { title: 'SEO Consulting', text: 'Better visibility in Google and AI search, built to last.', href: '/en-ca/seo-consulting/', icon: '/img/2025/07/search-key-magnifying-glass-svgrepo-com.svg' },
+      { title: 'SEO Audits', text: 'A thorough check of tech, content and links, with a clear action plan.', href: '/en-ca/seo-audits/', icon: '/img/2025/07/man-suit-work-svgrepo-com.svg' },
+    ],
+  },
+  industries: { eyebrow: 'Experience across many industries', heading: 'Where I have worked' },
+  analytics: {
+    eyebrow: 'Google Analytics consulting: tracking done right',
+    heading: 'See what really happens on your website',
+    href: '/en-ca/web-analytics-consulting/',
+    html: '<p>Want to know whether your website is actually working? I set up tracking that captures every important interaction, from clicks to purchases, and respects your visitors’ privacy choices. I use Google Analytics 4, Google Tag Manager and server-side tagging to build a clean setup without a big development effort. So you can make decisions based on data and measure exactly what your marketing brings in.</p>',
+  },
+  reporting: {
+    eyebrow: 'Make your data work for you',
+    heading: 'Website reporting: numbers that actually help',
+    href: '/en-ca/web-analytics-consulting/',
+    text: 'Numbers should help you, not confuse you. I build reports tailored to your goals, whether that is clicks, conversions or revenue. You get answers that matter and dashboards that keep you on top of things without eating up your time.',
+    points: [
+      'Clarity: easy-to-read dashboards instead of data chaos',
+      'Focus: answers to the questions that move you forward',
+      'Tailored: reports built around your goals',
+      'Efficiency: save time with automated reporting',
+      'Transparency: see the impact of your work at a glance',
+    ],
+    cta: 'Ask about custom reporting',
+  },
+  seo: {
+    heading: 'SEO: more visibility, more results',
+    href: '/en-ca/seo-consulting/',
+    sub: 'Reach the right audience with targeted search engine optimization, improve your rankings and grow your website’s performance for the long run',
+    points: [
+      { text: 'Understand what your audience is searching for and target the right keywords.', icon: '/img/2025/07/joint-command-team-svgrepo-com.svg' },
+      { text: 'Create content that answers real questions and meets your customers’ needs', icon: '/img/2025/07/list-check-svgrepo-com.svg' },
+      { text: 'Find and fix technical issues so search engines can crawl your site without problems', icon: '/img/2025/07/code-randd-search-svgrepo-com.svg' },
+      { text: 'Show up in Google’s AI Overviews and in ChatGPT as a trusted source', icon: '/img/2025/07/link-green-svgrepo-com.svg' },
+    ],
+  },
+  cta: { title: 'How good is your website?', button: 'Free SEO check' },
+  prices: {
+    eyebrow: 'SEO & analytics consulting rates',
+    heading: 'What it costs',
+    lead: 'I am a big fan of transparency, so here are my rates. You only pay for what you need. No hidden fees, no lock-in contracts.',
+    currency: 'CA$',
+    note: 'All prices in Canadian dollars, plus applicable GST/PST.',
+    items: [
+      { name: 'Projects', sub: 'SEO audits or GA4 / Tag Manager setups', price: '2,500', period: 'starting at, one-time', features: ['Clear project scope', 'Fixed price', 'Tailored packages'], button: 'Get a quote' },
+      { name: 'Consulting', sub: 'Ideal for ongoing support and setup checks', price: '155', period: 'per hour', features: ['Flexible workload', 'Billed by the minute', 'Transparent time reports'], button: 'Get in touch', ribbon: 'Popular' },
+      { name: 'Server-side tagging', sub: 'Tagging server, first-party data, consent', price: '3,500', period: 'starting at, one-time', features: ['Server-side GTM setup', 'Hosting and first-party domain set up', 'Documentation and handover'], button: 'Get a quote' },
+    ],
+  },
+  contact,
+  testimonials: { eyebrow: 'Reviews', heading: 'Happy clients since 2020' },
+};
+---
+<Home c={c} />

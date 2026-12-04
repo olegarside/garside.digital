@@ -1,0 +1,235 @@
+{
+ "slug": "/en-ca/seo-consulting/",
+ "meta": {
+  "title": "Freelance SEO Consultant | Ole Garside",
+  "description": "Freelance SEO consultant with 15+ years of experience: technical SEO, content strategy and visibility in AI search for agencies and businesses in Canada. CA$155/h.",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "Freelance SEO Consultant",
+  "before": "Improve your",
+  "words": [
+   "rankings",
+   "content",
+   "website",
+   "keywords",
+   "backlinks",
+   "visibility"
+  ],
+  "after": "",
+  "text": "<p>Hi! I help you get your website found: no fluff, just experience and a plan that actually fits your business.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Let’s boost your SEO!",
+   "href": "#kontakt"
+  },
+  "animation": "seo-beratung",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "More visibility, more clicks, more customers",
+  "heading": "SEO consulting for businesses and agencies",
+  "items": [
+   {
+    "title": "SEO audit & technical analysis",
+    "text": "Find technical errors and untapped potential, with a clear list of next steps",
+    "href": "/en-ca/seo-audits/",
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Content & keyword strategy",
+    "text": "Understand your audience and get a content plan that actually gets found",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Visibility in AI search",
+    "text": "Get cited in Google’s AI Overviews, AI Mode and ChatGPT, not just ranked",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "Experience across many industries",
+  "heading": "Where I have worked"
+ },
+ "why": {
+  "eyebrow": "Skilled, flexible, honest",
+  "heading": "Why a freelance SEO consultant is a good fit",
+  "text": "<p>More visibility means more revenue, but only with the right strategy. As a freelancer I bring more than 15 years of SEO experience, without rigid structures or agency overhead. Personal, flexible and focused on results.</p>",
+  "items": [
+   {
+    "title": "15+ years of SEO experience",
+    "text": "From head of SEO to global content lead: I bring know-how from countless projects in e-commerce, B2B, travel and pharma."
+   },
+   {
+    "title": "Freelancing since 2020, billed fairly",
+    "text": "You decide the scope. I bill by the minute, transparently and without hidden costs."
+   },
+   {
+    "title": "Broad industry and tool know-how",
+    "text": "Shopify, WordPress, Webflow or headless: I know the quirks of different systems and how SEO works best on each."
+   },
+   {
+    "title": "A direct line, not an agency",
+    "text": "You talk to me directly. No account managers, no red tape, no headaches."
+   }
+  ],
+  "cta": "Send me your project and let’s get going!",
+  "image": "/img/2025/09/VNU_M722_15.svg"
+ },
+ "services": {
+  "eyebrow": "SEO services at a glance",
+  "heading": "How I support you as an SEO consultant",
+  "text": "<p>From keyword strategy to technical SEO: I help in every area that moves your rankings forward.</p>",
+  "items": [
+   {
+    "title": "Keyword research & market analysis",
+    "html": "<p>Keyword research is the foundation of every SEO strategy. I analyze what your audience is really searching for and combine search volume, competition and search intent, in English and, where it matters for you, in French. The result is a content roadmap that works in the short and long term and reaches exactly the customers you want, based on <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Google’s guidance on helpful content</a>.</p>"
+   },
+   {
+    "title": "Content strategy, briefs & optimization",
+    "html": "<p>Content has to do more than place keywords. I develop strategies that serve your readers and convince search engines, with clear briefs for your writers covering topics, formats and structure. For existing content, a content audit shows which pages to improve, merge or retire. The goal: content that gets read, shared and preferred by Google, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content#eat\" rel=\"noopener\" target=\"_blank\">E-E-A-T</a>.</p>"
+   },
+   {
+    "title": "Technical SEO & crawls",
+    "html": "<p><a href=\"/en-ca/seo-audits/\">Technical SEO</a> makes sure Google can crawl and index your site smoothly. Crawls uncover slow pages, indexing issues and duplicate content; then we fix structure, internal linking and performance with an eye on Core Web Vitals, mobile-first indexing, structured data and JavaScript SEO.</p>"
+   },
+   {
+    "title": "Landing page optimization (SEO & UX)",
+    "html": "<p>Ranking is only half the job. I review your key landing pages for search intent, structure, calls to action and loading speed, so visitors from Google actually become leads or customers.</p>"
+   },
+   {
+    "title": "Visibility in AI search: AI Overviews, AI Mode & ChatGPT",
+    "html": "<p>More and more searches end in an AI answer. I check whether your site appears as a source in Google’s AI features and ChatGPT, whether AI crawlers are allowed to read it, and how much traffic already comes from AI search. Then we improve what matters, following <a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\" target=\"_blank\">Google’s guidance on AI features</a> rather than tools that promise “AI rankings”.</p>"
+   },
+   {
+    "title": "Off-page SEO & digital PR",
+    "html": "<p>Authority still matters. I analyze your link profile, spot risks and find realistic opportunities for links and mentions from relevant Canadian and industry sites, in line with <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"noopener\" target=\"_blank\">Google’s spam policies</a>.</p>"
+   }
+  ],
+  "cta": "Start your SEO project",
+  "image": "/img/2025/09/SEO-Website-Launching.svg"
+ },
+ "process": {
+  "eyebrow": "Structured, transparent, no detours",
+  "heading": "How your SEO project starts",
+  "text": "<p>A successful SEO strategy needs a clear process and honest communication. First we look at your website and goals together. Then a detailed analysis shows technical, content and structural weaknesses. Based on the results, I create a concrete action plan your team or agency can implement, with clear briefs for developers and content managers. If you prefer, I can also make changes directly in your CMS.</p>",
+  "image": "/img/2025/09/technical-seo-audit.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon first call",
+    "title": "First call & review",
+    "text": "We clarify your goals and check your site for the first SEO opportunities."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon SEO audit",
+    "title": "In-depth SEO audit",
+    "text": "I analyze technical and content weaknesses, clearly documented and prioritized by impact."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon ongoing support",
+    "title": "Action plan & support",
+    "text": "Your team gets clear to-dos. I stay on board as an advisor and brief developers and writers."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Clear, fair, no hidden costs",
+  "heading": "Rates for SEO consulting and SEO audits",
+  "text": "<p>You only pay for what your project really needs: flexible, transparent and without bloated packages. All prices in Canadian dollars, plus GST/PST.</p>",
+  "plans": [
+   {
+    "name": "SEO consulting",
+    "features": [
+     "Help with any SEO question",
+     "Analysis of rankings, keywords and competitors",
+     "Advice on content and internal linking",
+     "Technical SEO checks on request",
+     "Flexible to book, also at short notice"
+    ],
+    "prefix": "CA$",
+    "price": "155",
+    "period": "per hour"
+   },
+   {
+    "name": "SEO audit",
+    "features": [
+     "Full review of tech, content and off-page",
+     "Detailed, prioritized action plan",
+     "Overview of opportunities and risks",
+     "Recommendations for your team",
+     "Wrap-up call to go through the results"
+    ],
+    "prefix": "from CA$",
+    "price": "2,500",
+    "period": ""
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Straightforward, personal, honest",
+  "heading": "Ready for better rankings?",
+  "html": "<p>Looking for SEO support, whether a clear strategy, an audit or simply a fresh pair of eyes? Maybe you also need help with <a href=\"/en-ca/web-analytics-consulting/\">web analytics</a> to make sense of your data. Tell me a bit about your project and I will get back to you with a first assessment.</p>",
+  "about": "<p>I am Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. I work directly, transparently and without marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
+  "services": [
+   "Keywords & content",
+   "Technical SEO",
+   "AI search visibility",
+   "SEO audit"
+  ],
+  "formName": "SEO (en-CA)",
+  "button": "Send inquiry"
+ },
+ "testimonials": {
+  "eyebrow": "Reviews",
+  "heading": "Happy clients since 2020"
+ },
+ "faq": {
+  "heading": "Questions about SEO consulting",
+  "items": [
+   {
+    "q": "How long does SEO take to work?",
+    "a": "<p>Fixing technical errors often shows results within a few weeks. New content and links usually take three to six months to have a noticeable effect on rankings. I will tell you up front where you can get results fastest.</p>"
+   },
+   {
+    "q": "Do I need an agency or is a freelancer enough?",
+    "a": "<p>For most small and mid-sized businesses, an experienced freelancer is plenty. You have one contact person, no approval loops across three levels, and you only pay for work that actually gets done.</p>"
+   },
+   {
+    "q": "Won’t AI search make SEO obsolete?",
+    "a": "<p>No. AI Overviews, AI Mode and ChatGPT draw on content that is easy to find, easy to understand and trustworthy. That is exactly what SEO is about. What changes: it is no longer just about clicks, but also about being cited as a source.</p>"
+   },
+   {
+    "q": "Do you work with clients across Canada?",
+    "a": "<p>Yes. I work remotely with agencies and businesses across Canada, on Pacific Time, in English. Most of my clients so far are in Germany, Austria and Switzerland, so I am also a good fit if you target European markets.</p>"
+   }
+  ]
+ }
+}

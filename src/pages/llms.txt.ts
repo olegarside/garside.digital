@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import schemaData from '../data/schema.json';
 import { site } from '../data/site';
+import { enPrefix } from '../i18n';
 
 // /llms.txt (llmstxt.org): a short, plain-text map of the site for AI assistants and answer engines.
 // Built from the same structured data as the JSON-LD (src/data/schema.json), so both always say the same thing.
@@ -15,20 +16,27 @@ const price = (o: Node) => {
   const p = o.priceSpecification ?? {};
   const amount = p.price ?? p.minPrice;
   if (amount == null) return '';
-  const unit = p.unitText ? ` pro ${p.unitText}` : '';
-  return `${p.minPrice != null && p.price == null ? 'ab ' : ''}${amount} ${p.priceCurrency ?? 'EUR'}${unit}`;
+  const en = p.priceCurrency === 'CAD';
+  const unit = p.unitText ? ` ${en ? 'per' : 'pro'} ${p.unitText}` : '';
+  const from = p.minPrice != null && p.price == null ? (en ? 'from ' : 'ab ') : '';
+  return `${from}${amount} ${p.priceCurrency ?? 'EUR'}${unit}${en ? ' plus GST/PST' : ''}`;
 };
 
-const services = Object.values(schemaData.pages as Record<string, any[]>)
+const allServices = Object.values(schemaData.pages as Record<string, any[]>)
   .flatMap((arr) => arr.flatMap(graph))
   .filter((n) => n['@type'] === 'Service' && n.url)
   .sort((a, b) => a.url.localeCompare(b.url));
+// German services (DACH) and the separate English pages for clients in Canada (/en-ca/, see src/i18n.ts).
+const isEn = (s: Node) => new URL(s.url).pathname.startsWith(enPrefix);
+const services = allServices.filter((s) => !isEn(s));
+const servicesEn = allServices.filter(isEn);
 
 const lines = (s: Node) => {
   const offers = (Array.isArray(s.offers) ? s.offers : s.offers ? [s.offers] : [])
     .map((o: Node) => [o.name, price(o)].filter(Boolean).join(': '))
     .filter(Boolean);
-  return `- [${s.name}](${s.url}): ${s.description ?? ''}${offers.length ? ` Preise: ${offers.join('; ')}.` : ''}`;
+  const label = isEn(s) ? 'Rates' : 'Preise';
+  return `- [${s.name}](${s.url}): ${s.description ?? ''}${offers.length ? ` ${label}: ${offers.join('; ')}.` : ''}`;
 };
 
 export const GET: APIRoute = () => {
@@ -51,6 +59,13 @@ export const GET: APIRoute = () => {
     `- [Kontakt und kostenlose Erstanalyse](https://garside.digital/kontakt/): Anfrage per Formular.`,
     `- E-Mail: ${site.email}`,
     `- [LinkedIn](${site.linkedin})`,
+    '',
+    '## English (Canada)',
+    '',
+    'Separate English pages for businesses and agencies in Canada, with prices in CAD.',
+    '',
+    ...servicesEn.map(lines),
+    '- [Contact (English)](https://garside.digital/en-ca/contact/)',
     '',
     '## Optional',
     '',

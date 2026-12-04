@@ -1,0 +1,235 @@
+{
+ "slug": "/en-ca/seo-audits/",
+ "meta": {
+  "title": "SEO Audit by a Freelance Consultant | Ole Garside",
+  "description": "Thorough SEO audits from a freelance consultant with 15+ years of experience: tech, content, links and AI search, with a prioritized action plan. From CA$2,500.",
+  "ogType": "article"
+ },
+ "hero": {
+  "h1": "SEO Audits by a Freelance Consultant",
+  "before": "Find your",
+  "words": [
+   "weak spots",
+   "potential",
+   "ranking blockers",
+   "technical errors",
+   "content gaps",
+   "opportunities"
+  ],
+  "after": "",
+  "text": "<p>Hi! I uncover what is holding your rankings back, with an honest, thorough SEO audit that shows more than just numbers.</p>",
+  "badges": [
+   {
+    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
+    "alt": "Google Analytics Individual Qualification"
+   },
+   {
+    "src": "/img/2024/01/ryte-expert-badge-1.png",
+    "alt": "Ryte Expert Badge"
+   },
+   {
+    "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
+    "alt": "ServiceQualität Deutschland"
+   }
+  ],
+  "cta": {
+   "text": "Request a website check!",
+   "href": "#kontakt"
+  },
+  "animation": "seo-beratung",
+  "photo": {
+   "src": "/img/2025/07/gitzbrecht-5.jpg",
+   "alt": "Ole Garside"
+  }
+ },
+ "cards": {
+  "eyebrow": "Crawl, check, improve",
+  "heading": "Keyword analysis, technical audit and content analysis",
+  "items": [
+   {
+    "title": "Keyword analysis",
+    "text": "Find the best opportunities: search intent, competitor comparison, prioritization and a clean keyword map for every target page",
+    "href": null,
+    "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Technical SEO audit",
+    "text": "Crawling, indexing, Core Web Vitals, structured data and internal linking, with a prioritized list of fixes",
+    "href": null,
+    "icon": "/img/2025/07/website-optimization-window-cog-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   },
+   {
+    "title": "Content analysis",
+    "text": "Uncover content gaps, cannibalization and E-E-A-T weaknesses, and get concrete improvements including briefs and better snippets",
+    "href": null,
+    "icon": "/img/2025/07/landing-page-web-design-svgrepo-com.svg",
+    "button": "Request a quote",
+    "buttonHref": "#kontakt"
+   }
+  ]
+ },
+ "industries": {
+  "eyebrow": "SEO audits across many industries",
+  "heading": "Where I have worked"
+ },
+ "why": {
+  "eyebrow": "Experience, precision, flexibility",
+  "heading": "Why your SEO audit is in good hands with me",
+  "text": "<p>A good SEO audit takes more than tools and checklists. It takes experience to tell symptoms from causes. I combine more than 15 years of SEO practice with an open, flexible approach: no agency overhead, just a focus on results that actually move the needle.</p>",
+  "items": [
+   {
+    "title": "15+ years of experience, from in-house to head of SEO",
+    "text": "Years in leading roles: head of SEO, global content lead and consultant for e-commerce, B2B, travel and pharma companies."
+   },
+   {
+    "title": "Freelancing since 2020, billed fairly",
+    "text": "Billed by the minute: you only pay for work that is actually done, with no flat fees or hidden items."
+   },
+   {
+    "title": "Broad industry and platform know-how",
+    "text": "Shopify, WordPress, Webflow or headless CMS: I know the quirks of each system and how SEO works best on it."
+   },
+   {
+    "title": "Personal advice, direct line",
+    "text": "No project management maze. You talk to me directly: fast, honest and solution-oriented."
+   }
+  ],
+  "cta": "Send me your website and I’ll take a look!",
+  "image": "/img/2025/09/VNU_M722_15.svg"
+ },
+ "services": {
+  "eyebrow": "Tech, content, links",
+  "heading": "What a professional SEO audit covers",
+  "text": "<p>A thorough SEO audit looks at every part of your website, for decisions based on data and better rankings in the long run.</p>",
+  "items": [
+   {
+    "title": "Technical SEO: the foundation of visibility",
+    "html": "<p>Technical issues are often invisible ranking blockers. I check whether search engines can crawl and index your pages properly: Core Web Vitals, internal linking, canonicals, redirects and structured data, always along the best practices of <a href=\"https://developers.google.com/search/docs/fundamentals/seo-starter-guide\" rel=\"noopener\" target=\"_blank\">Google Search Central</a>. The goal: a stable technical base that works for both visitors and Google.</p>"
+   },
+   {
+    "title": "Content and keyword analysis: measuring relevance",
+    "html": "<p>This is about content, search intent and potential. I analyze which topics are really searched for, how your pages perform and where opportunities are left on the table. Search Console, Semrush or Ahrefs show which keywords to strengthen, consolidate or target. The result is an editorial plan with clear priorities, in line with <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Google’s helpful content guidance</a>.</p>"
+   },
+   {
+    "title": "Backlink and off-page analysis: building trust",
+    "html": "<p>A strong link profile signals authority. I review the source, quality and relevance of your backlinks, flag risks from bought or unnatural links, and compare your authority with your competitors, in line with <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"noopener\" target=\"_blank\">Google’s spam policies</a>.</p>"
+   },
+   {
+    "title": "Competitor and market analysis: spotting opportunities",
+    "html": "<p>An audit does not stop at your own website. I compare technical and content metrics of your competitors to see their strengths and weaknesses. From keyword gaps to link trends, this shows where your effort pays off most.</p>"
+   },
+   {
+    "title": "AI visibility: are you cited in AI answers?",
+    "html": "<p>Today an audit also looks beyond classic search results: does your site show up as a source in Google’s AI Overviews, AI Mode or ChatGPT? Do your robots.txt or firewall accidentally block AI crawlers? And how many visitors already come from AI search? I turn this into concrete steps, following <a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener\" target=\"_blank\">Google’s guidance on AI features</a>.</p>"
+   },
+   {
+    "title": "Report & roadmap: clear to-dos, not a data dump",
+    "html": "<p>At the end you get a structured report with concrete recommendations. Every finding goes into a roadmap that ranks measures by effort and impact. Whether you implement them yourself or with me: clear next steps, measurable progress and full transparency.</p>"
+   }
+  ],
+  "cta": "Book a detailed SEO audit",
+  "image": "/img/2025/09/SEO-Website-Launching.svg"
+ },
+ "process": {
+  "eyebrow": "Transparent and structured",
+  "heading": "How an SEO audit works",
+  "text": "<p>A good audit needs clear steps and open communication. In a first call we go through your goals, past SEO work and the technical setup of your site. Then comes the detailed audit of technical, content and structural factors. Based on the results you get a prioritized action plan, including clear briefs for your developers or content team.</p>",
+  "image": "/img/2025/09/technical-seo-audit.svg",
+  "steps": [
+   {
+    "img": "/img/2025/07/seo-icons-6-min.png",
+    "alt": "Icon first call",
+    "title": "First call & scope",
+    "text": "We define goals, scope and focus of the audit, transparent and tailored to you."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-2-min.png",
+    "alt": "Icon SEO audit",
+    "title": "In-depth SEO audit",
+    "text": "I analyze technical, structural and content factors, thoroughly and backed by data."
+   },
+   {
+    "img": "/img/2025/07/seo-icons-7-min.png",
+    "alt": "Icon action plan",
+    "title": "Action plan & support",
+    "text": "You get clear to-dos. I support your team with precise briefs and ongoing advice."
+   }
+  ]
+ },
+ "pricing": {
+  "eyebrow": "Clear services, fair prices",
+  "heading": "Rates for SEO audits",
+  "text": "<p>You only pay for actual work: flexible, transparent and without bloated packages. All prices in Canadian dollars, plus GST/PST.</p>",
+  "plans": [
+   {
+    "name": "SEO audit (one-time)",
+    "features": [
+     "Full review of tech, content and off-page factors",
+     "Detailed documentation of all findings, prioritized",
+     "Tailored action plan and briefs",
+     "Wrap-up meeting to explain the results",
+     "Ideal for agencies and teams that implement themselves"
+    ],
+    "prefix": "from CA$",
+    "price": "2,500",
+    "period": ""
+   },
+   {
+    "name": "SEO analysis & consulting",
+    "features": [
+     "Analysis of tech, content and ranking potential",
+     "Review of your current SEO work together",
+     "Advice on priorities and quick wins",
+     "Ongoing support or single sessions",
+     "Billed by the minute, no minimum term"
+    ],
+    "prefix": "CA$",
+    "price": "155",
+    "period": "per hour"
+   }
+  ]
+ },
+ "contact": {
+  "eyebrow": "Honest, transparent, solution-oriented",
+  "heading": "Ready for a thorough SEO audit?",
+  "html": "<p>Want to know what is holding your rankings back? I find technical errors, content gaps and hidden potential, clearly documented and prioritized. I am also happy to help with general <a href=\"/en-ca/seo-consulting/\">SEO consulting</a> or <a href=\"/en-ca/web-analytics-consulting/\">Google Analytics</a>. Tell me a bit about your project and I will get back to you with a first assessment.</p>",
+  "about": "<p>I am Ole, a freelance consultant with more than 15 years of experience in SEO and web analytics. I work directly, transparently and without marketing fluff. Whether you need an audit, ongoing advice or a tracking setup, you get exactly the support your project needs.</p>",
+  "services": [
+   "SEO audit",
+   "Keywords & content",
+   "Technical SEO",
+   "AI search visibility"
+  ],
+  "formName": "SEO audit (en-CA)",
+  "button": "Send inquiry"
+ },
+ "testimonials": {
+  "eyebrow": "Reviews",
+  "heading": "Happy clients since 2020"
+ },
+ "faq": {
+  "heading": "Questions about SEO audits",
+  "items": [
+   {
+    "q": "What do I get from an SEO audit?",
+    "a": "<p>A prioritized list of actions instead of an 80-page tool export. Each point explains why it matters, how much effort it takes and who can implement it. Plus a call where we go through the results together.</p>"
+   },
+   {
+    "q": "How long does an SEO audit take?",
+    "a": "<p>Usually one to three weeks, depending on the size of the website. Small sites are quicker; large stores with thousands of URLs need more time for crawls and analysis.</p>"
+   },
+   {
+    "q": "What access do you need?",
+    "a": "<p>Ideally read access to Google Search Console and your analytics tool. CMS access is not required, but helps when checking templates and redirects.</p>"
+   },
+   {
+    "q": "Do you also check visibility in AI search?",
+    "a": "<p>Yes. I check whether your site appears as a source in AI Overviews and AI Mode, whether AI crawlers are allowed to read it and how much traffic already comes from AI search.</p>"
+   }
+  ]
+ }
+}

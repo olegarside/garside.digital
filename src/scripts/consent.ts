@@ -13,6 +13,7 @@ type W = Window & {
 };
 const w = window as unknown as W;
 const html = document.documentElement;
+const en = html.lang.startsWith('en');
 
 /** Removes Google Analytics cookies on this host and its parent domains (after a withdrawal). */
 function deleteAnalyticsCookies() {
@@ -28,8 +29,9 @@ function sync() {
   const d = w.__gdConsent;
   document.querySelectorAll<HTMLInputElement>('#cmp-settings input[name=statistics]').forEach((i) => (i.checked = !!d?.statistics));
   document.querySelectorAll<HTMLElement>('[data-consent-status]').forEach((el) => {
-    el.textContent = !d ? 'Noch keine Auswahl getroffen.'
-      : `Aktuelle Auswahl vom ${new Date(d.ts).toLocaleDateString('de-DE')}: Statistik ${d.statistics ? 'erlaubt' : 'abgelehnt'}.`;
+    el.textContent = en
+      ? !d ? 'No choice made yet.' : `Your choice of ${new Date(d.ts).toLocaleDateString('en-CA')}: statistics ${d.statistics ? 'allowed' : 'rejected'}.`
+      : !d ? 'Noch keine Auswahl getroffen.' : `Aktuelle Auswahl vom ${new Date(d.ts).toLocaleDateString('de-DE')}: Statistik ${d.statistics ? 'erlaubt' : 'abgelehnt'}.`;
   });
 }
 
@@ -71,11 +73,11 @@ export function initConsent() {
       else if (a === 'save') decide(!!document.querySelector<HTMLInputElement>('#cmp-settings input[name=statistics]')?.checked);
       return;
     }
-    if (t.closest?.('[data-consent-open], a[href$="#cookie-einstellungen"]')) {
+    if (t.closest?.('[data-consent-open], a[href$="#cookie-einstellungen"], a[href$="#cookie-settings"]')) {
       e.preventDefault();
       openConsentSettings();
     }
   });
   // Deep link (e.g. from the privacy policy or an e-mail): /#cookie-einstellungen opens the settings.
-  if (location.hash === '#cookie-einstellungen') openConsentSettings();
+  if (location.hash === '#cookie-einstellungen' || location.hash === '#cookie-settings') openConsentSettings();
 }

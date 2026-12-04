@@ -6,6 +6,9 @@ import Wave from './Wave.astro';
 import SectionHead from './SectionHead.astro';
 interface Props { eyebrow: string; heading: string; waveTop?: string; waveBottom?: string }
 const { eyebrow, heading, waveTop = 'var(--bg)', waveBottom = 'var(--bg)' } = Astro.props;
+import { langOf, ui } from '../i18n';
+const lang = langOf(Astro.url.pathname);
+const t = ui[lang];
 const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 ---
 <section class="section dark night industries" style={`--bg-art:url(${bg})`}>
@@ -15,17 +18,17 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   <span class="shape dot s3" aria-hidden="true"></span>
   <div class="wrap">
     <SectionHead eyebrow={eyebrow} heading={heading} center />
-    <div class="carousel" data-carousel data-autoplay="5000" role="region" aria-roledescription="carousel" aria-label="Branchen">
-      <button class="prev" type="button" aria-label="Zurück"><Fragment set:html={icons.chevronLeft} /></button>
+    <div class="carousel" data-carousel data-autoplay="5000" role="region" aria-roledescription="carousel" aria-label={t.industries} data-goto={t.goTo}>
+      <button class="prev" type="button" aria-label={t.prev}><Fragment set:html={icons.chevronLeft} /></button>
       <ul class="track">
         {shared.industries.map((i) => (
           <li>
             <span class="ico" set:html={i.svg} aria-hidden="true" />
-            <p class="name">{i.title}</p>
+            <p class="name">{lang === 'en' ? i.en : i.title}</p>
           </li>
         ))}
       </ul>
-      <button class="next" type="button" aria-label="Weiter"><Fragment set:html={icons.chevronRight} /></button>
+      <button class="next" type="button" aria-label={t.next}><Fragment set:html={icons.chevronRight} /></button>
       <div class="dots"></div>
     </div>
   </div>

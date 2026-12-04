@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageTitle from '../../components/PageTitle.astro';
+import Contact from '../../components/Contact.astro';
+import Testimonials from '../../components/Testimonials.astro';
+
+const contact = {
+  eyebrow: 'Straightforward, personal, honest',
+  heading: 'Ready to get started?',
+  html: '<p>Need someone with analytics know-how or SEO experience to back up your team on a project? Or just a second pair of eyes on your tracking setup? Tell me a bit about your project and I will get back to you with a first assessment, usually within one or two business days (Pacific Time).</p>',
+  about: '<p>I am Ole, a freelance consultant focused on Google Analytics 4, server-side tagging and sustainable SEO. I work directly, transparently and without buzzwords. You get exactly the support you need, whether as an extension of your team or for a clearly defined project.</p>',
+  services: ['Web analytics & tracking', 'Server-side tagging', 'SEO consulting', 'SEO audit'],
+  formName: 'Contact (en-CA)',
+  button: 'Send inquiry',
+};
+---
+<Base
+  title="Contact & Free Assessment | Ole Garside"
+  description="Looking for help with web analytics, server-side tagging or SEO? Tell me about your project and I will get back to you with a first assessment."
+>
+  <PageTitle title="Contact" />
+  <Contact contact={contact} page="/en-ca/contact/" />
+  <Testimonials eyebrow="Reviews" heading="Happy clients since 2020" />
+</Base>

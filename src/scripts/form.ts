@@ -14,6 +14,22 @@ function loadTurnstile(): Promise<void> {
   return turnstile;
 }
 
+const en = document.documentElement.lang.startsWith('en');
+const tx = en
+  ? {
+      direct: 'Feel free to email me directly at ', name: 'Please enter your name.', email: 'Please enter your email address.',
+      emailBad: 'This email address looks incomplete.', sending: 'Sending …', fallback: 'no selection',
+      ok: 'Thanks for your message! I will get back to you within 1–2 business days.',
+      turnstile: 'The security check failed. Please reload the page and try again.', failed: 'Sorry, that did not work. Please try again.',
+    }
+  : {
+      direct: 'Schreib mir gern direkt an ', name: 'Bitte gib deinen Namen an.', email: 'Bitte gib deine E-Mail-Adresse an.',
+      emailBad: 'Diese E-Mail-Adresse sieht unvollständig aus.', sending: 'Wird gesendet …', fallback: 'keine Auswahl',
+      ok: 'Danke für deine Nachricht! Ich melde mich innerhalb von 1–2 Werktagen bei dir.',
+      turnstile: 'Die Sicherheitsprüfung ist fehlgeschlagen. Bitte lade die Seite neu und versuche es noch einmal.',
+      failed: 'Das hat leider nicht geklappt. Bitte versuche es erneut.',
+    };
+
 type TS = { render: (el: HTMLElement, o: object) => string; reset: (id: string) => void };
 
 export function initForms() {
@@ -33,7 +49,7 @@ export function initForms() {
         form.removeEventListener('pointerdown', start);
         loadTurnstile().then(() => {
           const ts = (window as unknown as { turnstile: TS }).turnstile;
-          widget = ts.render(box, { sitekey: key, language: 'de', appearance: 'interaction-only', action: 'kontakt' });
+          widget = ts.render(box, { sitekey: key, language: en ? 'en' : 'de', appearance: 'interaction-only', action: 'kontakt' });
         }).catch(() => {});
       };
       form.addEventListener('focusin', start);
@@ -50,7 +66,7 @@ export function initForms() {
       const a = document.createElement('a');
       a.href = 'mailto:ole@garside.digital';
       a.textContent = 'ole@garside.digital';
-      msg.append('Schreib mir gern direkt an ', a, '.');
+      msg.append(tx.direct, a, '.');
     };
 
     form.addEventListener('submit', async (e) => {
@@ -60,8 +76,8 @@ export function initForms() {
       let first: HTMLInputElement | null = null;
       form.querySelectorAll<HTMLInputElement>('input[required]').forEach((i) => {
         const v = i.value.trim();
-        const text = !v ? (i.type === 'email' ? 'Bitte gib deine E-Mail-Adresse an.' : 'Bitte gib deinen Namen an.')
-          : i.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? 'Diese E-Mail-Adresse sieht unvollständig aus.' : '';
+        const text = !v ? (i.type === 'email' ? tx.email : tx.name)
+          : i.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? tx.emailBad : '';
         i.setAttribute('aria-invalid', String(!!text));
         const err = document.getElementById(`${i.id}-err`);
         if (err) err.textContent = text;
@@ -70,7 +86,7 @@ export function initForms() {
       if (first) { (first as HTMLInputElement).focus(); return; }
       btn.disabled = true;
       const label = btn.textContent;
-      btn.textContent = 'Wird gesendet …';
+      btn.textContent = tx.sending;
       try {
         const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
         const data = await res.json().catch(() => ({}));
@@ -79,15 +95,13 @@ export function initForms() {
         (window as unknown as { dataLayer?: object[] }).dataLayer?.push({
           event: 'generate_lead',
           form_name: form.getAttribute('name') || 'Kontakt',
-          form_services: services.join(', ') || 'keine Auswahl',
+          form_services: services.join(', ') || tx.fallback,
         });
         form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>('input:not([type=hidden]):not([type=checkbox]), textarea').forEach((i) => (i.value = ''));
         form.querySelectorAll<HTMLInputElement>('input[type=checkbox]').forEach((i) => (i.checked = false));
-        show('Danke für deine Nachricht! Ich melde mich innerhalb von 1–2 Werktagen bei dir.', true);
+        show(tx.ok, true);
       } catch (err) {
-        fail((err as Error).message === 'turnstile'
-          ? 'Die Sicherheitsprüfung ist fehlgeschlagen. Bitte lade die Seite neu und versuche es noch einmal.'
-          : 'Das hat leider nicht geklappt. Bitte versuche es erneut.');
+        fail((err as Error).message === 'turnstile' ? tx.turnstile : tx.failed);
       } finally {
         btn.disabled = false;
         btn.textContent = label;

@@ -22,6 +22,8 @@ export const contentFile = (pathname) => {
   const p = pathname.replace(/^\/|\/$/g, '');
   if (!p) return 'src/pages/index.astro';
   if (['kontakt', 'impressum', 'datenschutz'].includes(p)) return `src/pages/${p}.astro`;
+  if (p === 'en-ca') return 'src/pages/en-ca/index.astro';
+  if (['en-ca/contact', 'en-ca/privacy', 'en-ca/legal-notice'].includes(p)) return `src/pages/${p}.astro`;
   return `src/data/pages/${p.replace(/\//g, '__')}.json`;
 };
 

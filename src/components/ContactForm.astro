@@ -2,41 +2,50 @@
 // Contact form. Class names mirror the old Elementor form on purpose: the GTM container
 // (form_view, form_start) listens to .elementor-form; generate_lead is pushed to the dataLayer on success (src/scripts/form.ts).
 import { turnstileSitekey } from '../data/site';
+import { langOf } from '../i18n';
 interface Props { services: string[]; name?: string; button?: string; page?: string }
 const { services, name = 'Kontakt', button = 'Anfrage senden', page = '' } = Astro.props;
 const uid = Math.random().toString(36).slice(2, 8);
+const en = langOf(Astro.url.pathname) === 'en';
+const l = en
+  ? { company: 'Company', email: 'Email', optional: '(optional)', example: 'example.com', topic: 'What is it about?', message: 'Message',
+      placeholder: 'How can I help?', trust: 'No-obligation inquiry · reply within 1–2 business days',
+      note: 'Your details are only used to handle your inquiry. More in the', privacy: 'privacy policy', privacyHref: '/en-ca/privacy/' }
+  : { company: 'Firma', email: 'E-Mail', optional: '(optional)', example: 'beispiel.de', topic: "Worum geht's?", message: 'Nachricht',
+      placeholder: 'Wie kann ich dir helfen?', trust: 'Unverbindliche Anfrage · Antwort innerhalb von 1–2 Werktagen',
+      note: 'Mit dem Absenden werden deine Angaben zur Bearbeitung der Anfrage verwendet. Mehr dazu in der', privacy: 'Datenschutzerklärung', privacyHref: '/datenschutz/' };
 ---
 <div class="elementor-widget elementor-widget-form form-box">
   <form class="elementor-form" id={`form-${uid}`} name={name} method="post" action="/api/kontakt" data-sitekey={turnstileSitekey} novalidate>
     <input type="hidden" name="form_name" value={name} />
     <input type="hidden" name="page" value={page} />
-    <div class="hp" aria-hidden="true"><label>Firma <input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+    <div class="hp" aria-hidden="true"><label>{l.company} <input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
     <div class="field">
       <label for={`n-${uid}`}>Name <span class="req" aria-hidden="true">*</span></label>
       <input id={`n-${uid}`} type="text" name="name" autocomplete="name" required maxlength="200" aria-describedby={`n-${uid}-err`} />
       <p class="err" id={`n-${uid}-err`}></p>
     </div>
     <div class="field">
-      <label for={`e-${uid}`}>E-Mail <span class="req" aria-hidden="true">*</span></label>
+      <label for={`e-${uid}`}>{l.email} <span class="req" aria-hidden="true">*</span></label>
       <input id={`e-${uid}`} type="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" aria-describedby={`e-${uid}-err`} />
       <p class="err" id={`e-${uid}-err`}></p>
     </div>
     <div class="field">
-      <label for={`w-${uid}`}>Website <span class="opt">(optional)</span></label>
-      <input id={`w-${uid}`} type="text" name="website" autocomplete="url" inputmode="url" maxlength="300" placeholder="beispiel.de" />
+      <label for={`w-${uid}`}>Website <span class="opt">{l.optional}</span></label>
+      <input id={`w-${uid}`} type="text" name="website" autocomplete="url" inputmode="url" maxlength="300" placeholder={l.example} />
     </div>
     <fieldset>
-      <legend>Worum geht's?</legend>
+      <legend>{l.topic}</legend>
       {services.map((s) => <label class="cb"><input type="checkbox" name="services" value={s} /> {s}</label>)}
     </fieldset>
     <div class="field">
-      <label for={`m-${uid}`}>Nachricht</label>
-      <textarea id={`m-${uid}`} name="message" rows="4" placeholder="Wie kann ich dir helfen?" maxlength="5000"></textarea>
+      <label for={`m-${uid}`}>{l.message}</label>
+      <textarea id={`m-${uid}`} name="message" rows="4" placeholder={l.placeholder} maxlength="5000"></textarea>
     </div>
     <div class="ts"></div>
     <button type="submit" class="btn white">{button}</button>
-    <p class="trust">Unverbindliche Anfrage · Antwort innerhalb von 1–2 Werktagen</p>
-    <p class="note">Mit dem Absenden werden deine Angaben zur Bearbeitung der Anfrage verwendet. Mehr dazu in der <a href="/datenschutz/">Datenschutzerklärung</a>.</p>
+    <p class="trust">{l.trust}</p>
+    <p class="note">{l.note} <a href={l.privacyHref}>{l.privacy}</a>.</p>
     <div class="msg" role="status" aria-live="polite"></div>
   </form>
 </div>
