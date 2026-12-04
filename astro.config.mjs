@@ -10,7 +10,11 @@ const contentFile = (pathname) => {
   if (['kontakt', 'impressum', 'datenschutz'].includes(p)) return `src/pages/${p}.astro`;
   return `src/data/pages/${p.replace(/\//g, '__')}.json`;
 };
+const git = (cmd) => { try { return execSync(`git ${cmd}`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim(); } catch { return ''; } };
+// Cloudflare builds from a shallow clone: there every file's "last commit" is simply the newest one.
+const fullHistory = git('rev-parse --is-shallow-repository') === 'false';
 const lastmod = (pathname) => {
+  if (!fullHistory) return undefined;
   try {
     return execSync(`git log -1 --format=%cI -- ${contentFile(pathname)}`, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim() || undefined;
   } catch { return undefined; }
