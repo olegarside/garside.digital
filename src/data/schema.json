@@ -57,7 +57,7 @@
      "Server-Side Tagging",
      "Consent Mode",
      "Piwik PRO",
-     "Looker Studio"
+     "Data Studio"
     ],
     "sameAs": [
      "https://www.linkedin.com/in/ole-garside-87650976",
@@ -372,7 +372,7 @@
       "@id": "https://garside.digital/seminare/google-analytics-schulungen/#service",
       "name": "Google Analytics Schulung",
       "serviceType": "Schulung",
-      "description": "Google-Analytics-Schulungen zu GA4, Tag Manager und Looker Studio: Daten richtig lesen, Tracking selbst prüfen und Berichte bauen, die Entscheidungen stützen.",
+      "description": "Google-Analytics-Schulungen zu GA4, Tag Manager und Data Studio: Daten richtig lesen, Tracking selbst prüfen und Berichte bauen, die Entscheidungen stützen.",
       "url": "https://garside.digital/seminare/google-analytics-schulungen/",
       "provider": {
        "@id": "https://garside.digital/#organization"
@@ -1154,7 +1154,7 @@
       "@id": "https://garside.digital/web-analytics-beratung/#service",
       "name": "Google Analytics & Web Analytics Beratung",
       "serviceType": "Web-Analytics-Beratung",
-      "description": "Einrichtung, Prüfung und Auswertung von Google Analytics 4, Google Tag Manager, Server-Side Tagging und Consent Mode, mit Dashboards in Looker Studio. Für verlässliche Daten und DSGVO-konformes Tracking.",
+      "description": "Einrichtung, Prüfung und Auswertung von Google Analytics 4, Google Tag Manager, Server-Side Tagging und Consent Mode, mit Dashboards in Data Studio. Für verlässliche Daten und DSGVO-konformes Tracking.",
       "url": "https://garside.digital/web-analytics-beratung/",
       "provider": {
        "@id": "https://garside.digital/#organization"

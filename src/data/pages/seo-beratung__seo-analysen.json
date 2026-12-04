@@ -117,11 +117,15 @@
    },
    {
     "title": "Backlink- und Offpage-Analyse: Vertrauen sichtbar machen",
-    "html": "<p>Ein starkes Linkprofil signalisiert Autorität. Ich überprüfe Herkunft, Qualität und Themenrelevanz deiner Backlinks und identifiziere toxische oder schwache Verweise. Zusätzlich bewerte ich deine Domain-Autorität im Vergleich zum Wettbewerb.<br/>Ziel ist eine nachhaltige Offpage-Strategie mit Fokus auf Qualität und organischem Wachstum – im Einklang mit den <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"noopener\" target=\"_blank\">Google Spam Policies</a>.</p>"
+    "html": "<p>Ein starkes Linkprofil signalisiert Autorität. Ich überprüfe Herkunft, Qualität und Themenrelevanz deiner Backlinks und erkenne Risiken aus gekauften oder unnatürlichen Links. Zusätzlich bewerte ich deine Domain-Autorität im Vergleich zum Wettbewerb.<br/>Ziel ist eine nachhaltige Offpage-Strategie mit Fokus auf Qualität und organischem Wachstum – im Einklang mit den <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"noopener\" target=\"_blank\">Google Spam Policies</a>.</p>"
    },
    {
     "title": "Wettbewerbs- und Marktanalyse: Chancen erkennen",
     "html": "<p>Eine SEO Analyse endet nicht bei der eigenen Website. Ich vergleiche technische und inhaltliche Kennzahlen deiner Wettbewerber, um deren Stärken und Schwächen zu identifizieren. So entsteht ein realistisches Bild deines Marktumfelds und eine Strategie, die dich gezielt abhebt.<br/>Von Keyword-Gaps bis Linkprofil-Trends – diese Analysen zeigen, wo du deine Energie am effektivsten einsetzt.</p>"
+   },
+   {
+    "title": "KI-Sichtbarkeit: wirst du in KI-Antworten genannt?",
+    "html": "<p>Zur Analyse gehört heute auch der Blick über die klassischen Suchergebnisse hinaus: Taucht deine Website in Googles KI-Übersichten, im KI-Modus oder bei ChatGPT als Quelle auf? Blockieren deine robots.txt oder deine Firewall versehentlich KI-Crawler? Und wie viele Besucher:innen kommen schon über KI-Suchen zu dir? Daraus leite ich konkrete Maßnahmen ab, passend zu Googles <a href=\"https://developers.google.com/search/docs/appearance/ai-features?hl=de\" rel=\"noopener\" target=\"_blank\">Hinweisen zu KI-Funktionen</a> – statt teurer Tools, die „KI-Rankings“ versprechen.</p>"
    },
    {
     "title": "Reporting & Roadmap: klare To-dos statt Zahlenfriedhof",

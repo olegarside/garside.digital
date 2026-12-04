@@ -107,7 +107,7 @@
   "items": [
    {
     "title": "Content Marketing Analyse: wo du wirklich stehst",
-    "html": "<p>Bevor Content entsteht, analysiere ich bestehende Inhalte, Rankings und Nutzerverhalten. Welche Themen funktionieren? Wo gibt es Lücken oder Kannibalisierungen? Auf Basis von Tools wie Google Search Console und Analytics erkenne ich, welche Inhalte Sichtbarkeit bringen – und welche nur Platz belegen. Die Grundlage bildet Googles Ansatz <a href=\"https://developers.google.com/search/blog/2022/08/helpful-content-update\" rel=\"noopener\" target=\"_blank\">„Create helpful, reliable, people-first content“</a>. Ziel: Klarheit über den Status quo und eine datenbasierte Entscheidungsgrundlage für deine Content Strategie.</p>"
+    "html": "<p>Bevor Content entsteht, analysiere ich bestehende Inhalte, Rankings und Nutzerverhalten. Welche Themen funktionieren? Wo gibt es Lücken oder Kannibalisierungen? Auf Basis von Tools wie Google Search Console und Analytics erkenne ich, welche Inhalte Sichtbarkeit bringen – und welche nur Platz belegen. Die Grundlage bildet Googles Ansatz <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content?hl=de\" rel=\"noopener\" target=\"_blank\">„Create helpful, reliable, people-first content“</a>. Ziel: Klarheit über den Status quo und eine datenbasierte Entscheidungsgrundlage für deine Content Strategie.</p>"
    },
    {
     "title": "Themen- & Keywordstrategie: Content, der Suchintention trifft",
@@ -122,8 +122,12 @@
     "html": "<p>Texte sind das Herz jeder Content Strategie – aber nur, wenn sie suchintentionbasiert, klar strukturiert und lesbar sind. Ich entwickle SEO Texte mit Fokus auf Nutzer:innen, unterstützt durch semantische Analyse, Lesbarkeitsoptimierung und klare Content-Strukturen. Dabei berücksichtige ich die <a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\" rel=\"noopener\" target=\"_blank\">Richtlinien zu „Helpful Content“ und nutzerzentrierter Sprache</a>. Ziel: Inhalte, die informieren, überzeugen und ranken.</p>"
    },
    {
+    "title": "Content für Menschen – und für KI-Antworten",
+    "html": "<p>Gute Inhalte werden heute nicht nur gelesen, sondern auch von KI-Suchen zusammengefasst und zitiert. Ich achte darauf, dass deine Texte klare Antworten auf echte Fragen geben, eigene Erfahrungen und Daten zeigen und sauber gegliedert sind. Massenhaft generierte KI-Texte ohne Mehrwert helfen dir dabei wenig: Google bewertet <a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?hl=de\" rel=\"noopener\" target=\"_blank\">KI-generierte Inhalte</a> nach demselben Maßstab wie alle anderen – sind sie hilfreich oder nicht?</p>"
+   },
+   {
     "title": "Erfolgsmessung & Content Performance Analyse",
-    "html": "<p>Nach der Veröffentlichung endet die Arbeit nicht. Ich messe, wie Inhalte performen – über Klicks, Verweildauer, Rankings und Conversions. Auf Basis von Google Analytics 4 und Looker Studio entstehen übersichtliche Reports, die zeigen, welche Themen funktionieren und welche optimiert werden sollten. So wird Content Marketing zu einem lernenden System – messbar, nachvollziehbar und kontinuierlich besser.</p>"
+    "html": "<p>Nach der Veröffentlichung endet die Arbeit nicht. Ich messe, wie Inhalte performen – über Klicks, Verweildauer, Rankings und Conversions. Auf Basis von Google Analytics 4 und Data Studio entstehen übersichtliche Reports, die zeigen, welche Themen funktionieren und welche optimiert werden sollten. So wird Content Marketing zu einem lernenden System – messbar, nachvollziehbar und kontinuierlich besser.</p>"
    }
   ],
   "cta": "Content Strategie starten",

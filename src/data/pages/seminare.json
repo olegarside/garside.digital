@@ -130,7 +130,7 @@
    },
    {
     "title": "Dashboards & Datenanalyse",
-    "html": "<p>Zum Abschluss des Seminars geht es darum, Daten verständlich zu machen: Wir erstellen Dashboards in Looker Studio, nutzen explorative Analysen in GA4 und werfen einen Blick auf Machine-Learning-basierte Insights. Ziel ist es, Daten nicht nur zu sammeln, sondern sie in konkrete Handlungsempfehlungen zu übersetzen. Hilfreich sind hier die <a href=\"https://cloud.google.com/looker/docs/studio?hl=de\" rel=\"noopener\" target=\"_blank\">Looker Studio Dokumentation</a> sowie die <a href=\"https://support.google.com/analytics#topic=14090456\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 Hilfe</a>.</p>"
+    "html": "<p>Zum Abschluss des Seminars geht es darum, Daten verständlich zu machen: Wir erstellen Dashboards in Data Studio, nutzen explorative Analysen in GA4 und werfen einen Blick auf Machine-Learning-basierte Insights. Ziel ist es, Daten nicht nur zu sammeln, sondern sie in konkrete Handlungsempfehlungen zu übersetzen. Hilfreich sind hier die <a href=\"https://docs.cloud.google.com/data-studio/welcome?hl=de\" rel=\"noopener\" target=\"_blank\">Data Studio Dokumentation</a> sowie die <a href=\"https://support.google.com/analytics#topic=14090456\" rel=\"noopener\" target=\"_blank\">Google Analytics 4 Hilfe</a>.</p>"
    }
   ],
   "cta": "Jetzt Seminar anfragen!",

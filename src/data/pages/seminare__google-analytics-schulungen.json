@@ -66,7 +66,7 @@
    },
    {
     "title": "Reporting & Dashboards",
-    "text": "Erstelle klare Reports und Looker-Studio-Dashboards, die dein Team versteht – ohne Zahlenchaos",
+    "text": "Erstelle klare Reports und Data-Studio-Dashboards, die dein Team versteht – ohne Zahlenchaos",
     "href": null,
     "icon": "/img/2025/07/analytics-seo-and-web-svgrepo-com.svg",
     "button": "Angebot anfragen",
@@ -118,15 +118,19 @@
    },
    {
     "title": "Datenschutz & Consent Management",
-    "html": "<p>Webanalyse endet nicht beim technischen Setup – sie muss auch datenschutzkonform umgesetzt sein. Ich erkläre, wie du den <a href=\"https://support.google.com/google-ads/answer/10000067\" rel=\"noopener\" target=\"_blank\">Consent-Modus v2</a> in GA4 implementierst, IP-Anonymisierung aktivierst und Tags nur dann auslöst, wenn Nutzer:innen zugestimmt haben. Außerdem gehen wir auf den Umgang mit Consent-Bannern, Tag Manager Triggern und DataLayer-Ereignissen ein. Ziel ist, dass du rechtssicher misst und deine Nutzer:innen transparent informierst.</p>"
+    "html": "<p>Webanalyse endet nicht beim technischen Setup – sie muss auch datenschutzkonform umgesetzt sein. Ich erkläre, wie du den <a href=\"https://support.google.com/google-ads/answer/10000067\" rel=\"noopener\" target=\"_blank\">Consent-Modus v2</a> in GA4 implementierst, Datenerhebung und Aufbewahrung sauber einstellst und Tags nur dann auslöst, wenn Nutzer:innen zugestimmt haben. Außerdem gehen wir auf den Umgang mit Consent-Bannern, Tag Manager Triggern und DataLayer-Ereignissen ein. Ziel ist, dass du rechtssicher misst und deine Nutzer:innen transparent informierst.</p>"
    },
    {
     "title": "Analyse & Berichte in GA4",
     "html": "<p>Hier lernst du, wie du Daten in Google Analytics 4 wirklich liest und interpretierst. Wir bauen gemeinsam Standardberichte um, erstellen Explorative Analysen (z. B. Funnel, Pfade oder Segmentvergleiche) und erkennen, welche Kennzahlen für deine Ziele relevant sind. Du lernst, wie du Nutzergruppen vergleichst, Trends erkennst und aus den Daten konkrete Handlungsempfehlungen ableitest. Nach diesem Modul weißt du, welche Berichte für Management, Marketing oder Redaktion wirklich wichtig sind – und wie du sie anpasst.</p>"
    },
    {
-    "title": "Dashboards & Visualisierung mit Looker Studio",
-    "html": "<p>Im letzten Modul geht es um das Zusammenspiel von GA4 und <a href=\"https://cloud.google.com/looker/docs/studio\" rel=\"noopener\" target=\"_blank\">Looker Studio</a>. Wir verbinden dein Analytics-Konto, erstellen übersichtliche Dashboards und gestalten Reports, die auch ohne Fachwissen verständlich sind. Ich zeige dir, wie du Filter, Zeitvergleiche und benutzerdefinierte KPIs integrierst, damit du oder dein Team regelmäßig fundierte Entscheidungen treffen können. Durch praxisnahe Beispiele siehst du, wie aus Daten klare Insights werden.</p>"
+    "title": "Dashboards & Visualisierung mit Data Studio",
+    "html": "<p>Im letzten Modul geht es um das Zusammenspiel von GA4 und <a href=\"https://docs.cloud.google.com/data-studio/welcome?hl=de\" rel=\"noopener\" target=\"_blank\">Data Studio</a>. Wir verbinden dein Analytics-Konto, erstellen übersichtliche Dashboards und gestalten Reports, die auch ohne Fachwissen verständlich sind. Ich zeige dir, wie du Filter, Zeitvergleiche und benutzerdefinierte KPIs integrierst, damit du oder dein Team regelmäßig fundierte Entscheidungen treffen können. Durch praxisnahe Beispiele siehst du, wie aus Daten klare Insights werden.</p>"
+   },
+   {
+    "title": "Ausblick: Server-Side Tagging & KI-Traffic",
+    "html": "<p>Zum Schluss ein Blick nach vorn: Was bringt Server-Side Tagging mit dem serverseitigen Tag Manager, und ab wann lohnt es sich für dich? Außerdem richten wir eine eigene Kanalgruppe ein, damit du Besuche aus ChatGPT, Perplexity und Co. getrennt vom normalen Verweis-Traffic siehst.</p>"
    }
   ],
   "cta": "Jetzt Google Analytics Seminar anfragen!",
@@ -181,7 +185,7 @@
     "features": [
      "Ganztägiges Seminar (7–8 Stunden)",
      "Individuelle Agenda & Praxisbeispiele",
-     "Interaktive Übungen mit Looker Studio & Tag Manager",
+     "Interaktive Übungen mit Data Studio & Tag Manager",
      "Mehrtagesschulungen auf Anfrage verfügbar"
     ],
     "prefix": "ab",
@@ -193,7 +197,7 @@
  "contact": {
   "eyebrow": "Bereit, Google Analytics wirklich zu verstehen?",
   "heading": "Unkompliziert, persönlich, ehrlich – ich freue mich auf deine Anfrage",
-  "html": "<p>Du möchtest lernen, wie du Google Analytics richtig einsetzt oder suchst ein Seminar für dein Team?</p><p>Ob Grundlagen, GA4-Einrichtung oder Reporting mit Looker Studio – ich gestalte die Schulung individuell nach deinen Zielen. Wenn du stattdessen Unterstützung bei <a href=\"/seo-beratung/\">SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics Beratung</a> brauchst, helfe ich dir natürlich auch dort weiter.</p>",
+  "html": "<p>Du möchtest lernen, wie du Google Analytics richtig einsetzt oder suchst ein Seminar für dein Team?</p><p>Ob Grundlagen, GA4-Einrichtung oder Reporting mit Data Studio – ich gestalte die Schulung individuell nach deinen Zielen. Wenn du stattdessen Unterstützung bei <a href=\"/seo-beratung/\">SEO</a> oder <a href=\"/web-analytics-beratung/\">Google Analytics Beratung</a> brauchst, helfe ich dir natürlich auch dort weiter.</p>",
   "about": "<p>Ich bin Ole, Freelancer mit über 15 Jahren Erfahrung in Web Analytics und SEO. Meine Schulungen und Beratungen sind praxisnah, klar strukturiert und ohne unnötiges Marketing-Gerede. Du bekommst genau die Unterstützung, die du brauchst – egal ob für dein Team, ein spezielles Projekt oder zur langfristigen Optimierung deiner Datenstrategie.</p>",
   "services": [
    "SEO Schulung",
