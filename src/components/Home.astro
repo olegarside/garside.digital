@@ -24,7 +24,7 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   <section class="home-hero">
     <Anim name="hero-scene" ratio="1920 / 1080" class="scene" eager themed />
     <div class="head">
-      <h1><span class="eyebrow">{c.hero.eyebrow}<span class="sr-only">:</span></span> {c.hero.before} <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(c.hero.words)}>{c.hero.words[1]}</span><span class="sizer" aria-hidden="true" data-text={longest}></span></span></h1>
+      <h1>{c.hero.before} <span class="typed-wrap"><span class="typed" data-words={JSON.stringify(c.hero.words)}>{c.hero.words[1]}</span><span class="sizer" aria-hidden="true" data-text={longest}></span></span></h1>
     </div>
     <div class="rocket-wrap" data-mouse-track="0.3"><img class="rocket" src="/img/2025/07/rocket-website-performance.svg" alt="" width="73" height="181" /></div>
   </section>
@@ -178,7 +178,6 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
   .home-hero .head { padding-left: 25%; }
   .home-hero h1 { color: var(--white); font-size: var(--fs-display); line-height: 1.5; margin-bottom: 100px; }
   .home-hero h1 .typed { color: var(--pink); }
-  .home-hero h1 .eyebrow { color: var(--pink); }
   /* Follows the mouse like Elementor's "Mouse Track" effect (src/scripts/site.ts sets --mx/--my). */
   .rocket-wrap { align-self: center; transform: translate(var(--mx, 0px), var(--my, 0px)); transition: transform .4s ease-out; }
   .rocket { display: block; width: auto; animation: rocket-in .8s .6s both cubic-bezier(.2,.7,.3,1), rocket-float 4s 1.4s ease-in-out infinite; }
@@ -215,7 +214,6 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
     .rocket { height: 140px; }
     .home-hero .head { padding: 0 var(--gutter); margin: var(--space-6) 0 0; }
     .home-hero h1 { color: var(--text); font-size: var(--fs-h2); line-height: 1.3; }
-    .home-hero h1 .eyebrow { color: var(--pink-text); }
     /* Centred under the rocket. The hidden sizer reserves the longest word, so the line never jumps while typing. */
     .home-hero .head { text-align: center; }
   }
