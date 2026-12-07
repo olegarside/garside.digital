@@ -18,17 +18,27 @@ interface Props {
   title: string;
   description: string;
   ogType?: string;
+  /** Social preview image (1200×630, path under public/). Default: the branded image of the page's language. */
+  ogImage?: { src: string; alt: string };
   /** Path of a preload-worthy hero image (LCP). */
   preload?: string;
   /** Extra JSON-LD nodes for this page (e.g. FAQPage), added after the ones from schema.json. */
   schema?: object[];
 }
-const { title, description, ogType = 'website', preload, schema: extraSchema = [] } = Astro.props;
+const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [] } = Astro.props;
 const path = Astro.url.pathname;
 const lang = langOf(path);
 const alternates = hreflang(path);
 const canonical = new URL(path, Astro.site).href;
-const ogImage = new URL('/img/og-image.jpg', Astro.site).href;
+// Social previews (Open Graph, X/Twitter, LinkedIn, Slack …). Images are rendered by scripts/og-image.mjs.
+const ogDefault = {
+  de: { src: '/img/og/garside-digital-de.jpg', alt: 'Ole Garside, Web Analytics & SEO Freelancer: Saubere Daten, klare Entscheidungen.' },
+  en: { src: '/img/og/garside-digital-en.jpg', alt: 'Ole Garside, freelance web analytics & SEO consultant: Clean data, clear decisions.' },
+};
+const og = ogImageProp ?? ogDefault[lang];
+const ogImage = new URL(og.src, Astro.site).href;
+// og:locale:alternate only where the page really exists in the other language (same rule as hreflang).
+const ogLocaleAlt = alternates.length ? ogLocale[lang === 'de' ? 'en' : 'de'] : null;
 // dateModified of the page's WebPage node = last Git change of its content (see src/lib/lastmod.mjs).
 const modified = lastmod(path);
 const pageSchema = ((schemaData.pages as Record<string, any[]>)[path] ?? []).map((block) => {
@@ -73,18 +83,22 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     {preload && <link rel="preload" href={preload} as="image" fetchpriority="high" />}
 
     <meta property="og:locale" content={ogLocale[lang]} />
+    {ogLocaleAlt && <meta property="og:locale:alternate" content={ogLocaleAlt} />}
     <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content="Garside.digital" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="Garside.digital" />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={lang === 'en' ? 'Ole Garside – freelance web analytics & SEO consultant' : 'Ole Garside – Web Analytics & SEO Freelancer'} />
+    <meta property="og:image:alt" content={og.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={og.alt} />
 
     <script type="application/ld+json" set:html={JSON.stringify(schema.length === 1 ? schema[0] : schema)} />
 
