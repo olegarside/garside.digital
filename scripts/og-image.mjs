@@ -36,7 +36,7 @@ const page = (v) => `<!doctype html><html><head><style>
 @font-face { font-family: Manrope; src: url(${manrope}) format('woff2'); font-weight: 200 800; }
 * { margin: 0; box-sizing: border-box; }
 body { width: 1200px; height: 630px; overflow: hidden; font-family: Manrope, sans-serif; color: #fff;
-  background: linear-gradient(120deg, #0b0090 0%, #492978 55%, #c218fa 100%); position: relative; }
+  background: linear-gradient(120deg, #190f4d 0%, #492978 55%, #c218fa 100%); position: relative; }
 .photo { position: absolute; right: 0; top: 0; width: 470px; height: 630px; object-fit: cover; object-position: 52% 30%;
   -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 90px); mask-image: linear-gradient(90deg, transparent 0, #000 90px); }
 .glow { position: absolute; left: -160px; bottom: -220px; width: 560px; height: 560px; border-radius: 50%;
