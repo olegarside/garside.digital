@@ -18,6 +18,15 @@
 /wp-content/uploads/data-analytics-seminar.json /lottie/data-analytics-seminar.json 301
 /wp-content/uploads/2024/01/ole-gitzbrecht-logo_blue.svg /favicon.svg 301
 
+# E-Mail-Signatur: alte WordPress-Bild-URLs aus bereits verschickten Mails.
+/wp-content/uploads/ole-garside_logo-128px.png /img/signatur/ole-garside_logo-128px.png 301
+/wp-content/uploads/ole-gitzbrecht_logo-128px.png /img/signatur/ole-garside_logo-128px.png 301
+/wp-content/uploads/xing-square-brands.png /img/signatur/xing-square-brands.png 301
+/wp-content/uploads/linkedin-brands.png /img/signatur/linkedin-brands.png 301
+/wp-content/uploads/envelope-solid.png /img/signatur/envelope-solid.png 301
+/wp-content/uploads/link-solid.png /img/signatur/link-solid.png 301
+/wp-content/uploads/map-marker-solid.png /img/signatur/map-marker-solid.png 301
+
 # Old WordPress pages (former .htaccess 301 rules), each with and without trailing slash.
 /en/technical-seo/ /seo-beratung/seo-analysen/ 301
 /en/technical-seo /seo-beratung/seo-analysen/ 301
