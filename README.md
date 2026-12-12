@@ -2,9 +2,10 @@
 
 Website of **Garside.digital** – Ole Garside, freelance consultant for Web Analytics, Tracking and SEO.
 
-This repository is the static rebuild of the former WordPress/Elementor site: same URLs, same content, same design,
-same tracking, but without a CMS, plugins or database. Built with [Astro](https://astro.build), served by a
-Cloudflare Worker with static assets.
+This repository is the static rebuild of the former WordPress/Elementor site, live since December 2026. The URLs
+stayed the same, so the move kept the rankings; content, design and tracking have been reworked since. No CMS, no
+plugins, no database. Built with [Astro](https://astro.build), served by a Cloudflare Worker with static assets.
+German pages for clients in Germany, Austria and Switzerland, plus a smaller English site for Canada under `/en-ca/`.
 
 | | WordPress (Dec 2026) | This build |
 |---|---|---|
@@ -14,28 +15,36 @@ Cloudflare Worker with static assets.
 | Hosting | Managed WordPress + Cloudflare cache | Cloudflare Workers (static assets) |
 | Plugins to maintain | 10+ | 0 |
 
-_Measured locally with Lighthouse 12 (mobile emulation), tracking enabled._
+_Measured with Lighthouse 12 (mobile emulation), tracking enabled; last check against the live site in December 2026._
 
 ## How it works
 
 ```
 src/
-  data/pages/*.json   content of the 9 service pages (SEO, Web Analytics, Seminare + sub pages)
+  data/pages/*.json   content of the service pages: 9 German (SEO, Web Analytics, Seminare + sub pages) and
+                      3 English ones (file name = URL path, "/" written as "__", e.g. en-ca__seo-audits.json)
   data/schema.json    Schema.org JSON-LD (Organization + Person on every page, Service/WebPage per page)
+  data/consent.ts     consent categories, services and texts (banner, settings dialog, list on /datenschutz/)
   data/legal.json     Impressum and Datenschutzerklärung (HTML)
   data/shared.json    industries carousel and client testimonials
   data/site.ts        navigation, contact data, tracking IDs, noindex switch
-  layouts/            Base (head, consent, GTM) and the shared ServicePage template
-  components/         one component per section type (hero, cards, accordion, pricing, contact form, …)
-  pages/              home, kontakt, impressum, datenschutz, 404 and the [...slug] route for service pages
-  scripts/            typing headline, scroll-reveal fallback, carousels, contact form
-worker/index.ts       Cloudflare Worker: only handles POST /api/kontakt, everything else is static
-scripts/headers.mjs   writes dist/_headers (security headers, caching, X-Robots-Tag on staging)
-public/_redirects     old WordPress URLs (feeds, wp-login, upload files used in structured data)
+  i18n.ts             German/English page pairs (hreflang), UI strings
+  layouts/            Base (head, consent, GTM, OpenGraph) and the shared ServicePage template
+  components/         one component per section type (hero, cards, accordion, FAQ, pricing, contact form, …)
+  pages/              home, kontakt, impressum, datenschutz, 404, the [...slug] route for service pages,
+                      en-ca/ (English home, contact, privacy, legal notice), llms.txt and robots.txt
+  lib/                image helpers, lastmod.mjs (page dates from Git)
+  scripts/            consent, typing headline, scroll-reveal fallback, carousels, contact form
+worker/index.ts       Cloudflare Worker: POST /api/kontakt, Markdown for agents, 301 to the trailing-slash URL
+scripts/headers.mjs   writes dist/_headers (security headers, caching, X-Robots-Tag on noindex builds)
+scripts/markdown.mjs  writes a Markdown copy of every page (dist/**/index.md) after the build
+scripts/og-image.mjs  renders the OpenGraph preview images (public/img/og/)
+design/lottie/        Lottie sources of the animations (converted to SVG, see below)
+public/_redirects     old WordPress URLs (feeds, wp-login, old pages, upload files used in structured data and mails)
 ```
 
-- **Content** was migrated from the live WordPress pages (rendered HTML), so text, headings and meta titles match
-  1:1. The URLs (with trailing slash) are identical, which allows a move without losing rankings.
+- **Content** was first migrated 1:1 from the rendered WordPress pages and has been revised since. The URLs (with
+  trailing slash) are identical to the old site, which allowed the move without losing rankings.
 - **Images** from `/wp-content/uploads/` live in `src/assets/img/` with the same year/month path and are converted
   to AVIF/WebP with responsive `srcset` at build time. Decorative SVGs and the animations are served from `public/`.
 - **Animations**: the old Lottie illustrations are converted once into plain SVGs with native SMIL animation
@@ -98,19 +107,28 @@ Turnstile is loaded only when someone starts using the form. Mail goes out throu
 
 Secrets are never stored in this repository: `npx wrangler secret put TURNSTILE_SECRET` (and `RESEND_API_KEY`).
 
-## Staging vs. production
+## Indexing switch
 
-`PUBLIC_NOINDEX` (default `true`) controls indexing:
+`PUBLIC_NOINDEX` (default `true`, so a forgotten variable never gets a test build indexed) controls indexing.
+Production is built with `PUBLIC_NOINDEX=false`.
 
-- `true` (staging): `<meta name="robots" content="noindex, nofollow">`, `X-Robots-Tag: noindex, nofollow` on every
-  response and `robots.txt` with `Disallow: /`.
-- `false` (production): indexable, `robots.txt` allows crawling and links the sitemap.
+- `true` (test builds): `<meta name="robots" content="noindex, nofollow">`, `X-Robots-Tag: noindex, nofollow` on
+  every response and `robots.txt` with `Disallow: /`.
+- `false` (production): indexable, `robots.txt` allows crawling (with Cloudflare's `Content-Signal` line) and links
+  the sitemap.
 
 SEO and GEO (answer engines) come from one source, `src/data/schema.json`:
 - JSON-LD on every page (Organization, Person, WebSite globally; Service, WebPage, BreadcrumbList per page).
 - `/llms.txt` (`src/pages/llms.txt.ts`) lists the services with descriptions and prices from the same Service nodes.
+- **Markdown for agents**: every page also exists as Markdown (`scripts/markdown.mjs`, built from the finished HTML).
+  The Worker returns it for `Accept: text/markdown` on the normal URL; `/<path>/index.md` works too. The `.md`
+  copies are `noindex`, the HTML stays the page that ranks.
 - "Passende Leistungen" (`src/components/Related.astro`) links each service page to its parent, siblings or sub pages.
-- Sitemap `<lastmod>` is the last Git commit of the page's content file (`astro.config.mjs`), not the build time; it is left out when the build runs on a shallow clone (Cloudflare Workers Builds default).
+- FAQ blocks (`faq` field in a page's JSON) render as an accordion plus `FAQPage` JSON-LD.
+- Sitemap `<lastmod>`, JSON-LD `dateModified` and the visible "Stand" line come from the last Git commit of the
+  page's content file (`src/lib/lastmod.mjs`), not the build time. Cloudflare clones shallow, so the build fetches
+  the full history first; if that fails, the dates are left out rather than guessed.
+- German and English pages that belong together link each other via `hreflang` (head and sitemap), see `src/i18n.ts`.
 - Typing headlines keep their reserved width in CSS (`data-text`), so the H1 text stays clean.
 
 Canonical URLs always point to `https://garside.digital/`.
@@ -128,15 +146,13 @@ npm run preview    # build + wrangler dev: static files, headers, redirects and 
 1. Cloudflare dashboard → Workers & Pages → Create → Import a repository → `olegarside/garside.digital`.
 2. Project name `garside-digital` (must match `name` in `wrangler.jsonc`).
 3. Build command `npm run build`, deploy command `npx wrangler deploy`.
-4. Build variables: `NODE_VERSION=22`, `PUBLIC_NOINDEX=true` for staging.
-5. Worker → Settings → Domains & Routes → add `staging.garside.digital` as Custom Domain.
-6. Secrets: `TURNSTILE_SECRET` (and `RESEND_API_KEY` if Resend is used).
+4. Build variables: `NODE_VERSION=22`, `PUBLIC_NOINDEX=false` for production.
+5. Worker → Settings → Domains & Routes → `garside.digital` as Custom Domain; `www` redirects to the apex.
+6. Secrets (type "Secret", runtime, not build variables): `TURNSTILE_SECRET` and `RESEND_API_KEY`.
 
-Every push to `main` deploys; other branches get preview URLs.
+Every push to `main` deploys to production. Pull requests get a Worker Preview URL; previews inherit no
+secrets, so the contact form there answers `502 not_configured` (see the `previews` block in `wrangler.jsonc`).
 
-## Go-live checklist (later)
-
-- Set `PUBLIC_NOINDEX=false`, add `garside.digital` + `www.garside.digital` as custom domains, redirect www → apex.
-- Turn off the Cloudflare Google Tag Gateway for the zone if it would inject a second GTM snippet.
-- Update the privacy policy (hosting is now Cloudflare instead of Raidboxes; Optimole and WordPress are gone).
-- Search Console: submit `https://garside.digital/sitemap-index.xml`, watch coverage for a few weeks.
+Lessons from the move (December 2026): turn off the Cloudflare Google Tag Gateway for the zone (it injects a second
+GTM snippet), remove old zone rules from the WordPress days (a Transform Rule with the old CSP overrode the
+Worker's headers), and submit the new sitemap in Search Console.
