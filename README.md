@@ -17,6 +17,29 @@ German pages for clients in Germany, Austria and Switzerland, plus a smaller Eng
 
 _Measured with Lighthouse 12 (mobile emulation), tracking enabled; last check against the live site in December 2026._
 
+## How this site is maintained: an LLM as the CMS
+
+There is no admin panel. The hypothesis behind this repo: for a small business website, an LLM can replace the
+editing layer of a CMS, while Git, pull requests and a static build keep everything reviewable and fast.
+
+1. **Ask in plain language.** Ole describes a change in a chat with Claude (Anthropic), e.g. "swap the Ryte badge for
+   my new DataCamp certificate on the analytics pages" or "the CTA should jump to the contact form".
+2. **Claude edits the repo.** It changes the content files (`src/data/pages/*.json`, `src/pages/`), components or
+   styles, runs the build and checks the result in a headless browser (desktop, phone, light and dark mode).
+3. **Pull request.** Every change arrives as a PR with a short description and, for visual changes, screenshots.
+   Cloudflare builds a preview of the branch.
+4. **Review and merge.** Ole reads the diff and merges. A merge to `main` deploys to production within about a minute.
+
+The rules Claude works by (tone of voice, design tokens, tracking and consent constraints, what not to touch) are in
+[`CLAUDE.md`](CLAUDE.md). The [pull request history](https://github.com/olegarside/garside.digital/pulls?q=is%3Apr)
+shows every change from the WordPress migration (December 2026) onwards, including what was asked and what was
+checked.
+
+What works well: content and design changes that used to mean clicking through Elementor take one sentence; things
+that were "too much effort" before (own consent manager, server-side tagging, CSP, Markdown for agents) actually got
+done. What it is not: autopilot. Every change is reviewed by a human, and the setup assumes someone who can read a
+diff. For a marketing team without Git, a classic CMS is still the safer choice.
+
 ## How it works
 
 ```
