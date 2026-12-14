@@ -137,7 +137,8 @@ SEO and GEO (answer engines) come from one source, `src/data/schema.json`:
 - German and English pages that belong together link each other via `hreflang` (head and sitemap), see `src/i18n.ts`.
 - Typing headlines keep their reserved width in CSS (`data-text`), so the H1 text stays clean.
 
-Canonical URLs always point to `https://garside.digital/`.
+Canonical URLs always point to `https://garside.digital/`. Impressum, Datenschutz and their English versions are
+`noindex, follow` (prop `noindexPage` in `Base.astro`) and left out of the sitemap.
 
 ## Local development
 

@@ -24,8 +24,10 @@ interface Props {
   preload?: string;
   /** Extra JSON-LD nodes for this page (e.g. FAQPage), added after the ones from schema.json. */
   schema?: object[];
+  /** Keep this page out of search results (legal pages); links on it are still followed. */
+  noindexPage?: boolean;
 }
-const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [] } = Astro.props;
+const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [], noindexPage = false } = Astro.props;
 const path = Astro.url.pathname;
 const lang = langOf(path);
 const alternates = hreflang(path);
@@ -60,7 +62,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.path, Astro.site).href} />)}
-    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : noindexPage ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
     <meta name="theme-color" content="#0b0090" />
     <meta name="color-scheme" content="light dark" />
     <script is:inline>

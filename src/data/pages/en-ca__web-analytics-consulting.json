@@ -21,16 +21,19 @@
   "text": "<p>Get to know your visitors, fix broken tracking and get more out of your data, with hands-on analytics consulting that fits your project.</p>",
   "badges": [
    {
-    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
-    "alt": "Google Analytics Individual Qualification"
+    "src": "/img/badges/google-analytics-certification.svg",
+    "alt": "Google Analytics Certification",
+    "href": "https://skillshop.credential.net/8b62561a-dced-4505-97c1-1eaa2f4342b3#acc.UksZQw3c"
    },
    {
-    "src": "/img/2024/01/ryte-expert-badge-1.png",
-    "alt": "Ryte Expert Badge"
+    "src": "/img/badges/datacamp-data-engineer-associate.svg",
+    "alt": "DataCamp Data Engineer Associate",
+    "href": "https://www.datacamp.com/certificate/DEA0012848023658"
    },
    {
     "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
-    "alt": "ServiceQualität Deutschland"
+    "alt": "ServiceQualität Deutschland",
+    "href": "https://www.deutschertourismusverband.de/qualitaetssysteme/servicequalitaet-deutschland"
    }
   ],
   "cta": {

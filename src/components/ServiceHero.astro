@@ -17,7 +17,11 @@ const bg = await bgUrl('/img/2025/07/bg-1-min.png');
       </h1>
       <div class="text" set:html={hero.text} />
       <div class="badges">
-        {hero.badges.map((b: any, i: number) => <Img src={b.src} alt={b.alt} width={[217, 177, 44][i]} loading="eager" />)}
+        {/* Certificates link to their verification page where there is one (field "href" in the page JSON). */}
+        {hero.badges.map((b: any, i: number) => {
+          const img = <Img src={b.src} alt={b.alt} width={[217, 177, 44][i]} loading="eager" />;
+          return b.href ? <a href={b.href} target="_blank" rel="noopener">{img}</a> : img;
+        })}
       </div>
       <a class="btn elementor-button" href={hero.cta.href}>{hero.cta.text}</a>
     </div>

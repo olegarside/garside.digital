@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageTitle from '../components/PageTitle.astro';
 import legal from '../data/legal.json';
 ---
-<Base title="Impressum | Ole Garside" description="Impressum von Garside.digital – Web Analytics & SEO Beratung, Ole Garside.">
+<Base noindexPage title="Impressum | Ole Garside" description="Impressum von Garside.digital – Web Analytics & SEO Beratung, Ole Garside.">
   <PageTitle title="Impressum" />
   <section class="section"><div class="wrap prose narrow" set:html={legal.impressum} /></section>
 </Base>
