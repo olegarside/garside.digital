@@ -20,16 +20,19 @@
   "text": "<p>Hi! I help businesses get found online. No fluff, just experience and a plan that fits your business.</p>",
   "badges": [
    {
-    "src": "/img/2024/01/Google-Analytics-Individual-Qualification.png",
-    "alt": "Google Analytics Individual Qualification"
+    "src": "/img/badges/google-analytics-certification.svg",
+    "alt": "Google Analytics Certification",
+    "href": "https://skillshop.credential.net/8b62561a-dced-4505-97c1-1eaa2f4342b3#acc.UksZQw3c"
    },
    {
     "src": "/img/2024/01/ryte-expert-badge-1.png",
-    "alt": "Ryte Expert Badge"
+    "alt": "Ryte Expert Badge",
+    "href": "https://de.ryte.com/"
    },
    {
     "src": "/img/2024/01/ServiceQualitaet-Deutschland.jpg",
-    "alt": "ServiceQualität Deutschland"
+    "alt": "ServiceQualität Deutschland",
+    "href": "https://www.deutschertourismusverband.de/qualitaetssysteme/servicequalitaet-deutschland"
    }
   ],
   "cta": {

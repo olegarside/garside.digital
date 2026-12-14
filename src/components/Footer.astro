@@ -5,6 +5,8 @@ import { icons } from './Icons';
 import { footerServices, footerServicesEn, site } from '../data/site';
 import { homeOf, langOf, ui } from '../i18n';
 import { bgUrl } from '../lib/images';
+interface Props { hasContact?: boolean }
+const { hasContact = false } = Astro.props;
 const lang = langOf(Astro.url.pathname);
 const t = ui[lang];
 const services = lang === 'en' ? footerServicesEn : footerServices;
@@ -33,7 +35,7 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
       <div>
         <p class="fh">{t.footerContact}</p>
         <p><a class="mail" href={`mailto:${site.email}`} data-track="contact_click"><Fragment set:html={icons.envelope} />{site.email}</a></p>
-        <a href={en ? '/en-ca/contact/' : '/kontakt/'} class="btn elementor-button dark">{t.cta}</a>
+        <a href={hasContact ? '#kontakt' : en ? '/en-ca/contact/' : '/kontakt/'} class="btn elementor-button dark">{t.cta}</a>
       </div>
     </div>
     <div class="bottom">

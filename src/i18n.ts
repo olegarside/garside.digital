@@ -18,6 +18,7 @@ export const alternates: Record<string, string> = {
   '/seo-beratung/': '/en-ca/seo-consulting/',
   '/seo-beratung/seo-analysen/': '/en-ca/seo-audits/',
   '/kontakt/': '/en-ca/contact/',
+  '/ueber-mich/': '/en-ca/about/',
   '/datenschutz/': '/en-ca/privacy/',
   '/impressum/': '/en-ca/legal-notice/',
 };

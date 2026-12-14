@@ -1,0 +1,40 @@
+---
+import AboutPage from '../components/AboutPage.astro';
+
+const c = {
+  meta: {
+    title: 'Über mich: Ole Garside, Web Analytics & SEO | Ole Garside',
+    description: 'Moin, ich bin Ole: seit über 15 Jahren Web Analytics und SEO für den Mittelstand. Lange aus Hamburg, heute aus Vancouver, für Kund:innen in DACH.',
+  },
+  title: 'Über mich',
+  badge: 'über 15 Jahre<br />Erfahrung',
+  intro: {
+    eyebrow: 'Web Analytics & SEO seit über 15 Jahren',
+    heading: 'Moin, ich bin Ole',
+    html: '<p>Seit über 15 Jahren helfe ich Unternehmen dabei, ihre Website-Daten zu verstehen und in Google gefunden zu werden. Die meisten meiner Kund:innen kommen aus dem Mittelstand: Firmen mit einem kleinen Marketing-Team, das keine Zeit für Tracking-Baustellen hat, und Agenturen, die für Analytics und SEO eine verlässliche Verstärkung suchen.</p><p>15 Jahre lang habe ich von Hamburg aus gearbeitet, heute lebe ich in Vancouver. An meiner Arbeit hat das wenig geändert: Meine Kund:innen sitzen weiterhin vor allem in Deutschland, Österreich und der Schweiz, wir sprechen Deutsch, und Termine legen wir auf deinen Nachmittag, dann ist bei mir Morgen. Was du mir bis zum Feierabend schickst, kann ich bearbeiten, während du schläfst.</p><p>Mein Schwerpunkt ist <a href="/web-analytics-beratung/">Web Analytics mit Google Analytics 4, Google Tag Manager und Server-Side Tagging</a>, dazu kommt <a href="/seo-beratung/">SEO</a> vom technischen Audit bis zur Content-Strategie. Wissen gebe ich auch in <a href="/seminare/">Schulungen</a> weiter.</p>',
+  },
+  how: {
+    eyebrow: 'So arbeite ich',
+    heading: 'Was du von mir erwarten kannst',
+    points: [
+      { title: 'Direkt mit mir', text: 'Kein Agentur-Overhead, keine wechselnden Ansprechpartner:innen. Du sprichst mit der Person, die auch umsetzt.' },
+      { title: 'Erst messen, dann optimieren', text: 'Saubere Daten sind die Grundlage für jede Entscheidung. Deshalb schaue ich mir zuerst dein Tracking an, bevor wir über Maßnahmen reden.' },
+      { title: 'Umsetzen statt nur beraten', text: 'Ich liefere keine Foliensätze, die in der Schublade landen. Ich richte ein, prüfe nach und dokumentiere, was ich gemacht habe.' },
+      { title: 'Datenschutz von Anfang an', text: 'Consent Mode, eigener Tagging-Server und klare Einwilligungen gehören bei mir zum Setup, nicht zum Nachtrag.' },
+    ],
+  },
+  more: {
+    eyebrow: 'Werdegang und Links',
+    heading: 'Mehr über mich',
+    links: [
+      { href: 'https://olegarside.com/', label: 'olegarside.com', text: 'Lebenslauf, Stationen und Projekte' },
+      { href: 'https://www.linkedin.com/in/ole-garside-87650976/', label: 'LinkedIn', text: 'Berufliches Profil und Empfehlungen' },
+      { href: 'https://github.com/olegarside/garside.digital', label: 'GitHub', text: 'der Code dieser Website: statisch gebaut, gepflegt mit Claude statt mit einem CMS' },
+    ],
+    cta: 'Kostenlose Erstanalyse anfragen',
+    ctaHref: '/kontakt/',
+  },
+  reviews: { eyebrow: 'Rezensionen', heading: 'Zufriedene Kund:innen seit 2020' },
+};
+---
+<AboutPage c={c} />

@@ -37,7 +37,7 @@
     "alternateName": "Ole Gitzbrecht",
     "jobTitle": "Berater für Web Analytics und SEO",
     "description": "Ole Garside berät seit über 15 Jahren Unternehmen und Agenturen zu Web Analytics, Tracking und Suchmaschinenoptimierung.",
-    "url": "https://garside.digital/",
+    "url": "https://garside.digital/ueber-mich/",
     "image": "https://garside.digital/img/brand/ole-garside.jpg",
     "worksFor": {
      "@id": "https://garside.digital/#organization"
@@ -61,7 +61,9 @@
     ],
     "sameAs": [
      "https://www.linkedin.com/in/ole-garside-87650976",
-     "https://www.xing.com/profile/Ole_Garside"
+     "https://www.xing.com/profile/Ole_Garside",
+     "https://olegarside.com/",
+     "https://github.com/olegarside"
     ]
    },
    {
@@ -1830,6 +1832,104 @@
       },
       "breadcrumb": {
        "@id": "https://garside.digital/en-ca/legal-notice/#breadcrumb"
+      }
+     }
+    ]
+   }
+  ],
+  "/ueber-mich/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/ueber-mich/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/ueber-mich/",
+         "name": "Über mich"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "ProfilePage",
+      "@id": "https://garside.digital/ueber-mich/#webpage",
+      "url": "https://garside.digital/ueber-mich/",
+      "name": "Über mich: Ole Garside, Web Analytics & SEO | Ole Garside",
+      "datePublished": "2026-12-14T00:00:00+00:00",
+      "mainEntity": {
+       "@id": "https://garside.digital/#person"
+      },
+      "about": {
+       "@id": "https://garside.digital/#person"
+      },
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "inLanguage": "de",
+      "breadcrumb": {
+       "@id": "https://garside.digital/ueber-mich/#breadcrumb"
+      }
+     }
+    ]
+   }
+  ],
+  "/en-ca/about/": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://garside.digital/en-ca/about/#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "item": {
+         "@id": "https://garside.digital/en-ca/",
+         "name": "Home"
+        }
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "item": {
+         "@id": "https://garside.digital/en-ca/about/",
+         "name": "About"
+        }
+       }
+      ]
+     },
+     {
+      "@type": "ProfilePage",
+      "@id": "https://garside.digital/en-ca/about/#webpage",
+      "url": "https://garside.digital/en-ca/about/",
+      "name": "About Ole Garside: Web Analytics & SEO Consultant | Ole Garside",
+      "datePublished": "2026-12-14T00:00:00+00:00",
+      "mainEntity": {
+       "@id": "https://garside.digital/#person"
+      },
+      "about": {
+       "@id": "https://garside.digital/#person"
+      },
+      "isPartOf": {
+       "@id": "https://garside.digital/#website"
+      },
+      "inLanguage": "en-CA",
+      "breadcrumb": {
+       "@id": "https://garside.digital/en-ca/about/#breadcrumb"
       }
      }
     ]

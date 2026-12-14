@@ -31,12 +31,12 @@ src/
   i18n.ts             German/English page pairs (hreflang), UI strings
   layouts/            Base (head, consent, GTM, OpenGraph) and the shared ServicePage template
   components/         one component per section type (hero, cards, accordion, FAQ, pricing, contact form, …)
-  pages/              home, kontakt, impressum, datenschutz, 404, the [...slug] route for service pages,
-                      en-ca/ (English home, contact, privacy, legal notice), llms.txt and robots.txt
+  pages/              home, ueber-mich, kontakt, impressum, datenschutz, 404, the [...slug] route for service
+                      pages, en-ca/ (English home, about, contact, privacy, legal notice), llms.txt and robots.txt
   lib/                image helpers, lastmod.mjs (page dates from Git)
   scripts/            consent, typing headline, scroll-reveal fallback, carousels, contact form
 worker/index.ts       Cloudflare Worker: POST /api/kontakt, Markdown for agents, 301 to the trailing-slash URL
-scripts/headers.mjs   writes dist/_headers (security headers, caching, X-Robots-Tag on noindex builds)
+scripts/headers.mjs   writes dist/_headers (security headers incl. enforced CSP, caching, X-Robots-Tag on noindex builds)
 scripts/markdown.mjs  writes a Markdown copy of every page (dist/**/index.md) after the build
 scripts/og-image.mjs  renders the OpenGraph preview images (public/img/og/)
 design/lottie/        Lottie sources of the animations (converted to SVG, see below)
@@ -90,10 +90,16 @@ DSK-Orientierungshilfe Digitale Dienste (v1.2, 11/2024) and Google Consent Mode 
 - **Withdrawal**: footer link `#cookie-einstellungen` (also works as a deep link) opens the settings. Withdrawing
   deletes the `_ga*` cookies and reloads the page.
 - **Google Tag Manager** `GTM-KLC8S7HH`, loaded first-party from the server-side tagging endpoint
-  `https://data.garside.digital` (self-hosted sGTM). Google's CDN is used as fallback only after consent.
+  `https://data.garside.digital` (self-hosted sGTM), with no fallback to Google's CDN. GTM served first-party asks
+  `www.googletagmanager.com/gtm.js?…&gtg_health=1` on every page, before any consent; the enforced CSP
+  (`scripts/headers.mjs`) leaves that host out of `script-src` (except `/debug/` for preview mode) and blocks it.
   GTM runs in Basic Consent Mode: all Google tags require `analytics_storage`.
 - The class names GTM listens to are kept on purpose: `.elementor-button` (CTA clicks), `form.elementor-form` with
   `name="Kontakt"` (form_view, form_start) and `.elementor-message-success` after a successful submit (generate_lead).
+
+- **Cloudflare Web Analytics** (RUM) is switched on in the Cloudflare zone with "excluding visitor data in the EU"
+  (EEA, UK and Switzerland). Cloudflare injects its beacon only for visitors outside those countries; it sets no
+  cookies, so it needs no consent there. It is described in the privacy policy (DE and EN), not in the banner.
 
 `PUBLIC_GTM_ID=off` builds the site without GTM and without the consent banner.
 
@@ -131,7 +137,8 @@ SEO and GEO (answer engines) come from one source, `src/data/schema.json`:
 - German and English pages that belong together link each other via `hreflang` (head and sitemap), see `src/i18n.ts`.
 - Typing headlines keep their reserved width in CSS (`data-text`), so the H1 text stays clean.
 
-Canonical URLs always point to `https://garside.digital/`.
+Canonical URLs always point to `https://garside.digital/`. Impressum, Datenschutz and their English versions are
+`noindex, follow` (prop `noindexPage` in `Base.astro`) and left out of the sitemap.
 
 ## Local development
 

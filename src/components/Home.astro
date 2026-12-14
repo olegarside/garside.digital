@@ -18,7 +18,7 @@ const longest = [...c.hero.words].sort((a: string, b: string) => b.length - a.le
 const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 800);
 ---
-<Base title={c.meta.title} description={c.meta.description}>
+<Base title={c.meta.title} description={c.meta.description} hasContact>
   <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
        On desktops the hero is --hero-h tall (85% of the screen), the scene sits on its bottom edge. -->
   <section class="home-hero">
@@ -40,9 +40,9 @@ const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustra
         <SectionHead eyebrow={c.about.eyebrow} heading={c.about.heading} />
         <Fragment set:html={c.about.html} />
         <div class="badges">
-          <Img src="/img/2024/01/Google-Analytics-Individual-Qualification.png" alt="Google Analytics Individual Qualification" width={271} />
-          <a href="https://de.ryte.com/lp/expert/" target="_blank" rel="noopener"><Img src="/img/2024/01/ryte-expert-badge-1.png" alt="Ryte Expert Badge" width={221} /></a>
-          <a href="https://www.q-deutschland.de/" target="_blank" rel="noopener"><Img src="/img/2024/01/ServiceQualitaet-Deutschland.jpg" alt="ServiceQualität Deutschland" width={55} /></a>
+          <a href="https://skillshop.credential.net/8b62561a-dced-4505-97c1-1eaa2f4342b3#acc.UksZQw3c" target="_blank" rel="noopener"><Img src="/img/badges/google-analytics-certification.svg" alt="Google Analytics Certification" width={225} /></a>
+          <a href="https://de.ryte.com/" target="_blank" rel="noopener"><Img src="/img/2024/01/ryte-expert-badge-1.png" alt="Ryte Expert Badge" width={221} /></a>
+          <a href="https://www.deutschertourismusverband.de/qualitaetssysteme/servicequalitaet-deutschland" target="_blank" rel="noopener"><Img src="/img/2024/01/ServiceQualitaet-Deutschland.jpg" alt="ServiceQualität Deutschland" width={55} /></a>
         </div>
         <p><a class="btn elementor-button" href="#kontakt">{c.about.cta}</a></p>
       </div>

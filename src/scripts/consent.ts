@@ -9,7 +9,6 @@ type W = Window & {
   dataLayer: unknown[];
   gtag: (...args: unknown[]) => void;
   __gdConsent?: Decision | null;
-  __gdGtmFallback?: () => void;
 };
 const w = window as unknown as W;
 const html = document.documentElement;
@@ -45,7 +44,6 @@ function decide(statistics: boolean) {
 
   w.gtag('consent', 'update', { analytics_storage: statistics ? 'granted' : 'denied' });
   w.dataLayer.push({ event: 'consent_update', consent_analytics: statistics ? 'granted' : 'denied', consent_version: consentVersion });
-  if (statistics) w.__gdGtmFallback?.();
   sync();
 
   // Withdrawal: delete the cookies and reload, so tags that already ran on this page stop completely.

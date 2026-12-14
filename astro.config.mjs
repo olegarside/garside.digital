@@ -10,7 +10,8 @@ export default defineConfig({
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [sitemap({
-    filter: (page) => !/\/(404|danke)\/?$/.test(page),
+    // Error page and legal pages (noindex, see noindexPage in Base.astro) stay out of the sitemap.
+    filter: (page) => !/\/(404|danke|impressum|datenschutz|privacy|legal-notice)\/?$/.test(page),
     // Pages that exist in German and English (Canada) list each other, like the hreflang links in the <head>.
     serialize: (item) => {
       const path = new URL(item.url).pathname;

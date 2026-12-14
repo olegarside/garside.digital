@@ -24,8 +24,12 @@ interface Props {
   preload?: string;
   /** Extra JSON-LD nodes for this page (e.g. FAQPage), added after the ones from schema.json. */
   schema?: object[];
+  /** Keep this page out of search results (legal pages); links on it are still followed. */
+  noindexPage?: boolean;
+  /** The page has the contact form (section #kontakt): header and footer CTAs jump to it instead of /kontakt/. */
+  hasContact?: boolean;
 }
-const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [] } = Astro.props;
+const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [], noindexPage = false, hasContact = false } = Astro.props;
 const path = Astro.url.pathname;
 const lang = langOf(path);
 const alternates = hreflang(path);
@@ -60,7 +64,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.path, Astro.site).href} />)}
-    <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
+    <meta name="robots" content={noindex ? 'noindex, nofollow' : noindexPage ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
     <meta name="theme-color" content="#0b0090" />
     <meta name="color-scheme" content="light dark" />
     <script is:inline>
@@ -107,7 +111,9 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
         <link rel="preconnect" href={sgtmUrl} />
         {/* Consent Mode v2 + own consent manager. Runs before GTM: everything denied by default; a stored decision
             (no user ID, see src/data/consent.ts) is applied right away so returning visitors are measured from the
-            first hit. GTM is loaded from the own tagging server; Google's CDN is only used as a fallback after consent. */}
+            first hit. GTM is loaded from the own tagging server only. There is deliberately no fallback to Google's CDN:
+            the CSP (scripts/headers.mjs) blocks www.googletagmanager.com, which also stops GTM's own "gtg_health" check
+            that would otherwise contact Google before consent. If the tagging server is down, nothing is measured. */}
         <script is:inline define:vars={{ gtmId, gtmSrc, consentKey: consentStorageKey, consentVersion, consentMaxAgeDays }}>
           window.dataLayer = window.dataLayer || [];
           window.gtag = function(){ dataLayer.push(arguments); };
@@ -125,11 +131,7 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
             document.documentElement.setAttribute('data-consent', 'pending');
           }
           (function(w,d,s,l,i){w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
-          var f=d.getElementsByTagName(s)[0],j=d.createElement(s),done=false;j.async=true;j.src=gtmSrc;
-          // Tagging server down: load GTM from Google's CDN, but only once statistics consent exists (no Google contact before).
-          w.__gdGtmFallback=function(){if(done||!w.__gtmFailed||!(w.__gdConsent&&w.__gdConsent.statistics))return;done=true;
-            var k=d.createElement(s);k.async=true;k.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(k,f);};
-          j.onerror=function(){if(gtmSrc.indexOf('googletagmanager')<0){w.__gtmFailed=true;w.__gdGtmFallback();}};
+          var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src=gtmSrc;
           f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtmId);
         </script>
       </>
@@ -138,11 +140,11 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
   <body>
     <a class="skip" href="#main">{ui[lang].skip}</a>
     {trackingOn && <ConsentManager />}
-    <Header />
+    <Header hasContact={hasContact} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    <Footer hasContact={hasContact} />
     {path !== '/404/' && <LangHint />}
     <script>
       import '../scripts/site';
