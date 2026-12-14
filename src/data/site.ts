@@ -28,7 +28,6 @@ export const nav = [
   { href: '/web-analytics-beratung/', label: 'Web Analytics Beratung' },
   { href: '/seo-beratung/', label: 'SEO Beratung' },
   { href: '/seminare/', label: 'Seminare' },
-  { href: '/ueber-mich/', label: 'Über mich' },
 ];
 
 export const footerServices = [
@@ -45,7 +44,6 @@ export const navEn = [
   { href: '/en-ca/web-analytics-consulting/', label: 'Web Analytics' },
   { href: '/en-ca/seo-consulting/', label: 'SEO Consulting' },
   { href: '/en-ca/seo-audits/', label: 'SEO Audits' },
-  { href: '/en-ca/about/', label: 'About' },
 ];
 
 export const footerServicesEn = [

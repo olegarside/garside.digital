@@ -30,7 +30,7 @@ const { c } = Astro.props;
     <div class="wrap split intro">
       <div class="portrait">
         <p class="badge" set:html={c.badge} />
-        <Img src="/img/ole/ole-garside-portrait.jpg" alt="Ole Garside" width={420} class="photo" loading="eager" fetchpriority="high" quality={85} />
+        <Img src="/img/ole/ole-garside-about.jpg" alt="Ole Garside vor seiner Plattensammlung und Bildern an der Wand" width={420} class="photo" loading="eager" fetchpriority="high" quality={85} />
       </div>
       <div>
         <SectionHead eyebrow={c.intro.eyebrow} heading={c.intro.heading} />
@@ -73,8 +73,8 @@ const { c } = Astro.props;
 <style>
   .intro { grid-template-columns: 5fr 7fr; }
   .portrait { position: relative; max-width: 420px; }
-  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
-  .badge { position: absolute; left: 0; top: 6%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); }
+  .portrait :global(.photo) { border-radius: var(--radius); width: 100%; height: auto; box-shadow: var(--shadow); }
+  .badge { position: absolute; left: -6%; top: 4%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); }
   .points { --min: 240px; }
   .point { background: var(--surface); border-radius: var(--radius); padding: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); }
   .point h3 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
