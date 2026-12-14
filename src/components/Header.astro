@@ -4,6 +4,8 @@ import ThemeToggle from './ThemeToggle.astro';
 import { icons } from './Icons';
 import { nav, navEn, site } from '../data/site';
 import { counterpart, homeOf, langOf, ui } from '../i18n';
+interface Props { hasContact?: boolean }
+const { hasContact = false } = Astro.props;
 const path = Astro.url.pathname;
 const lang = langOf(path);
 const t = ui[lang];
@@ -29,7 +31,7 @@ const toGerman = lang === 'en' ? counterpart(path) ?? '/' : null;
           {items.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
           {toGerman && <li class="lang-item"><a href={toGerman} hreflang="de" lang="de" data-lang-switch="de">Deutsch</a></li>}
         </ul>
-        <a href={lang === 'en' ? '/en-ca/contact/' : '/kontakt/'} id="kontakt-button" class="btn small elementor-button">{t.cta}</a>
+        <a href={hasContact ? '#kontakt' : lang === 'en' ? '/en-ca/contact/' : '/kontakt/'} id="kontakt-button" class="btn small elementor-button">{t.cta}</a>
       </nav>
       <ThemeToggle />
     </div>
@@ -43,6 +45,13 @@ const toGerman = lang === 'en' ? counterpart(path) ?? '/' : null;
     b.setAttribute('aria-expanded', String(open));
     b.setAttribute('aria-label', (open ? b.dataset.close : b.dataset.open) ?? '');
     n?.classList.toggle('open', open);
+  });
+  // In-page links in the open mobile menu (the CTA jumps to #kontakt on pages with the form): close the menu.
+  n?.addEventListener('click', (e) => {
+    if (!(e.target as Element).closest('a[href^="#"]') || !n.classList.contains('open')) return;
+    n.classList.remove('open');
+    b?.setAttribute('aria-expanded', 'false');
+    b?.setAttribute('aria-label', b.dataset.open ?? '');
   });
 
   // Sticky header: it sits over the hero as before (position: fixed at the same spot, so nothing moves on

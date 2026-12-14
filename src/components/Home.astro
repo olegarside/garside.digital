@@ -18,7 +18,7 @@ const longest = [...c.hero.words].sort((a: string, b: string) => b.length - a.le
 const darkBg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.jpg');
 const rocketBg = await bgUrl('/img/2024/01/launching-a-startup-business-illustration-1-min.png', 800);
 ---
-<Base title={c.meta.title} description={c.meta.description}>
+<Base title={c.meta.title} description={c.meta.description} hasContact>
   <!-- Hero: full-width animated SVG scene (sky, planets, clouds) behind the typing headline and the rocket,
        On desktops the hero is --hero-h tall (85% of the screen), the scene sits on its bottom edge. -->
   <section class="home-hero">

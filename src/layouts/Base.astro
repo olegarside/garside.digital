@@ -26,8 +26,10 @@ interface Props {
   schema?: object[];
   /** Keep this page out of search results (legal pages); links on it are still followed. */
   noindexPage?: boolean;
+  /** The page has the contact form (section #kontakt): header and footer CTAs jump to it instead of /kontakt/. */
+  hasContact?: boolean;
 }
-const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [], noindexPage = false } = Astro.props;
+const { title, description, ogType = 'website', ogImage: ogImageProp, preload, schema: extraSchema = [], noindexPage = false, hasContact = false } = Astro.props;
 const path = Astro.url.pathname;
 const lang = langOf(path);
 const alternates = hreflang(path);
@@ -138,11 +140,11 @@ const gtmSrc = `${sgtmUrl || 'https://www.googletagmanager.com'}/gtm.js?id=${gtm
   <body>
     <a class="skip" href="#main">{ui[lang].skip}</a>
     {trackingOn && <ConsentManager />}
-    <Header />
+    <Header hasContact={hasContact} />
     <main id="main">
       <slot />
     </main>
-    <Footer />
+    <Footer hasContact={hasContact} />
     {path !== '/404/' && <LangHint />}
     <script>
       import '../scripts/site';
