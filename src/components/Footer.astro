@@ -19,7 +19,7 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
     <div class="cols">
       <div>
         <Logo href={homeOf(lang)} title={t.home} />
-        <p class="about">{t.footerAbout}</p>
+        <p class="about">{t.footerAbout} <a class="more" href={en ? '/en-ca/about/' : '/ueber-mich/'}>{t.footerMore} →</a></p>
         <div class="social">
           <a href={`mailto:${site.email}`} aria-label={t.email} data-track="contact_click"><Fragment set:html={icons.envelope} /></a>
           <a href={site.linkedin} target="_blank" rel="noopener" aria-label="LinkedIn"><Fragment set:html={icons.linkedin} /></a>
@@ -53,6 +53,7 @@ const bg = await bgUrl('/img/2024/01/color-overload-gradients-artwork-kit-2-min.
   .site-footer > .wrap { position: relative; z-index: 2; }
   .cols { display: grid; grid-template-columns: 1.1fr 1fr 1fr; gap: var(--gap); padding-bottom: var(--space-7); border-bottom: 1px solid rgba(255, 255, 255, .25); }
   .about { margin: var(--space-5) 0; max-width: 32ch; }
+  .about .more { display: inline-block; margin-top: var(--space-2); color: var(--white); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .social { display: flex; gap: var(--space-3); }
   .social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--white); color: var(--primary); }
   .social :global(svg) { width: 17px; height: 17px; }
