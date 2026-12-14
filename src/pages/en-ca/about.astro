@@ -1,0 +1,40 @@
+---
+import AboutPage from '../../components/AboutPage.astro';
+
+const c = {
+  meta: {
+    title: 'About Ole Garside: Web Analytics & SEO Consultant | Ole Garside',
+    description: 'Hi, I’m Ole: 15+ years of web analytics and SEO for mid-sized businesses. Based in Hamburg for 15 years, now in Vancouver, working with clients in Canada and Europe.',
+  },
+  title: 'About me',
+  badge: '15+ years<br />of experience',
+  intro: {
+    eyebrow: 'Web analytics & SEO for 15+ years',
+    heading: 'Hi, I’m Ole',
+    html: '<p>For more than 15 years I’ve helped businesses understand their website data and get found in Google. Most of my clients are mid-sized companies: businesses with a small marketing team that has no time for broken tracking, and agencies looking for a reliable partner for analytics and SEO.</p><p>I spent 15 years working out of Hamburg, Germany, and today I’m based in Vancouver. I still work with many clients in Germany, Austria and Switzerland, and I’m glad to bring that experience to businesses and agencies in Canada, in your time zone.</p><p>My focus is <a href="/en-ca/web-analytics-consulting/">web analytics with Google Analytics 4, Google Tag Manager and server-side tagging</a>, plus <a href="/en-ca/seo-consulting/">SEO</a>, from <a href="/en-ca/seo-audits/">technical audits</a> to content strategy.</p>',
+  },
+  how: {
+    eyebrow: 'How I work',
+    heading: 'What you can expect',
+    points: [
+      { title: 'You work with me', text: 'No agency overhead and no hand-offs. You talk to the person who does the work.' },
+      { title: 'Measure first', text: 'Good decisions need clean data, so I look at your tracking before we talk about anything else.' },
+      { title: 'Hands-on', text: 'No slide decks that end up in a drawer. I set things up, test them and document what I did.' },
+      { title: 'Privacy built in', text: 'Consent Mode, a first-party tagging server and clear opt-ins are part of the setup, not an afterthought.' },
+    ],
+  },
+  more: {
+    eyebrow: 'Background and links',
+    heading: 'More about me',
+    links: [
+      { href: 'https://olegarside.com/', label: 'olegarside.com', text: 'résumé, experience and projects' },
+      { href: 'https://www.linkedin.com/in/ole-garside-87650976/', label: 'LinkedIn', text: 'professional profile and recommendations' },
+      { href: 'https://github.com/olegarside/garside.digital', label: 'GitHub', text: 'the code of this website: a static build, maintained with Claude instead of a CMS' },
+    ],
+    cta: 'Get a free assessment',
+    ctaHref: '/en-ca/contact/',
+  },
+  reviews: { eyebrow: 'Reviews', heading: 'Happy clients since 2020' },
+};
+---
+<AboutPage c={c} />

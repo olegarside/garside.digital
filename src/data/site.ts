@@ -7,6 +7,8 @@ export const site = {
   email: 'ole@garside.digital',
   linkedin: 'https://www.linkedin.com/in/ole-garside-87650976/',
   xing: 'https://www.xing.com/profile/Ole_Garside',
+  cv: 'https://olegarside.com/',
+  github: 'https://github.com/olegarside/garside.digital',
 };
 
 /** true for the staging build: every page gets noindex (meta + X-Robots-Tag) and robots.txt disallows crawling. */
@@ -16,7 +18,7 @@ export const noindex = String(env.PUBLIC_NOINDEX ?? 'true').trim() !== 'false';
 export const gtmId = String(env.PUBLIC_GTM_ID ?? 'GTM-KLC8S7HH').trim();
 export const trackingOn = /^GTM-[A-Z0-9]+$/.test(gtmId);
 
-/** Tagging server (sGTM on the homelab). gtm.js is loaded from here; Google's CDN is the fallback. */
+/** Tagging server (self-hosted sGTM). gtm.js is loaded only from here, see the CSP in scripts/headers.mjs. */
 export const sgtmUrl = String(env.PUBLIC_SGTM_URL ?? 'https://data.garside.digital').trim().replace(/\/+$/, '');
 
 /** Cloudflare Turnstile site key for the contact form (public by design). */
@@ -26,6 +28,7 @@ export const nav = [
   { href: '/web-analytics-beratung/', label: 'Web Analytics Beratung' },
   { href: '/seo-beratung/', label: 'SEO Beratung' },
   { href: '/seminare/', label: 'Seminare' },
+  { href: '/ueber-mich/', label: 'Über mich' },
 ];
 
 export const footerServices = [
@@ -42,6 +45,7 @@ export const navEn = [
   { href: '/en-ca/web-analytics-consulting/', label: 'Web Analytics' },
   { href: '/en-ca/seo-consulting/', label: 'SEO Consulting' },
   { href: '/en-ca/seo-audits/', label: 'SEO Audits' },
+  { href: '/en-ca/about/', label: 'About' },
 ];
 
 export const footerServicesEn = [

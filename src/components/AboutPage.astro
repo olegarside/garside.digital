@@ -1,0 +1,96 @@
+---
+// "Über mich" / "About me": the same short page in German (/ueber-mich/) and English (/en-ca/about/).
+// Each page passes its own texts. The CV and career details live on olegarside.com, this page stays short.
+import Base from '../layouts/Base.astro';
+import PageTitle from './PageTitle.astro';
+import SectionHead from './SectionHead.astro';
+import Img from './Img.astro';
+import Testimonials from './Testimonials.astro';
+import { icons } from './Icons';
+
+interface Point { title: string; text: string }
+interface Link { href: string; label: string; text: string }
+interface Props {
+  c: {
+    meta: { title: string; description: string };
+    title: string;
+    badge: string;
+    intro: { eyebrow: string; heading: string; html: string };
+    how: { eyebrow: string; heading: string; points: Point[] };
+    more: { eyebrow: string; heading: string; links: Link[]; cta: string; ctaHref: string };
+    reviews: { eyebrow: string; heading: string };
+  };
+}
+const { c } = Astro.props;
+---
+<Base title={c.meta.title} description={c.meta.description} ogType="profile">
+  <PageTitle title={c.title} />
+
+  <section class="section">
+    <div class="wrap split intro">
+      <div class="portrait">
+        <p class="badge" set:html={c.badge} />
+        <Img src="/img/ole/ole-garside-portrait.jpg" alt="Ole Garside" width={420} class="photo" loading="eager" fetchpriority="high" quality={85} />
+      </div>
+      <div>
+        <SectionHead eyebrow={c.intro.eyebrow} heading={c.intro.heading} />
+        <Fragment set:html={c.intro.html} />
+      </div>
+    </div>
+  </section>
+
+  <section class="section light">
+    <div class="wrap">
+      <SectionHead eyebrow={c.how.eyebrow} heading={c.how.heading} center />
+      <div class="points auto-grid">
+        {c.how.points.map((p) => (
+          <div class="point">
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap more">
+      <SectionHead eyebrow={c.more.eyebrow} heading={c.more.heading} />
+      <ul class="links">
+        {c.more.links.map((l) => (
+          <li>
+            <Fragment set:html={icons.circleDot} />
+            <span><a href={l.href} target="_blank" rel="noopener me">{l.label}</a>: {l.text}</span>
+          </li>
+        ))}
+      </ul>
+      <p><a class="btn elementor-button" href={c.more.ctaHref}>{c.more.cta}</a></p>
+    </div>
+  </section>
+
+  <Testimonials eyebrow={c.reviews.eyebrow} heading={c.reviews.heading} />
+</Base>
+<style>
+  .intro { grid-template-columns: 5fr 7fr; }
+  .portrait { position: relative; max-width: 420px; }
+  .portrait :global(.photo) { border-radius: 50%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+  .badge { position: absolute; left: 0; top: 6%; z-index: 3; display: grid; place-items: center; width: clamp(112px, 100px + 3vw, 140px); aspect-ratio: 1; margin: 0; border-radius: 50%; background: var(--btn-bg); color: var(--white); text-align: center; white-space: nowrap; font: 700 clamp(.875rem, .82rem + .2vw, 1rem)/1.4 var(--font-head); }
+  .points { --min: 240px; }
+  .point { background: var(--surface); border-radius: var(--radius); padding: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem); }
+  .point h3 { font-size: var(--fs-h3); margin-bottom: var(--space-3); }
+  .point p { margin: 0; }
+  .more .links { max-width: 900px; }
+  .links { list-style: none; margin: 0 0 var(--space-7); padding: 0; }
+  .links li { display: flex; gap: var(--space-3); align-items: baseline; padding: var(--space-3) 0; border-bottom: 1px solid var(--line); }
+  .links li:last-child { border-bottom: 0; }
+  .links li :global(svg) { width: 14px; height: 14px; flex: none; color: var(--pink-text); }
+  .links a { font-weight: 600; }
+  @media (max-width: 900px) {
+    .intro { grid-template-columns: 1fr; }
+    .portrait { margin: 0 auto; width: min(100%, 380px); }
+  }
+  @media (max-width: 767px) {
+    .portrait { width: min(72%, 280px); }
+    .badge { width: 96px; left: -6%; top: 0; font-size: .8125rem; }
+  }
+</style>
