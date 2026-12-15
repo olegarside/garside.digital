@@ -1,0 +1,22 @@
+/
+/datenschutz/ noindex
+/en-ca/
+/en-ca/about/
+/en-ca/contact/
+/en-ca/legal-notice/ noindex
+/en-ca/privacy/ noindex
+/en-ca/seo-audits/
+/en-ca/seo-consulting/
+/en-ca/web-analytics-consulting/
+/impressum/ noindex
+/kontakt/
+/seminare/
+/seminare/google-analytics-schulungen/
+/seminare/seo-schulungen/
+/seo-beratung/
+/seo-beratung/content-marketing-strategie/
+/seo-beratung/linkbuilding/
+/seo-beratung/seo-analysen/
+/ueber-mich/
+/web-analytics-beratung/
+/web-analytics-beratung/piwik-pro-beratung/

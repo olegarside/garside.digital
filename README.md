@@ -27,13 +27,22 @@ editing layer of a CMS, while Git, pull requests and a static build keep everyth
 2. **Claude edits the repo.** It changes the content files (`src/data/pages/*.json`, `src/pages/`), components or
    styles, runs the build and checks the result in a headless browser (desktop, phone, light and dark mode).
 3. **Pull request.** Every change arrives as a PR with a short description and, for visual changes, screenshots.
-   Cloudflare builds a preview of the branch.
+   Cloudflare builds a preview of the branch. The build itself runs SEO guardrails (see below) and fails if an
+   edit broke something.
 4. **Review and merge.** Ole reads the diff and merges. A merge to `main` deploys to production within about a minute.
 
 The rules Claude works by (tone of voice, design tokens, tracking and consent constraints, what not to touch) are in
 [`CLAUDE.md`](CLAUDE.md). The [pull request history](https://github.com/olegarside/garside.digital/pulls?q=is%3Apr)
 shows every change from the WordPress migration (December 2026) onwards, including what was asked and what was
 checked.
+
+**Guardrails.** An AI edit must not quietly change a URL, a canonical or a schema block. Three things prevent that:
+structure and content are separated (canonicals, hreflang, JSON-LD and the sitemap are generated centrally, a copy
+change in a JSON file cannot touch them); every change is a reviewed PR; and `scripts/check.mjs` runs at the end of
+every build. It fails the build, so nothing deploys, if a page appears or disappears without `scripts/pages.txt`
+being updated, an internal link, image or anchor points nowhere (or to a redirect), a canonical, `og:url`, title,
+description, robots rule or `h1` is wrong or missing, hreflang pairs don't link back, the sitemap doesn't match the
+pages, JSON-LD is invalid or refers to a missing page, or an old WordPress redirect ends in a 404 or a chain.
 
 What works well: content and design changes that used to mean clicking through Elementor take one sentence; things
 that were "too much effort" before (own consent manager, server-side tagging, CSP, Markdown for agents) actually got
@@ -61,6 +70,8 @@ src/
 worker/index.ts       Cloudflare Worker: POST /api/kontakt, Markdown for agents, 301 to the trailing-slash URL
 scripts/headers.mjs   writes dist/_headers (security headers incl. enforced CSP, caching, X-Robots-Tag on noindex builds)
 scripts/markdown.mjs  writes a Markdown copy of every page (dist/**/index.md) after the build
+scripts/check.mjs     SEO guardrails after the build (links, canonicals, hreflang, sitemap, JSON-LD, redirects)
+scripts/pages.txt     the expected list of pages; update with `npm run check:update` when a page is added or moved
 scripts/og-image.mjs  renders the OpenGraph preview images (public/img/og/)
 design/lottie/        Lottie sources of the animations (converted to SVG, see below)
 public/_redirects     old WordPress URLs (feeds, wp-login, old pages, upload files used in structured data and mails)
@@ -169,6 +180,8 @@ Canonical URLs always point to `https://garside.digital/`. Impressum, Datenschut
 npm install
 npm run dev        # http://localhost:4321 (Astro only)
 npm run preview    # build + wrangler dev: static files, headers, redirects and the form endpoint
+npm run check      # run the SEO guardrails again on an existing dist/
+PUBLIC_NOINDEX=false npm run build && npm run check:update   # after adding, moving or removing a page
 ```
 
 ## Deployment (Cloudflare Workers Builds)

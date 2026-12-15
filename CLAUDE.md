@@ -8,7 +8,9 @@ in the README for the workflow.
 
 - Work on a branch, never push to `main`. Every change goes into a pull request with a short German description of
   what changed and why. Ole reviews and merges; a merge to `main` deploys to production (Cloudflare Workers Builds).
-- Before opening the PR: `npm run build` must pass. For anything visible, run `npm run preview` and look at the page
+- Before opening the PR: `npm run build` must pass. It ends with `scripts/check.mjs` (SEO guardrails); fix what it
+  reports, never weaken a check to get green. Only when a page is added, moved or removed on purpose, update the
+  list with `PUBLIC_NOINDEX=false npm run build && npm run check:update` and say so in the PR. For anything visible, run `npm run preview` and look at the page
   in a browser (desktop 1440 px, phone 390 px, light and dark mode). Screenshots in the PR or the chat help the review.
 - PR previews (Cloudflare Worker Previews) have no secrets: the contact form answers `502 not_configured` there.
   That is expected, not a bug.
